@@ -642,6 +642,42 @@
       "written": "2026-11-27",
       "checked": "2026-11-27T01:10:00-08:00"
     },
+    "beans-greens-potatoes-tomatoes-thanksgiving": {
+      "name": "Beans, Greens, Potatoes, Tomatoes (Thanksgiving)",
+      "ids": [
+        "beans-greens-potatoes-tomatoes-thanksgiving"
+      ],
+      "status": "short",
+      "explainer": "A Thanksgiving dance set to a remix of Shirley Caesar's sermon \"You Name It,\" hitting the lyric \"Beans, greens, potatoes, tomatoes.\" In @rkempiiree's video, two adults in matching brown tracksuits and turkey hats dance in a bathroom under the text \"Our 1st Thanksgiving Married.\"",
+      "origin": "The video MemeStand credited is by @rkempiiree on TikTok. Other people posted their own versions, including @courtneythinkpinkk and @selahmolden. The song is a remix of Shirley Caesar's \"You Name It.\" Who first used it for a Thanksgiving dance is not confirmed here, so this page credits that video and does not call that account the inventor of the format.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.tiktok.com/@rkempiiree/video/7712568889707679007",
+      "kym_url": null,
+      "credit": "@rkempiiree on TikTok",
+      "image": "images/beans-greens-potatoes-tomatoes-thanksgiving.jpg",
+      "sources": [
+        {
+          "name": "@rkempiiree on TikTok",
+          "url": "https://www.tiktok.com/@rkempiiree/video/7712568889707679007"
+        },
+        {
+          "name": "@courtneythinkpinkk on TikTok (standalone copy)",
+          "url": "https://www.tiktok.com/@courtneythinkpinkk/video/7711916254596025614"
+        },
+        {
+          "name": "@selahmolden on TikTok (standalone copy)",
+          "url": "https://www.tiktok.com/@selahmolden/video/7712631500147002655"
+        },
+        {
+          "name": "Virlo: Beans, greens, potatoes, tomatoes Thanksgiving",
+          "url": "https://virlo.ai/trends/beans-greens-potatoes-tomatoes-thanksgiving"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-29",
+      "checked": "2026-11-29T11:38:00-08:00"
+    },
     "bear-landmine": {
       "name": "Bear Landmine (Never Zero)",
       "ids": [
@@ -792,6 +828,42 @@
       "related": [],
       "written": "2026-11-04",
       "checked": "2026-11-07T22:51:54-08:00"
+    },
+    "boom-clap-confetti-pop": {
+      "name": "Boom Clap Confetti Pop",
+      "ids": [
+        "boom-clap-confetti-pop"
+      ],
+      "status": "short",
+      "explainer": "A short-video format where people pop a party popper on the beat of Charli XCX's song \"Boom Clap.\" In @satyasalsabila's version, she is alone in a room firing confetti poppers at herself; the on-screen text reads \"BTS BOOM CLAP TREND\" and \"*because I have no friends*.\"",
+      "origin": "The video MemeStand credited is by @satyasalsabila on TikTok. Other people have posted their own versions, including @jacopoaquila_ and @ossymarwah. Who started the format is not confirmed here, so this page credits that video and does not call that account the inventor of the trend.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.tiktok.com/@satyasalsabila/video/7710892722244062482",
+      "kym_url": null,
+      "credit": "@satyasalsabila on TikTok",
+      "image": "images/boom-clap-confetti-pop.jpg",
+      "sources": [
+        {
+          "name": "@satyasalsabila on TikTok",
+          "url": "https://www.tiktok.com/@satyasalsabila/video/7710892722244062482"
+        },
+        {
+          "name": "@jacopoaquila_ on TikTok (standalone copy)",
+          "url": "https://www.tiktok.com/@jacopoaquila_/video/7711854181207903521"
+        },
+        {
+          "name": "@ossymarwah on TikTok (standalone copy)",
+          "url": "https://www.tiktok.com/@ossymarwah/video/7711050762901654804"
+        },
+        {
+          "name": "Virlo: Boom Clap Confetti Pop",
+          "url": "https://virlo.ai/trends/boom-clap-confetti-pop"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-29",
+      "checked": "2026-11-29T11:38:00-08:00"
     },
     "bounce-baby-boy": {
       "name": "Boys Go Always Bounce Back / Bouncing Baby Boy",

@@ -10,6 +10,13 @@ Usage (from the repo root, after build.py):
 
   python3 tools/ensure_posted_meme_pages.py
   python3 tools/ensure_posted_meme_pages.py --social-state /workspace/memestand-video/new-entry-social-state.json
+  python3 tools/ensure_posted_meme_pages.py --social-state /workspace/memestand-video/new-entry-social-state.json --pool /workspace/memestand-video/daily-pool.json
+
+Without --pool, the check is unchanged: current daily, weekly and monthly ids
+plus slugs already posted according to the social-state file. When --pool is
+set, it also requires a page for every pool item whose status is ready or
+posted (including already-publishing markers such as manual-post-by-memestand).
+Held or skipped pool items are not required.
 
 Exit 0 if every required slug has meme/<slug>/index.html. Exit 1 and print the
 missing slugs otherwise. A published pool item with no page needs a short
@@ -33,6 +40,8 @@ POSTED_KEYS = (
     "manual_repeat_posts",
     "manual_engagement_posts",
 )
+# Exact statuses that mean the item is ready to post or already went out.
+POOL_PAGE_STATUSES = {"ready", "posted"}
 
 
 def _extract_records(obj):
@@ -100,8 +109,52 @@ def ranking_ids(memes_path: Path) -> list[str]:
     return slugs
 
 
+def pool_item_needs_page(item) -> bool:
+    """True for pool items that are ready to post or already posted.
+
+    `manual-post-by-memestand` and other already-publishing markers are treated
+    as posted so caption links get a page before or after a manual send.
+    Held, skipped, and other non-publish statuses are ignored.
+    """
+    if not isinstance(item, dict):
+        return False
+    status = str(item.get("status") or "").lower().strip()
+    if status in POOL_PAGE_STATUSES:
+        return True
+    if "posted" in status or status.startswith("manual-post"):
+        return True
+    return False
+
+
+def pool_slugs(pool_path: Path) -> list[str]:
+    data = json.loads(pool_path.read_text())
+    items = data.get("items") or []
+    slugs = []
+    seen = set()
+    for item in items:
+        if not pool_item_needs_page(item):
+            continue
+        slug = item.get("slug")
+        if not slug or slug in seen:
+            continue
+        seen.add(slug)
+        slugs.append(slug)
+    return slugs
+
+
 def page_exists(root: Path, slug: str) -> bool:
     return (root / "meme" / slug / "index.html").is_file()
+
+
+def _unique(slugs) -> list[str]:
+    needed = []
+    seen = set()
+    for slug in slugs:
+        if not slug or slug in seen:
+            continue
+        seen.add(slug)
+        needed.append(slug)
+    return needed
 
 
 def main(argv=None) -> int:
@@ -112,19 +165,33 @@ def main(argv=None) -> int:
         default=DEFAULT_STATE,
         help="new-entry-social-state.json (optional; skipped if the file is missing)",
     )
+    parser.add_argument(
+        "--pool",
+        type=Path,
+        default=None,
+        help=(
+            "daily-pool.json; when set, also require a page for every pool item "
+            "whose status is ready, posted, or an already-publishing marker "
+            "such as manual-post-by-memestand. Held items are not required. "
+            "If this flag is omitted, pool items are not checked."
+        ),
+    )
     parser.add_argument("--root", type=Path, default=ROOT, help="memestand repo root")
     args = parser.parse_args(argv)
     root = args.root.resolve()
-    needed = []
-    seen = set()
-    for slug in ranking_ids(root / "data" / "memes.json") + published_slugs(args.social_state):
-        if slug in seen:
-            continue
-        seen.add(slug)
-        needed.append(slug)
+    sources = ranking_ids(root / "data" / "memes.json") + published_slugs(args.social_state)
+    if args.pool is not None:
+        if not args.pool.exists():
+            print(f"error: --pool file not found: {args.pool}", file=sys.stderr)
+            return 2
+        sources = sources + pool_slugs(args.pool)
+    needed = _unique(sources)
     missing = [slug for slug in needed if not page_exists(root, slug)]
     if missing:
-        print("Missing meme pages for posted or ranked slugs:")
+        if args.pool is not None:
+            print("Missing meme pages for posted, ranked, or ready/posted pool slugs:")
+        else:
+            print("Missing meme pages for posted or ranked slugs:")
         for slug in missing:
             print(f"  /meme/{slug}/")
         print(
@@ -134,7 +201,13 @@ def main(argv=None) -> int:
             "rankings). Then run build.py and re-check."
         )
         return 1
-    print(f"ok: {len(needed)} posted or ranked slugs have a local /meme/<slug>/ page")
+    if args.pool is not None:
+        print(
+            f"ok: {len(needed)} posted, ranked, or ready/posted pool slugs "
+            "have a local /meme/<slug>/ page"
+        )
+    else:
+        print(f"ok: {len(needed)} posted or ranked slugs have a local /meme/<slug>/ page")
     return 0
 
 
