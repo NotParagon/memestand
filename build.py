@@ -1386,8 +1386,15 @@ STORE_DOC = ("Persistent per-meme explainer store for the /meme/<slug>/ pages, k
              "An entry with no text and no written date does not get a page. "
              "Sitemap lastmod and dateModified use checked when it is set. "
              "datePublished is the start of the first-seen Pacific day (the written date, or the earliest archive day) and is never later than dateModified. "
-             "Know Your Meme is an explainer, not the original post.")
+             "Know Your Meme is an explainer, not the original post. "
+             "Optional credit and image are used when the meme is not in a ranking snapshot (a posted pool item). "
+             "For credit_kind posted_by, credit is 'Posted by @handle on X' and never claims they created it. "
+             "build.py also writes a small alias page at /meme/<id>/ for every ids[] value (and any other mapped alias) "
+             "that differs from the canonical slug, so social captions that used the candidate id do not 404. "
+             "Alias pages point at the canonical URL and are not listed in the A-Z index or the sitemap. "
+             "Existing canonical URLs are never renamed or deleted.")
 SLUG, PAGES = {}, {}          # candidate id -> slug ; slug -> page info
+ALIASES = {}                  # alias slug -> canonical slug (id mismatches and posted-slug aliases)
 MOMENTUM = {}                 # slug -> {series, status, delta, window} from archive scores
 PERIOD_ORDER = {"daily": 0, "weekly": 1, "monthly": 2}
 
@@ -1527,22 +1534,26 @@ def display_row(sl, ent):
     """Enough of a ranking row to render an explainer that is no longer on a list."""
     mid = next((i for i in (ent.get("ids") or []) if i), None)
     src = CANDIDATE_DISPLAY.get(mid) or {}
-    image = src.get("image") or ""
+    image = src.get("image") or ent.get("image") or ""
     if image and not str(image).startswith("http") and not (ROOT / image).exists():
         image = ""
     source_url = ent.get("source_url") or src.get("source_url") or ""
-    source_name = src.get("source_name") or ""
+    source_name = src.get("source_name") or ent.get("source_name") or ""
     if not source_name:
         sources = ent.get("sources") or []
         if sources:
             source_name = sources[0].get("name") or ""
     return {
         "id": mid, "title": src.get("title") or ent.get("name") or sl,
-        "image": image, "image_url": src.get("image_url") or "", "image_kind": src.get("image_kind") or "",
-        "source_url": source_url, "source_name": source_name, "credit": src.get("credit") or "",
-        "card_text": src.get("card_text") or "", "also": src.get("also") or [],
-        "first_seen": src.get("first_seen") or "", "notes": src.get("notes") or "",
-        "sources": src.get("sources") or [],
+        "image": image, "image_url": src.get("image_url") or ent.get("image_url") or "",
+        "image_kind": src.get("image_kind") or ent.get("image_kind") or "",
+        "source_url": source_url, "source_name": source_name,
+        "credit": src.get("credit") or ent.get("credit") or "",
+        "card_text": src.get("card_text") or ent.get("card_text") or "",
+        "also": src.get("also") or ent.get("also") or [],
+        "first_seen": src.get("first_seen") or ent.get("first_seen") or "",
+        "notes": src.get("notes") or ent.get("notes") or "",
+        "sources": src.get("sources") or ent.get("sources") or [],
     }
 
 def page_from_store(sl, ent):
@@ -2151,9 +2162,54 @@ def prune_meme_pages():
     """Blocked (or otherwise unmapped) memes get no page: remove stale meme/<slug>/ directories."""
     d = ROOT / "meme"
     if not d.exists(): return
+    keep = set(PAGES) | set(ALIASES)
     for sub in sorted(d.iterdir()):
-        if sub.is_dir() and sub.name not in PAGES:
+        if sub.is_dir() and sub.name not in keep:
             shutil.rmtree(sub); print("  - removed meme page", sub.name)
+
+ALIAS_SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+
+def alias_targets():
+    """Map extra public slugs (usually candidate ids) to a canonical /meme/<slug>/ page."""
+    out = {}
+    for sl, info in PAGES.items():
+        for mid in info.get("ids") or []:
+            mid = str(mid or "").strip()
+            if not mid or mid == sl:
+                continue
+            if mid in PAGES:
+                print(f"  ! WARNING: alias {mid} collides with an existing page; skipped")
+                continue
+            if mid in out and out[mid] != sl:
+                print(f"  ! WARNING: alias {mid} maps to both {out[mid]} and {sl}; keeping {out[mid]}")
+                continue
+            if not ALIAS_SLUG_RE.fullmatch(mid):
+                print(f"  ! WARNING: skipping unsafe alias {mid!r}")
+                continue
+            out[mid] = sl
+    return out
+
+def build_alias_page(alias, sl):
+    """A live page at the slug social captions used, pointing at the canonical explainer."""
+    info = PAGES[sl]
+    dest_path = f"meme/{sl}/"
+    dest = f"{SITE}/{dest_path}"
+    name = info["name"]
+    phrase = meme_phrase(name)
+    title = public_title(info)
+    desc = public_desc(info, phrase, None)
+    base = "../../"
+    html = head(title=title, desc=desc, path=dest_path, base=base)
+    html = html.replace(
+        "</head>",
+        f'<meta http-equiv="refresh" content="0;url={e(dest)}">\n</head>',
+        1,
+    )
+    html += mast(base, e(phrase) + ": meaning and origin")
+    link = f'<a href="{base}{dest_path}">{e(name)}</a>'
+    html += "<main>\n<p>This meme is filed under a stable name. The explainer is at " + link + ".</p>\n</main>\n"
+    html += footer(base)
+    write(f"meme/{alias}/index.html", html)
 
 # ---------------------------------------------------------------- writers
 written = []
@@ -2703,6 +2759,10 @@ def main():
         build_archive_day(day, d, snaps[i - 1][0] if i else None, snaps[i + 1][0] if i + 1 < len(snaps) else None)
     build_archive_index(snaps)
     for sl in sorted(PAGES): build_meme_page(sl)
+    ALIASES.clear()
+    ALIASES.update(alias_targets())
+    for alias, canonical in sorted(ALIASES.items()):
+        build_alias_page(alias, canonical)
     build_memes_index()
     build_meme_index()
     build_embed()
@@ -2717,7 +2777,7 @@ def main():
     build_search_console()
     build_llms()
     full = sum(1 for v in PAGES.values() if v["status"] == "full")
-    print(f"built {len(written)} files ({len(snaps)} archive day(s), {len(PAGES)} meme pages: {full} full, {len(PAGES) - full} short); latest report {TODAY}")
+    print(f"built {len(written)} files ({len(snaps)} archive day(s), {len(PAGES)} meme pages: {full} full, {len(PAGES) - full} short, {len(ALIASES)} alias); latest report {TODAY}")
     stubs = sorted(sl for sl, v in PAGES.items() if not v["explainer"])
     _st = json.loads(STORE.read_text())["memes"]
     gaps = {sl: [k for k, bad in (("explainer", not v["explainer"]), ("origin", not v["origin"]),

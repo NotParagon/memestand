@@ -1009,6 +1009,38 @@ def test_search_console_file_is_exact_and_restored_by_build():
     assert path.read_bytes() == b"google-site-verification: google327e53c932d0bf40.html"
 
 
+def test_candidate_id_alias_pages_redirect_to_the_canonical_slug():
+    """Social captions often link /meme/<candidate-id>/; that must resolve when id != slug."""
+    alias = (ROOT / "meme" / "orange-kitchen-cat-flip-flop" / "index.html").read_text()
+    dest = "https://memestand.com/meme/orange-cat-with-a-flip-flop-gif/"
+    assert dest in alias
+    assert 'rel="canonical" href="%s"' % dest in alias or f'href="{dest}"' in alias
+    assert 'http-equiv="refresh"' in alias
+    assert "static.cloudflareinsights.com/beacon.min.js" in alias
+    canon = (ROOT / "meme" / "orange-cat-with-a-flip-flop-gif" / "index.html").read_text()
+    assert "What it means" in canon
+    assert 'http-equiv="refresh"' not in canon
+    sm = (ROOT / "sitemap.xml").read_text()
+    assert dest in sm
+    assert "https://memestand.com/meme/orange-kitchen-cat-flip-flop/" not in sm
+    az = (ROOT / "memes" / "index.html").read_text()
+    assert "orange-cat-with-a-flip-flop-gif" in az
+    assert "href=\"../meme/orange-kitchen-cat-flip-flop/\"" not in az
+
+
+def test_posted_pool_explainer_credits_posted_by_and_does_not_claim_a_creator():
+    page = (ROOT / "meme" / "character-development-against-my-will-months-list" / "index.html").read_text()
+    assert "Posted by @Henry404gd on X" in page
+    assert "character development against my will" in page
+    assert "What it means" in page
+    assert "does not call that account the creator" in page
+    assert "created by @Henry404gd" not in page.lower()
+    assert "https://x.com/Henry404gd/status/2126559130630365617" in page
+    snow = (ROOT / "meme" / "snow-leopard-paws-at-you-deadlock-redraw" / "index.html").read_text()
+    assert "https://memestand.com/meme/snow-leopard-paws-at-you/" in snow
+    assert 'http-equiv="refresh"' in snow
+
+
 def main():
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     for fn in fns:

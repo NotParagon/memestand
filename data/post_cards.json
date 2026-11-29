@@ -1,86 +1,10 @@
 {
   "note": "Add a card by saving the unlabeled square (avatar, handle, full post, no MemeStand header) as images/post-cards/<slug>.jpg and adding an entry here. Do not put these files in images/<id>.jpg: that folder is the 400px photo-thumbnail store and rank.py will shrink it. image_policy none still blocks unlisted third-party photos. A listed card is shown only when the meme has no photo of its own.",
   "cards": {
-    "coffin-lid-every-day-a-fresh-start": {
-      "ids": [
-        "coffin-lid-every-day-a-fresh-start"
-      ],
-      "file": "images/post-cards/coffin-lid-every-day-a-fresh-start.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Camarada, enquanto a porta que fechar não for a do caixão, todo dia é um recomeço.",
-      "source_url": "https://x.com/Rafaelsmnzl/status/2122746145105437121",
-      "source_asset": "memestand-video/pool-media/2026-11-20/coffin-lid-every-day-a-fresh-start/original.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 20 2026 (~5 AM PT fresh-pool build) with memestand-video/make_postcard.py from the public post read via the X API (full displayed text, handle, display name, the author's own X avatar; the leading @onavarromagno reply mention is omitted as X displays it). Not a screenshot; text unaltered."
-    },
-    "indonesian-coffee-chain-names": {
-      "ids": ["indonesian-coffee-chain-names"],
-      "file": "images/post-cards/indonesian-coffee-chain-names.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "i fucking hate Indonesian coffee chain names bro yeah lemme get a cup of Memories of my Ex hold the sugar",
-      "source_url": "https://x.com/punishedudon/status/2122933901769482627",
-      "source_asset": "memestand-video/cache/2026-11-19/indonesian-coffee-chain-names-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 19 2026 (~12:10 AM PT daily rebuild) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar; the emoji in the display name is left out because the card font cannot draw it). No MemeStand header. Not a screenshot of X."
-    },
-    "regretamine": {
-      "ids": ["regretamine"],
-      "file": "images/post-cards/regretamine.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "I have this great idea for a drug called Regretamine. One dose and all your regrets are gone!\n\nIncluding, obviously, having taken Regretamine in the first place.",
-      "source_url": "https://x.com/elonmusk/status/2116875604889112772",
-      "source_asset": "memestand-video/cache/2026-11-09/regretamine-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 9 2026 (8 PM PT refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar). Not a screenshot of X."
-    },
-    "telegram-microsoft": {
-      "ids": ["telegram-microsoft"],
-      "file": "images/post-cards/telegram-microsoft.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "i can't believe bill gates named that company after his penis",
-      "source_asset": "social/2026-11-06/memestand-countdown-3-2026-11-06.jpg",
-      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
-    },
-    "crack-a-monster": {
-      "ids": ["crack-a-monster"],
-      "file": "images/post-cards/crack-a-monster.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "it's not that deep. crack a monster.",
-      "source_asset": "social/2026-11-06/memestand-countdown-5-2026-11-06.jpg",
-      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
-    },
-    "britannica-mitochondria": {
-      "ids": ["britannica-mitochondria"],
-      "file": "images/post-cards/britannica-mitochondria.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "CNN PROJECTS THAT THE MITOCHONDRIA WILL REMAIN THE POWERHOUSE OF THE CELL",
-      "source_asset": "social/2026-11-05/memestand-countdown-4-2026-11-05.jpg",
-      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
-    },
-    "bounce-baby-boy": {
-      "ids": ["bounce-baby-boy"],
-      "file": "images/post-cards/bounce-baby-boy.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Boys go always bounce back na why dem dey call us bouncing baby boy",
-      "source_asset": "social/2026-11-06/memestand-trending-2026-11-06.jpg",
-      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
-    },
-    "why-is-my-sister-named-lily": {
-      "ids": ["lily-name-joke"],
-      "file": "images/post-cards/why-is-my-sister-named-lily.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Mom why is my sister named lily\n\nBecause your mother likes lilies \n\nOh thanks mom\n\nNo problem nasi kandar kuah banjir",
-      "source_url": "https://x.com/loomie_my/status/2119273290099532286",
-      "source_asset": "memestand-video/cache/2026-11-09/lily-name-joke-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 9 2026 from the public post read via the X API (text, handle, display name, avatar). Not a screenshot of X. Decorative symbols in the display name were omitted because the font cannot draw them."
-    },
     "affleck-i-voted-smoking": {
-      "ids": ["affleck-i-voted-smoking"],
+      "ids": [
+        "affleck-i-voted-smoking"
+      ],
       "file": "images/post-cards/affleck-i-voted-smoking.jpg",
       "kind": "self-rendered attributed post card",
       "native_screenshot": false,
@@ -88,141 +12,6 @@
       "source_url": "https://x.com/BYRNEGRACES/status/2118046162838053124",
       "source_asset": "memestand-video/cache/2026-11-09/affleck-i-voted-smoking-card.jpg",
       "prepared": "Self-rendered attributed post card made Nov 9 2026 from the public post read via the X API (text, handle, display name, avatar). Not a screenshot of X. Decorative symbols in the display name were omitted because the font cannot draw them. The post's two attached photos (paparazzi image) are not reproduced; image_policy stays none. The trailing t.co media link is omitted."
-    },
-    "newton-fourth-law": {
-      "ids": ["newton-fourth-law"],
-      "file": "images/post-cards/newton-fourth-law.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "If newton saw the way I be moving these days he'd add a fourth law of motion",
-      "source_url": "https://x.com/sbxloch/status/2118821023151706276",
-      "source_asset": "memestand-video/cache/2026-11-09/newton-fourth-law-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 9 2026 from the public post read via the X API (text, handle, display name, avatar); same content as the owner-approved social card social/2026-11-07/memestand-trending-now-newton-fourth-law.jpg, without the MemeStand header. Not a screenshot of X."
-    },
-    "spongebob-is-friend-with-patrick": {
-      "ids": ["spongebob-patrick-package-deal"],
-      "file": "images/post-cards/spongebob-is-friend-with-patrick.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Love him or hate him, SpongeBob is friend with Patrick so if you wanna watch the show he’s gonna be there. sorry.",
-      "source_url": "https://x.com/Dayscd/status/2119910679402418346",
-      "source_asset": "memestand-video/cache/2026-11-10/spongebob-patrick-package-deal-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 10 2026 with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar). No MemeStand header. Not a screenshot of X."
-    },
-    "dont-flirt-with-me": {
-      "ids": ["dont-flirt-with-me"],
-      "file": "images/post-cards/dont-flirt-with-me.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Don't flirt with me I'll message you constantly and take up all your free time",
-      "source_url": "https://x.com/o7Saya/status/2120228473864073713",
-      "source_asset": "memestand-video/cache/2026-11-12/dont-flirt-with-me-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 12 2026 (6 AM PT refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar; the star emoji in the display name is left out because the card font cannot draw it). No MemeStand header. Not a screenshot of X."
-    },
-    "needed-a-kiss-today": {
-      "ids": ["needed-a-kiss-drugs"],
-      "file": "images/post-cards/needed-a-kiss-today.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "needed a kiss today but it’s okay i’ll do drugs",
-      "source_url": "https://x.com/ayovxid/status/2121181394680385735",
-      "source_asset": "memestand-video/cache/2026-11-14/needed-a-kiss-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 14 2026 (6 AM PT refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar). No MemeStand header. Not a screenshot of X."
-    },
-    "thanksgiving-mac-and-cheese-decoration-committee": {
-      "ids": ["thanksgiving-mac-and-cheese-decoration-committee"],
-      "file": "images/post-cards/thanksgiving-mac-and-cheese-decoration-committee.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Y’all…why did my mama call me and ask me what I’m making for Thanksgiving; I said “imma try to do mac and cheese”. She said “I heard that’s why I called….Im redirecting you to the decoration committee. You just make sure everything looks pretty.”",
-      "source_url": "https://x.com/thevivianbanks/status/2123235076427444493",
-      "source_asset": "memestand-video/cache/2026-11-19/thanksgiving-mac-and-cheese-decoration-committee-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 19 2026 (7 AM-slot main refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar; the sparkle emoji in the display name is left out because the card font cannot draw it). The post's TV-still reaction image is not reproduced. No MemeStand header. Not a screenshot of X."
-    },
-    "dear-microsoft-tomorrow-is-friday": {
-      "ids": ["dear-microsoft-tomorrow-is-friday"],
-      "file": "images/post-cards/dear-microsoft-tomorrow-is-friday.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Dear Microsoft,\n\nTomorrow is Friday. Just confirming, same as last week, yes?\n\nThanks.\n\nAll",
-      "source_url": "https://x.com/ciwilkie/status/2123350498116087999",
-      "source_asset": "memestand-video/pool-media/2026-11-19/dear-microsoft-tomorrow-is-friday/original.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 19 2026 with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, author avatar). Text re-checked against the X API at ~12:53 AM PT Nov 20. No MemeStand header. Not a screenshot of X."
-    },
-    "electricity-bill-divine-light": {
-      "ids": ["electricity-bill-divine-light"],
-      "file": "images/post-cards/electricity-bill-divine-light.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "I received my electricity bill.\n\nI think they billed me for sunlight, divine light, and the light at the end of the tunnel.",
-      "source_url": "https://x.com/BobGolen/status/2123111348447879454",
-      "source_asset": "memestand-video/pool-media/2026-11-19/electricity-bill-divine-light/original.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 19 2026 with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, author avatar). Text re-checked against the X API at ~12:53 AM PT Nov 20. No MemeStand header. Not a screenshot of X."
-    },
-    "rejected-a-marriage-proposal-today": {
-      "ids": [
-        "rejected-a-marriage-proposal-today"
-      ],
-      "file": "images/post-cards/rejected-a-marriage-proposal-today.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Rejected a marriage proposal today.\n\nThe girl wasn't earning, that's manageable, but she was immature, wasn't willing to adjust with my parents, and wanted us to live separately. Also, she was 5'2 and I don't want my kids to be too short.\n\nMen never marry such girls.",
-      "source_url": "https://x.com/vickypawanist/status/2123371825896079698",
-      "source_asset": "memestand-video/pool-media/2026-11-20/rejected-a-marriage-proposal-today/original.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 20 2026 (fresh-pool build) with memestand-video/make_postcard.py's layout from the public post (full text, handle, display name, the author's own X avatar). Text re-checked against the X API at ~12:58 AM PT Nov 21. No MemeStand header. Not a screenshot of X."
-    },
-    "riemann-hypothesis-do-you-know-what-it-is": {
-      "ids": [
-        "riemann-hypothesis-do-you-know-what-it-is"
-      ],
-      "file": "images/post-cards/riemann-hypothesis-do-you-know-what-it-is.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "the riemann hypothesis was proved\nwow. that's huge \ndo you know what the implications of this are? \nno. do you? \nno.",
-      "source_url": "https://x.com/nic_carter/status/2123825880044552627",
-      "prepared": "Self-rendered attributed post card made Nov 21 2026 (~1 AM PT) with memestand-video/make_postcard.py from the public post read via the X API at ~12:58 AM PT Nov 21 (full text, handle, display name, the author's own X avatar). The two attached portrait photos are not reproduced. No MemeStand header. Not a screenshot of X."
-    },
-    "weak-men-play-gta-vi-strong-men": {
-      "ids": ["weak-men-play-gta-vi-strong-men"],
-      "file": "images/post-cards/weak-men-play-gta-vi-strong-men.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "Weak men play GTA VI.\n\nStrong men:\n- Play chess\n- Read history\n- Lift weights\n- Run at dawn\n- Cook proper meals\n- Take responsibility for their families\n- Build businesses\n- Go to bed knowing they accomplished something in the real world",
-      "source_url": "https://x.com/d_foubert/status/2123715278693417055",
-      "prepared": "Self-rendered attributed post card made Nov 21 2026 (~11:20 AM PT) by the MemeStand social routine (make_postcard layout) from the public post read via the X API: full text, display name, handle, and the author's own X avatar; text re-checked against the X API at ~12:55 AM PT Nov 22 (unchanged). No MemeStand header. Not a screenshot of X."
-    },
-    "babe-see-i-even-made-a-tweet-about-it": {
-      "ids": ["babe-see-i-even-made-a-tweet-about-it"],
-      "file": "images/post-cards/babe-see-i-even-made-a-tweet-about-it.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "my sister go just dey liter her belongings for my house lol (wigs, bags, dress) and whatnot \n\nmake person babe no come over de think say nah another girl lol🤣",
-      "source_url": "https://x.com/44t0miwa/status/2123887875125076158",
-      "prepared": "Self-rendered attributed post card made Nov 21 2026 (~5:20 AM PT) by the MemeStand social routine (make_postcard layout) from the public post read via the X API: full text, display name, handle, and the author's own X avatar; text re-checked against the X API at ~12:55 AM PT Nov 22 (unchanged). No MemeStand header. Not a screenshot of X."
-    },
-    "gta-6-profound-intellectual-games-sudoku": {
-      "ids": [
-        "gta-6-profound-intellectual-games-sudoku"
-      ],
-      "file": "images/post-cards/gta-6-profound-intellectual-games-sudoku.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "don’t care about gta 6 because i’m busy with more profound and intellectual games such as sudoku",
-      "source_url": "https://x.com/soupsizedocean/status/2123925246411428041",
-      "source_asset": "memestand-video/pool-media/2026-11-22/gta-6-profound-intellectual-games-sudoku/post-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 22 2026 (~5:20 AM PT fresh-pool build) in the make_postcard layout from the public post read via the X API: full text, display name (xenia), handle, and the author's own X avatar; text re-checked against the X API at ~6:58 AM PT Nov 22 (unchanged). No MemeStand header. Not a screenshot of X."
-    },
-    "mom-im-gay-ok-mom-i-hate": {
-      "ids": [
-        "mom-im-gay-ok-mom-i-hate"
-      ],
-      "file": "images/post-cards/mom-im-gay-ok-mom-i-hate.jpg",
-      "kind": "self-rendered attributed post card",
-      "native_screenshot": false,
-      "quote": "“Mom im gay” ok\n“Mom im lesbian” ok\n“Mom im straight” ok\n\n“Mom I hate Kasane Teto\"",
-      "source_url": "https://x.com/G0VannyG0/status/2121835096378409182",
-      "source_asset": "memestand-video/cache/2026-11-25/mom-im-gay-ok-mom-i-hate-card.jpg",
-      "prepared": "Self-rendered attributed post card made Nov 25 2026 (~8:45 AM PT main rebuild) with memestand-video/make_postcard.py from the public post read via the X API: full post text (the attached video is not reproduced), handle, display name and the author's own X avatar; the leading math-symbol character and emoji in the display name are left out because the card font cannot draw them. No MemeStand header. Not a screenshot of X; text unaltered."
     },
     "ai-labs-solved-updog": {
       "ids": [
@@ -260,6 +49,17 @@
       "source_asset": "memestand-video/pool-media/2026-11-26/asking-claude-if-your-idea-is-good/sohmehta-postcard.jpg",
       "prepared": "Self-rendered attributed post card made Nov 26 2026 (3 PM PT pool top-up) with memestand-video/make_postcard.py from the public post read via the X API: full post text, handle, display name and the author's own X avatar. No MemeStand header. Not a screenshot of X; text unaltered."
     },
+    "babe-see-i-even-made-a-tweet-about-it": {
+      "ids": [
+        "babe-see-i-even-made-a-tweet-about-it"
+      ],
+      "file": "images/post-cards/babe-see-i-even-made-a-tweet-about-it.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "my sister go just dey liter her belongings for my house lol (wigs, bags, dress) and whatnot \n\nmake person babe no come over de think say nah another girl lol🤣",
+      "source_url": "https://x.com/44t0miwa/status/2123887875125076158",
+      "prepared": "Self-rendered attributed post card made Nov 21 2026 (~5:20 AM PT) by the MemeStand social routine (make_postcard layout) from the public post read via the X API: full text, display name, handle, and the author's own X avatar; text re-checked against the X API at ~12:55 AM PT Nov 22 (unchanged). No MemeStand header. Not a screenshot of X."
+    },
     "backrooms-spanish": {
       "ids": [
         "backrooms-spanish"
@@ -271,6 +71,252 @@
       "source_url": "https://x.com/cinnotomon/status/2125995861109023006",
       "source_asset": "memestand-video/pool-media/2026-11-26/backrooms-spanish/cinnotomon-postcard.jpg",
       "prepared": "Self-rendered attributed post card made Nov 26 2026 (3 PM PT pool top-up) with memestand-video/make_postcard.py from the public post read via the X API: full post text, handle, display name and the author's own X avatar; the emoji in the display name are drawn with Noto Color Emoji. No MemeStand header. Not a screenshot of X; text unaltered."
+    },
+    "bounce-baby-boy": {
+      "ids": [
+        "bounce-baby-boy"
+      ],
+      "file": "images/post-cards/bounce-baby-boy.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Boys go always bounce back na why dem dey call us bouncing baby boy",
+      "source_asset": "social/2026-11-06/memestand-trending-2026-11-06.jpg",
+      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
+    },
+    "britannica-mitochondria": {
+      "ids": [
+        "britannica-mitochondria"
+      ],
+      "file": "images/post-cards/britannica-mitochondria.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "CNN PROJECTS THAT THE MITOCHONDRIA WILL REMAIN THE POWERHOUSE OF THE CELL",
+      "source_asset": "social/2026-11-05/memestand-countdown-4-2026-11-05.jpg",
+      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
+    },
+    "character-development-against-my-will-months-list": {
+      "ids": [
+        "character-development-against-my-will-months-list"
+      ],
+      "file": "images/post-cards/character-development-against-my-will-months-list.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "- january\n- february\n- character development against my will\n- december",
+      "source_url": "https://x.com/Henry404gd/status/2126559130630365617",
+      "source_asset": "memestand-video/pool-media/2026-11-28/character-development-against-my-will-months-list/henry404gd-postcard.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 28 2026 (~3:29 PM PT pool build) with memestand-video/make_postcard.py from the public post (display name Henry, handle @Henry404gd, full displayed text, the author's own X avatar). Not a screenshot; text unaltered. The source post also attached a SpongeBob still; that still is broadcast/TV footage and is not on the card."
+    },
+    "coffin-lid-every-day-a-fresh-start": {
+      "ids": [
+        "coffin-lid-every-day-a-fresh-start"
+      ],
+      "file": "images/post-cards/coffin-lid-every-day-a-fresh-start.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Camarada, enquanto a porta que fechar não for a do caixão, todo dia é um recomeço.",
+      "source_url": "https://x.com/Rafaelsmnzl/status/2122746145105437121",
+      "source_asset": "memestand-video/pool-media/2026-11-20/coffin-lid-every-day-a-fresh-start/original.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 20 2026 (~5 AM PT fresh-pool build) with memestand-video/make_postcard.py from the public post read via the X API (full displayed text, handle, display name, the author's own X avatar; the leading @onavarromagno reply mention is omitted as X displays it). Not a screenshot; text unaltered."
+    },
+    "crack-a-monster": {
+      "ids": [
+        "crack-a-monster"
+      ],
+      "file": "images/post-cards/crack-a-monster.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "it's not that deep. crack a monster.",
+      "source_asset": "social/2026-11-06/memestand-countdown-5-2026-11-06.jpg",
+      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
+    },
+    "dear-microsoft-tomorrow-is-friday": {
+      "ids": [
+        "dear-microsoft-tomorrow-is-friday"
+      ],
+      "file": "images/post-cards/dear-microsoft-tomorrow-is-friday.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Dear Microsoft,\n\nTomorrow is Friday. Just confirming, same as last week, yes?\n\nThanks.\n\nAll",
+      "source_url": "https://x.com/ciwilkie/status/2123350498116087999",
+      "source_asset": "memestand-video/pool-media/2026-11-19/dear-microsoft-tomorrow-is-friday/original.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 19 2026 with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, author avatar). Text re-checked against the X API at ~12:53 AM PT Nov 20. No MemeStand header. Not a screenshot of X."
+    },
+    "dont-flirt-with-me": {
+      "ids": [
+        "dont-flirt-with-me"
+      ],
+      "file": "images/post-cards/dont-flirt-with-me.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Don't flirt with me I'll message you constantly and take up all your free time",
+      "source_url": "https://x.com/o7Saya/status/2120228473864073713",
+      "source_asset": "memestand-video/cache/2026-11-12/dont-flirt-with-me-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 12 2026 (6 AM PT refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar; the star emoji in the display name is left out because the card font cannot draw it). No MemeStand header. Not a screenshot of X."
+    },
+    "electricity-bill-divine-light": {
+      "ids": [
+        "electricity-bill-divine-light"
+      ],
+      "file": "images/post-cards/electricity-bill-divine-light.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "I received my electricity bill.\n\nI think they billed me for sunlight, divine light, and the light at the end of the tunnel.",
+      "source_url": "https://x.com/BobGolen/status/2123111348447879454",
+      "source_asset": "memestand-video/pool-media/2026-11-19/electricity-bill-divine-light/original.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 19 2026 with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, author avatar). Text re-checked against the X API at ~12:53 AM PT Nov 20. No MemeStand header. Not a screenshot of X."
+    },
+    "gta-6-profound-intellectual-games-sudoku": {
+      "ids": [
+        "gta-6-profound-intellectual-games-sudoku"
+      ],
+      "file": "images/post-cards/gta-6-profound-intellectual-games-sudoku.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "don’t care about gta 6 because i’m busy with more profound and intellectual games such as sudoku",
+      "source_url": "https://x.com/soupsizedocean/status/2123925246411428041",
+      "source_asset": "memestand-video/pool-media/2026-11-22/gta-6-profound-intellectual-games-sudoku/post-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 22 2026 (~5:20 AM PT fresh-pool build) in the make_postcard layout from the public post read via the X API: full text, display name (xenia), handle, and the author's own X avatar; text re-checked against the X API at ~6:58 AM PT Nov 22 (unchanged). No MemeStand header. Not a screenshot of X."
+    },
+    "indonesian-coffee-chain-names": {
+      "ids": [
+        "indonesian-coffee-chain-names"
+      ],
+      "file": "images/post-cards/indonesian-coffee-chain-names.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "i fucking hate Indonesian coffee chain names bro yeah lemme get a cup of Memories of my Ex hold the sugar",
+      "source_url": "https://x.com/punishedudon/status/2122933901769482627",
+      "source_asset": "memestand-video/cache/2026-11-19/indonesian-coffee-chain-names-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 19 2026 (~12:10 AM PT daily rebuild) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar; the emoji in the display name is left out because the card font cannot draw it). No MemeStand header. Not a screenshot of X."
+    },
+    "mom-im-gay-ok-mom-i-hate": {
+      "ids": [
+        "mom-im-gay-ok-mom-i-hate"
+      ],
+      "file": "images/post-cards/mom-im-gay-ok-mom-i-hate.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "“Mom im gay” ok\n“Mom im lesbian” ok\n“Mom im straight” ok\n\n“Mom I hate Kasane Teto\"",
+      "source_url": "https://x.com/G0VannyG0/status/2121835096378409182",
+      "source_asset": "memestand-video/cache/2026-11-25/mom-im-gay-ok-mom-i-hate-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 25 2026 (~8:45 AM PT main rebuild) with memestand-video/make_postcard.py from the public post read via the X API: full post text (the attached video is not reproduced), handle, display name and the author's own X avatar; the leading math-symbol character and emoji in the display name are left out because the card font cannot draw them. No MemeStand header. Not a screenshot of X; text unaltered."
+    },
+    "needed-a-kiss-today": {
+      "ids": [
+        "needed-a-kiss-drugs"
+      ],
+      "file": "images/post-cards/needed-a-kiss-today.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "needed a kiss today but it’s okay i’ll do drugs",
+      "source_url": "https://x.com/ayovxid/status/2121181394680385735",
+      "source_asset": "memestand-video/cache/2026-11-14/needed-a-kiss-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 14 2026 (6 AM PT refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar). No MemeStand header. Not a screenshot of X."
+    },
+    "newton-fourth-law": {
+      "ids": [
+        "newton-fourth-law"
+      ],
+      "file": "images/post-cards/newton-fourth-law.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "If newton saw the way I be moving these days he'd add a fourth law of motion",
+      "source_url": "https://x.com/sbxloch/status/2118821023151706276",
+      "source_asset": "memestand-video/cache/2026-11-09/newton-fourth-law-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 9 2026 from the public post read via the X API (text, handle, display name, avatar); same content as the owner-approved social card social/2026-11-07/memestand-trending-now-newton-fourth-law.jpg, without the MemeStand header. Not a screenshot of X."
+    },
+    "regretamine": {
+      "ids": [
+        "regretamine"
+      ],
+      "file": "images/post-cards/regretamine.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "I have this great idea for a drug called Regretamine. One dose and all your regrets are gone!\n\nIncluding, obviously, having taken Regretamine in the first place.",
+      "source_url": "https://x.com/elonmusk/status/2116875604889112772",
+      "source_asset": "memestand-video/cache/2026-11-09/regretamine-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 9 2026 (8 PM PT refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar). Not a screenshot of X."
+    },
+    "rejected-a-marriage-proposal-today": {
+      "ids": [
+        "rejected-a-marriage-proposal-today"
+      ],
+      "file": "images/post-cards/rejected-a-marriage-proposal-today.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Rejected a marriage proposal today.\n\nThe girl wasn't earning, that's manageable, but she was immature, wasn't willing to adjust with my parents, and wanted us to live separately. Also, she was 5'2 and I don't want my kids to be too short.\n\nMen never marry such girls.",
+      "source_url": "https://x.com/vickypawanist/status/2123371825896079698",
+      "source_asset": "memestand-video/pool-media/2026-11-20/rejected-a-marriage-proposal-today/original.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 20 2026 (fresh-pool build) with memestand-video/make_postcard.py's layout from the public post (full text, handle, display name, the author's own X avatar). Text re-checked against the X API at ~12:58 AM PT Nov 21. No MemeStand header. Not a screenshot of X."
+    },
+    "riemann-hypothesis-do-you-know-what-it-is": {
+      "ids": [
+        "riemann-hypothesis-do-you-know-what-it-is"
+      ],
+      "file": "images/post-cards/riemann-hypothesis-do-you-know-what-it-is.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "the riemann hypothesis was proved\nwow. that's huge \ndo you know what the implications of this are? \nno. do you? \nno.",
+      "source_url": "https://x.com/nic_carter/status/2123825880044552627",
+      "prepared": "Self-rendered attributed post card made Nov 21 2026 (~1 AM PT) with memestand-video/make_postcard.py from the public post read via the X API at ~12:58 AM PT Nov 21 (full text, handle, display name, the author's own X avatar). The two attached portrait photos are not reproduced. No MemeStand header. Not a screenshot of X."
+    },
+    "spongebob-is-friend-with-patrick": {
+      "ids": [
+        "spongebob-patrick-package-deal"
+      ],
+      "file": "images/post-cards/spongebob-is-friend-with-patrick.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Love him or hate him, SpongeBob is friend with Patrick so if you wanna watch the show he’s gonna be there. sorry.",
+      "source_url": "https://x.com/Dayscd/status/2119910679402418346",
+      "source_asset": "memestand-video/cache/2026-11-10/spongebob-patrick-package-deal-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 10 2026 with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar). No MemeStand header. Not a screenshot of X."
+    },
+    "telegram-microsoft": {
+      "ids": [
+        "telegram-microsoft"
+      ],
+      "file": "images/post-cards/telegram-microsoft.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "i can't believe bill gates named that company after his penis",
+      "source_asset": "social/2026-11-06/memestand-countdown-3-2026-11-06.jpg",
+      "prepared": "Unlabeled square of the owner-approved social post card. The MemeStand header was removed. Avatar, handle, and the full post remain."
+    },
+    "thanksgiving-mac-and-cheese-decoration-committee": {
+      "ids": [
+        "thanksgiving-mac-and-cheese-decoration-committee"
+      ],
+      "file": "images/post-cards/thanksgiving-mac-and-cheese-decoration-committee.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Y’all…why did my mama call me and ask me what I’m making for Thanksgiving; I said “imma try to do mac and cheese”. She said “I heard that’s why I called….Im redirecting you to the decoration committee. You just make sure everything looks pretty.”",
+      "source_url": "https://x.com/thevivianbanks/status/2123235076427444493",
+      "source_asset": "memestand-video/cache/2026-11-19/thanksgiving-mac-and-cheese-decoration-committee-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 19 2026 (7 AM-slot main refresh) with memestand-video/make_postcard.py from the public post read via the X API (full text, handle, display name, avatar; the sparkle emoji in the display name is left out because the card font cannot draw it). The post's TV-still reaction image is not reproduced. No MemeStand header. Not a screenshot of X."
+    },
+    "weak-men-play-gta-vi-strong-men": {
+      "ids": [
+        "weak-men-play-gta-vi-strong-men"
+      ],
+      "file": "images/post-cards/weak-men-play-gta-vi-strong-men.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Weak men play GTA VI.\n\nStrong men:\n- Play chess\n- Read history\n- Lift weights\n- Run at dawn\n- Cook proper meals\n- Take responsibility for their families\n- Build businesses\n- Go to bed knowing they accomplished something in the real world",
+      "source_url": "https://x.com/d_foubert/status/2123715278693417055",
+      "prepared": "Self-rendered attributed post card made Nov 21 2026 (~11:20 AM PT) by the MemeStand social routine (make_postcard layout) from the public post read via the X API: full text, display name, handle, and the author's own X avatar; text re-checked against the X API at ~12:55 AM PT Nov 22 (unchanged). No MemeStand header. Not a screenshot of X."
+    },
+    "why-is-my-sister-named-lily": {
+      "ids": [
+        "lily-name-joke"
+      ],
+      "file": "images/post-cards/why-is-my-sister-named-lily.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Mom why is my sister named lily\n\nBecause your mother likes lilies \n\nOh thanks mom\n\nNo problem nasi kandar kuah banjir",
+      "source_url": "https://x.com/loomie_my/status/2119273290099532286",
+      "source_asset": "memestand-video/cache/2026-11-09/lily-name-joke-card.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 9 2026 from the public post read via the X API (text, handle, display name, avatar). Not a screenshot of X. Decorative symbols in the display name were omitted because the font cannot draw them."
     }
   }
 }

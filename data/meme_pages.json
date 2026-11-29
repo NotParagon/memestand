@@ -1,5 +1,5 @@
 {
-  "_doc": "Persistent per-meme explainer store for the /meme/<slug>/ pages, keyed by slug. build.py reads it and never regenerates written text. ids = candidate ids that map to this page (keep the slug forever). status: 'full' (real explanation + origin with sources) or 'short' (only what is known). Text must follow UPDATE.md 'Legal rules' and 'Meme pages': neutral, factual, attributed, no invented origins. Fields: explainer = 2-4 sentence plain-English meaning; origin = who/where/when if verified and how it spread, in our own words ('\\n\\n' between paragraphs); origin_confirmed = true only if the first post/creator is documented, false if unknown (the page then says so), null = not yet researched and must not be labeled the original; how_to_use = 0-2 captions that exactly equal a source card_text or post-card quote tied to a direct post URL (explainer and origin prose are not evidence; [] if none); original_url = verified creator post when one is documented (View original uses it only when origin_confirmed is true; never drop it on a refresh); sources = [{name,url}] links that back the text (must return 200); checked = ISO datetime (PT) the text was last written or reviewed (feeds dateModified + sitemap lastmod). build.py adds a stub (explainer null) for any new ranked meme; the daily routine fills it in (UPDATE.md step 5). Optional seo_title is the full public title (do not append another brand suffix). Optional meta_description replaces the generated meta description. A written explainer or origin stays on /meme/<slug>/ after the meme leaves the ranked lists. An entry with a written date stays too, so a meme that has ranked keeps its page after it drops, even before the explainer is filled in. An entry with no text and no written date does not get a page. Sitemap lastmod and dateModified use checked when it is set. datePublished is the start of the first-seen Pacific day (the written date, or the earliest archive day) and is never later than dateModified. Know Your Meme is an explainer, not the original post.",
+  "_doc": "Persistent per-meme explainer store for the /meme/<slug>/ pages, keyed by slug. build.py reads it and never regenerates written text. ids = candidate ids that map to this page (keep the slug forever). status: 'full' (real explanation + origin with sources) or 'short' (only what is known). Text must follow UPDATE.md 'Legal rules' and 'Meme pages': neutral, factual, attributed, no invented origins. Fields: explainer = 2-4 sentence plain-English meaning; origin = who/where/when if verified and how it spread, in our own words ('\\n\\n' between paragraphs); origin_confirmed = true only if the first post/creator is documented, false if unknown (the page then says so), null = not yet researched and must not be labeled the original; how_to_use = 0-2 captions that exactly equal a source card_text or post-card quote tied to a direct post URL (explainer and origin prose are not evidence; [] if none); original_url = verified creator post when one is documented (View original uses it only when origin_confirmed is true; never drop it on a refresh); sources = [{name,url}] links that back the text (must return 200); checked = ISO datetime (PT) the text was last written or reviewed (feeds dateModified + sitemap lastmod). build.py adds a stub (explainer null) for any new ranked meme; the daily routine fills it in (UPDATE.md step 5). Optional seo_title is the full public title (do not append another brand suffix). Optional meta_description replaces the generated meta description. A written explainer or origin stays on /meme/<slug>/ after the meme leaves the ranked lists. An entry with a written date stays too, so a meme that has ranked keeps its page after it drops, even before the explainer is filled in. An entry with no text and no written date does not get a page. Sitemap lastmod and dateModified use checked when it is set. datePublished is the start of the first-seen Pacific day (the written date, or the earliest archive day) and is never later than dateModified. Know Your Meme is an explainer, not the original post. Optional credit and image are used when the meme is not in a ranking snapshot (a posted pool item). For credit_kind posted_by, credit is 'Posted by @handle on X' and never claims they created it. build.py also writes a small alias page at /meme/<id>/ for every ids[] value (and any other mapped alias) that differs from the canonical slug, so social captions that used the candidate id do not 404. Alias pages point at the canonical URL and are not listed in the A-Z index or the sitemap. Existing canonical URLs are never renamed or deleted.",
   "memes": {
     "affleck-i-voted-smoking": {
       "name": "Ben Affleck 'I Voted' Smoking Update",
@@ -1018,6 +1018,30 @@
       "written": "2026-11-21",
       "checked": "2026-11-21T01:05:00-08:00"
     },
+    "cat-me-my-crush": {
+      "name": "Me vs. My Crush (Two Cats)",
+      "ids": [
+        "cat-me-my-crush"
+      ],
+      "status": "short",
+      "explainer": "A photo of two cats, labeled \"Me\" and \"My crush\": one cat leans in while the other gives a flat side-eye. People use it to joke about one-sided affection.",
+      "origin": "The post MemeStand credited is by u/EstablishmentFun3205 on Reddit (r/dankmemes) on November 15, 2026, at about 6:18 AM PT.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1xwwmfo/just_how_things_are_now/",
+      "kym_url": null,
+      "credit": "u/EstablishmentFun3205 on Reddit",
+      "image": "images/cat-me-my-crush.jpg",
+      "sources": [
+        {
+          "name": "u/EstablishmentFun3205 on Reddit",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1xwwmfo/just_how_things_are_now/"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-16",
+      "checked": "2026-11-28T19:20:00-08:00"
+    },
     "cat-squad-gif-wizard-cat-and-friends": {
       "name": "Cat Squad GIF (Wizard Cat and Friends)",
       "ids": [
@@ -1047,6 +1071,41 @@
       "related": [],
       "written": "2026-11-26",
       "checked": "2026-11-26T01:20:00-08:00"
+    },
+    "character-development-against-my-will-months-list": {
+      "name": "Character Development Against My Will (Months List)",
+      "ids": [
+        "character-development-against-my-will-months-list"
+      ],
+      "status": "short",
+      "explainer": "A text copypasta written as a year-in-months list: ordinary month names, with the line \"character development against my will\" dropped in as if it were one of the months. People post that list, or a variation of it, to joke that the year forced them into personal growth they did not want.",
+      "origin": "The biggest post of this exact line that MemeStand found is by @Henry404gd on X on November 27, 2026, at about 10:09 PM PT (about 69,940 likes and 944,909 impressions per X's public counts at about 3:27 PM PT on November 28). Other people posted standalone copies of the same list, including some earlier that day, and some added variations such as \"2026 in a nutshell\" or \"Workuary.\" Who wrote the line first is not confirmed, so this page credits the biggest post on file and does not call that account the creator.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/Henry404gd/status/2126559130630365617",
+      "kym_url": null,
+      "credit": "Posted by @Henry404gd on X",
+      "sources": [
+        {
+          "name": "Posted by @Henry404gd on X",
+          "url": "https://x.com/Henry404gd/status/2126559130630365617"
+        },
+        {
+          "name": "@motto746 on X (earlier standalone copy)",
+          "url": "https://x.com/motto746/status/2126352636546888116"
+        },
+        {
+          "name": "@aliyanataz on X (standalone copy)",
+          "url": "https://x.com/aliyanataz/status/2126510528810074471"
+        },
+        {
+          "name": "@ngbarsophie on X (standalone copy)",
+          "url": "https://x.com/ngbarsophie/status/2126395696559374431"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-28",
+      "checked": "2026-11-28T19:20:00-08:00"
     },
     "chiikawa-dogoo-camera-beam": {
       "name": "Chiikawa 'Dogoo' Camera Beam (ドゴォッ)",
@@ -2236,6 +2295,30 @@
       "how_to_use": [],
       "checked": "2026-11-07T22:51:54-08:00"
     },
+    "here-have-a-fart-fritter": {
+      "name": "Here Have a Fart Fritter",
+      "ids": [
+        "here-have-a-fart-fritter"
+      ],
+      "status": "short",
+      "explainer": "A picture of a smug orange cat holding out a paprika-dusted deviled egg, captioned \"Here have a fart fritter.\" People post it as a joke offer or a reply.",
+      "origin": "The post MemeStand found and shared is by @StupidmemesCom on X (https://x.com/StupidmemesCom/status/2125637592167399656). That account is an aggregator, and who made the image is not confirmed, so this page credits that post and does not call that account the creator.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/StupidmemesCom/status/2125637592167399656",
+      "kym_url": null,
+      "credit": "Posted by @StupidmemesCom on X",
+      "image": "images/here-have-a-fart-fritter.jpg",
+      "sources": [
+        {
+          "name": "Posted by @StupidmemesCom on X",
+          "url": "https://x.com/StupidmemesCom/status/2125637592167399656"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-25",
+      "checked": "2026-11-28T19:20:00-08:00"
+    },
     "hold-the-ram": {
       "name": "Hold the RAM",
       "ids": [
@@ -3057,6 +3140,37 @@
         }
       ]
     },
+    "me-at-thanksgiving-dinner-thankful-for": {
+      "name": "Me at Thanksgiving Dinner Saying How Thankful I Am",
+      "ids": [
+        "me-at-thanksgiving-dinner-thankful-for"
+      ],
+      "status": "short",
+      "explainer": "A short home video of a sincere \"how thankful I am\" speech at a Thanksgiving table, while a younger sibling facepalms, became a recaption template. People post it as themselves thanking a favorite character or fandom, swapping in a name.",
+      "origin": "The post that started this wave, as MemeStand found it, is by @lilacrux on X on November 22, 2026, at about 8:40 AM PT. Other accounts posted their own versions on November 22 and 23, and X News covered the template. Who filmed the original family video is not documented on that post, so this page credits @lilacrux's post.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/lilacrux/status/2124543663984328980",
+      "kym_url": null,
+      "credit": "@lilacrux on X",
+      "sources": [
+        {
+          "name": "@lilacrux on X",
+          "url": "https://x.com/lilacrux/status/2124543663984328980"
+        },
+        {
+          "name": "@googixxx18 on X (version)",
+          "url": "https://x.com/googixxx18/status/2124752688927654079"
+        },
+        {
+          "name": "X News: Thanksgiving dinner thankful-for template",
+          "url": "https://x.com/i/trending/2124965549650145310"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-23",
+      "checked": "2026-11-28T19:20:00-08:00"
+    },
     "me-instructing": {
       "name": "Me Instructing",
       "seo_title": "Me Instructing Meme (Bakery Pointing Clip): Meaning & Origin | MemeStand",
@@ -3620,6 +3734,30 @@
       "written": "2026-11-21",
       "checked": "2026-11-21T01:05:00-08:00"
     },
+    "older-than-james-bond": {
+      "name": "Older Than James Bond",
+      "ids": [
+        "older-than-james-bond"
+      ],
+      "status": "short",
+      "explainer": "A two-panel comparison using stills of a young and an older Private Ryan, captioned \"Me realising, for the first time in my life, I'm now older than James Bond.\" It jokes about realizing you have aged past the current James Bond's age, after talk of a new Bond.",
+      "origin": "The post MemeStand credited is by u/Longjumping-Tell1774 on Reddit (r/me_irl) on November 16, 2026, at about 4:49 PM PT.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1xy6ks5/me_irl/",
+      "kym_url": null,
+      "credit": "u/Longjumping-Tell1774 on Reddit",
+      "image": "images/older-than-james-bond.jpg",
+      "sources": [
+        {
+          "name": "u/Longjumping-Tell1774 on Reddit",
+          "url": "https://www.reddit.com/r/me_irl/comments/1xy6ks5/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-17",
+      "checked": "2026-11-28T19:20:00-08:00"
+    },
     "orange-cat-with-a-flip-flop-gif": {
       "name": "Orange Cat With a Flip-Flop GIF",
       "ids": [
@@ -3679,6 +3817,34 @@
       "related": [],
       "written": "2026-11-19",
       "checked": "2026-11-19T00:15:00-08:00"
+    },
+    "peashooter-has-many-forms": {
+      "name": "The Peashooter Has Many Forms",
+      "ids": [
+        "peashooter-has-many-forms"
+      ],
+      "status": "short",
+      "explainer": "A podcast clip in which one host talks about going back to Plants vs. Zombies and says the Peashooter has many forms, then pitches cursed mods. People re-enact those lines word-for-word in short video skits.",
+      "origin": "The clip is from @builtbygamers on TikTok. Know Your Meme documents later Instagram and TikTok re-enactments of the same lines.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.tiktok.com/@builtbygamers/video/7230990424523984170",
+      "kym_url": "https://knowyourmeme.com/memes/i-might-go-back-to-plants-vs-zombies-the-peashooter-has-many-forms",
+      "credit": "@builtbygamers on TikTok",
+      "image": "images/peashooter-has-many-forms.jpg",
+      "sources": [
+        {
+          "name": "@builtbygamers on TikTok",
+          "url": "https://www.tiktok.com/@builtbygamers/video/7230990424523984170"
+        },
+        {
+          "name": "Know Your Meme: I Might Go Back to Plants vs. Zombies, the Peashooter Has Many Forms",
+          "url": "https://knowyourmeme.com/memes/i-might-go-back-to-plants-vs-zombies-the-peashooter-has-many-forms"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-24",
+      "checked": "2026-11-28T19:20:00-08:00"
     },
     "people-my-age-pregnancy-tests": {
       "name": "People My Age Pregnancy Tests",
@@ -3876,6 +4042,38 @@
       "related": [],
       "written": "2026-11-21",
       "checked": "2026-11-21T01:05:00-08:00"
+    },
+    "pterodactyl-in-mexico-grill": {
+      "name": "Pterodactyl in Mexico (Grill)",
+      "ids": [
+        "pterodactyl-in-mexico-grill"
+      ],
+      "status": "short",
+      "explainer": "A joke in the \"pterodactyl in Mexico\" wave: after clips of a supposed pterodactyl in Ciudad Juarez, people posted follow-ups, including an image of a roasted pterodactyl on a street-side taco-stand grill, captioned as if they had caught it and cooked it.",
+      "origin": "Know Your Meme's entry \"Dinosaurs / Pterodactyl In Mexico\" dates the early viral clip to TikToker @daniela230997 on November 14, 2026. The post MemeStand shared is by @mexicanmesa on X on November 15, 2026, at about 3:14 PM PT, a grill-image joke in that wave. The grill image appears to be AI-made.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/mexicanmesa/status/2122106030020829615",
+      "kym_url": "https://knowyourmeme.com/memes/dinosaurs-pterodactyl-in-mexico",
+      "credit": "@mexicanmesa on X",
+      "image": "images/pterodactyl-in-mexico-grill.jpg",
+      "sources": [
+        {
+          "name": "@mexicanmesa on X",
+          "url": "https://x.com/mexicanmesa/status/2122106030020829615"
+        },
+        {
+          "name": "Know Your Meme: Dinosaurs / Pterodactyl In Mexico",
+          "url": "https://knowyourmeme.com/memes/dinosaurs-pterodactyl-in-mexico"
+        },
+        {
+          "name": "@katxo on X (Spanish repost of the wave)",
+          "url": "https://x.com/katxo/status/2122365476802109760"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-18",
+      "checked": "2026-11-28T19:20:00-08:00"
     },
     "putin-suction-arrow": {
       "name": "Putin Suction-Cup Arrow / Family Gathering Exit",
@@ -4404,7 +4602,8 @@
     "snow-leopard-paws-at-you": {
       "name": "Snow Leopard Paws at You",
       "ids": [
-        "snow-leopard"
+        "snow-leopard",
+        "snow-leopard-paws-at-you-deadlock-redraw"
       ],
       "status": "full",
       "source_url": "https://knowyourmeme.com/memes/snow-leopard-paws-at-you",
@@ -4493,6 +4692,38 @@
       "written": "2026-11-10",
       "checked": "2026-11-10T06:14:46-08:00",
       "original_url": "https://x.com/Dayscd/status/2119910679402418346"
+    },
+    "squidward-audition-vs-pattinson": {
+      "name": "Squidward Audition vs. Robert Pattinson",
+      "ids": [
+        "squidward-audition-vs-pattinson"
+      ],
+      "status": "short",
+      "explainer": "A still of Squidward's wide-eyed stare, captioned as being in a movie audition when the competition is Robert Pattinson. It is one take on a wider joke that everyone else looks doomed when Pattinson walks into an audition, after talk of him as James Bond.",
+      "origin": "The post MemeStand credited is by u/KingofHearts399 on Reddit (r/dankmemes) on November 16, 2026, at about 1:50 PM PT. Independent versions of the same audition joke showed up elsewhere, including on r/memes. Who first made this exact Squidward caption is not confirmed beyond the credited post.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1xy2e40/time_to_concede/",
+      "kym_url": null,
+      "credit": "u/KingofHearts399 on Reddit",
+      "image": "images/squidward-audition-vs-pattinson.jpg",
+      "sources": [
+        {
+          "name": "u/KingofHearts399 on Reddit",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1xy2e40/time_to_concede/"
+        },
+        {
+          "name": "u/No-Hawk-2488 on Reddit (r/memes version)",
+          "url": "https://www.reddit.com/r/memes/comments/1xy4que/somebody_get_these_beggars_out_of_here/"
+        },
+        {
+          "name": "SlashFilm: Robert Pattinson 007 casting reactions",
+          "url": "https://www.slashfilm.com/2317939/james-bond-fans-robert-pattinson-007-casting-reactions/"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-18",
+      "checked": "2026-11-28T19:20:00-08:00"
     },
     "stork-culprit-behind-everything": {
       "name": "Stork on a Utility Pole: The Culprit Behind Everything",
