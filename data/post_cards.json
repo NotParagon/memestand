@@ -317,6 +317,18 @@
       "source_url": "https://x.com/loomie_my/status/2119273290099532286",
       "source_asset": "memestand-video/cache/2026-11-09/lily-name-joke-card.jpg",
       "prepared": "Self-rendered attributed post card made Nov 9 2026 from the public post read via the X API (text, handle, display name, avatar). Not a screenshot of X. Decorative symbols in the display name were omitted because the font cannot draw them."
+    },
+    "your-pfp-is-you-in-your-next-life": {
+      "ids": [
+        "your-pfp-is-you-in-your-next-life"
+      ],
+      "file": "images/post-cards/your-pfp-is-you-in-your-next-life.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Your pfp is you in your next life",
+      "source_url": "https://x.com/comfortcafex/status/2126752439777038674",
+      "source_asset": "memestand-video/pool-media/2026-11-29/your-pfp-next-life/comfortcafex-postcard.jpg",
+      "prepared": "Self-rendered attributed post card made Nov 29 2026 (midnight rebuild) with memestand-video/make_postcard.py from the public post read via the X API: full post text, handle, display name ('a') and the author's own X avatar. No MemeStand header. Not a screenshot of X; text unaltered."
     }
   }
 }
