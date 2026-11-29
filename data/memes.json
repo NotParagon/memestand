@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:22-08:00",
+  "updated": "2026-11-29T07:20-08:00",
   "daily": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
         }
       ],
       "first_seen": "2026-11-28",
-      "score": 67.9,
+      "score": 68.4,
       "sources": [
         "X"
       ],
@@ -27,25 +27,6 @@
     },
     {
       "rank": 2,
-      "id": "chrome-user-firefox-bell-curve",
-      "title": "'YOU EITHER DIE A CHROME USER OR LIVE LONG ENOUGH TO INSTALL FIREFOX': THE IQ BELL CURVE MEME DONE WITH BROWSERS",
-      "image": "images/chrome-user-firefox-bell-curve.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y7wygs/you_either_die_a_chrome_user_or_live_long_enough/",
-      "source_name": "Reddit r/memes /u/PressureCalm7971",
-      "credit": "posted by u/PressureCalm7971 on r/memes",
-      "also": [],
-      "first_seen": "2026-11-28",
-      "score": 62.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Nov 29 6 AM PT main refresh: r/memes #1 by score among posts since Nov 27 PT (10,042 upvotes per the arctic-shift Reddit archive API, read ~6:14 AM PT). IQ bell-curve drawing: a Chrome-logo character at the low end, a Brave-logo character in the middle, a hooded Firefox-logo character at the high end. Drawings only; image viewed, nothing unsafe.",
-      "name": "You Either Die a Chrome User (Browser Bell Curve)"
-    },
-    {
-      "rank": 3,
       "id": "your-pfp-is-you-in-your-next-life",
       "title": "'YOUR PFP IS YOU IN YOUR NEXT LIFE': ONE LINE ON X GETS THOUSANDS OF QUOTE POSTS SIZING UP THEIR OWN PROFILE PICTURES",
       "image": "images/post-cards/your-pfp-is-you-in-your-next-life.jpg",
@@ -62,12 +43,31 @@
         }
       ],
       "first_seen": "2026-11-28",
-      "score": 61.8,
+      "score": 62.1,
       "sources": [
         "X"
       ],
       "notes": "Nov 29 ~12:30 AM PT midnight rebuild (no repeats from Nov 28 daily): text post by @comfortcafex, Nov 28 10:57 AM PT: 331,193 views / 11,962 likes / 3,386 quotes / 1,074 replies per X's public counts at ~12:25 AM PT Nov 29. People quote it with reactions to their own avatar (cheering, horror GIFs, 'no thanks'); X News story 2126936559614369799 updated 11:14 PM PT Nov 28. Text only; shown as a self-rendered attributed post card (not a screenshot). Nothing unsafe in the post itself. 6 AM PT Nov 29 refresh: 475,759 views / 16,556 likes / 4,632 quotes (X API).",
       "name": "Your PFP Is You in Your Next Life"
+    },
+    {
+      "rank": 3,
+      "id": "chrome-user-firefox-bell-curve",
+      "title": "'YOU EITHER DIE A CHROME USER OR LIVE LONG ENOUGH TO INSTALL FIREFOX': THE IQ BELL CURVE MEME DONE WITH BROWSERS",
+      "image": "images/chrome-user-firefox-bell-curve.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1y7wygs/you_either_die_a_chrome_user_or_live_long_enough/",
+      "source_name": "Reddit r/memes /u/PressureCalm7971",
+      "credit": "posted by u/PressureCalm7971 on r/memes",
+      "also": [],
+      "first_seen": "2026-11-28",
+      "score": 62.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Nov 29 6 AM PT main refresh: r/memes #1 by score among posts since Nov 27 PT (10,042 upvotes per the arctic-shift Reddit archive API, read ~6:14 AM PT). IQ bell-curve drawing: a Chrome-logo character at the low end, a Brave-logo character in the middle, a hooded Firefox-logo character at the high end. Drawings only; image viewed, nothing unsafe.",
+      "name": "You Either Die a Chrome User (Browser Bell Curve)"
     },
     {
       "rank": 4,
@@ -280,7 +280,7 @@
         }
       ],
       "first_seen": "2026-11-29",
-      "score": 54.1,
+      "score": 54.5,
       "sources": [
         "X"
       ],
