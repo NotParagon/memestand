@@ -1,6 +1,322 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "candidates": [
+    {
+      "id": "stop-spamming-it-fahhh-voiceline",
+      "name": "Creator Kept Spamming the 'FAHHH!' Voiceline",
+      "title": "'WHEN YOU WATCHED A YOUTUBE SHORT AND THE CREATOR KEPT SPAMMING \"FAHHH!\" VOICELINE': THE UNIMPRESSED OWL",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y89zn1/stop_spamming_it/",
+      "source_name": "Reddit r/dankmemes /u/Thedolls12",
+      "image_url": "https://i.redd.it/u3vs6258li4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/Thedolls12 on r/dankmemes, 2026-11-29T08:44:25+00:00",
+      "also": [
+        {
+          "name": "Reddit r/memes / u/Thedolls12 (same image, 2,996 upvotes)",
+          "url": "https://www.reddit.com/r/memes/comments/1y89z9c/stop_spamming_it/"
+        }
+      ],
+      "ev": {
+        "reddit": {
+          "sub": "dankmemes",
+          "rank": 1,
+          "url": "https://www.reddit.com/r/dankmemes/comments/1y89zn1/stop_spamming_it/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/dankmemes #1 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (3,312 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'Stop spamming it'. A close-up photo of an annoyed-looking owl-like bird under the caption 'When you watched a youtube short and the creator kept spamming \"FAHHH!\" voiceline'. The same user posted the same image to r/memes a minute earlier (1y89z9c, 2,996 upvotes, r/memes #6 in the same window); that is a crosspost, not a separate copy. Animal photo, no people. Safety-checked this run (image viewed).",
+      "credit": "posted by u/Thedolls12 on r/dankmemes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "feed-auto-refreshes-lost-post",
+      "name": "Feed Auto-Refreshes and the Good Post Is Gone",
+      "title": "'WHEN THE FEED AUTO-REFRESHES 0.1 SECONDS AFTER I SAW A GOOD POST AND NOW I CAN NEVER FIND THAT POST AGAIN': REDDIT USERS RIFF ON THE APP'S REFRESH",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y8u768/me_irl/",
+      "source_name": "Reddit r/me_irl /u/SOMOEAGLE",
+      "image_url": "https://i.redd.it/qw88oledbn4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/SOMOEAGLE on r/me_irl, 2026-11-30T00:38:05+00:00",
+      "also": [
+        {
+          "name": "Reddit r/memes / u/_404_LogicNotFound_: 'Undo refresh' boardroom version (2,876 upvotes)",
+          "url": "https://www.reddit.com/r/memes/comments/1y8gh6r/the_first_two_got_a_raise/"
+        },
+        {
+          "name": "Reddit r/me_irl / u/HamedAliKhan: Homelander 'app worse with every update' version (2,015 upvotes)",
+          "url": "https://www.reddit.com/r/me_irl/comments/1y89l63/me_irl/"
+        }
+      ],
+      "ev": {
+        "reddit": {
+          "sub": "me_irl",
+          "rank": 2,
+          "url": "https://www.reddit.com/r/me_irl/comments/1y8u768/me_irl/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/me_irl #2 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (7,749 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Photo of Brad Pitt winding up to throw a phone, captioned 'When the feed auto-refreshes 0.1 seconds after I saw a good post and now I can never find that post again'. Same-day cluster from independent posters on the same complaint (all per the arctic-shift archive at ~12:20 AM PT Nov 30): u/_404_LogicNotFound_ on r/memes, Nov 29 6:52 AM PT, Boardroom Meeting template with YouTube/TikTok/Reddit logos and '\"Undo refresh\" button' (2,876 upvotes, title 'the first two got a raise'); u/HamedAliKhan on r/me_irl, Nov 29 12:18 AM PT, Homelander still captioned 'Me watching reddit make the app worse with every update...' (2,015 upvotes, r/me_irl #3). Grouped as one entry; credit goes to the most-upvoted post. Celebrity photo and a cartoon template; nobody private is mocked. Safety-checked this run (image viewed).",
+      "credit": "posted by u/SOMOEAGLE on r/me_irl",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "hiker-ignored-calls-please-just-text-me",
+      "name": "Hiker Ignored Calls From Unknown Number: 'Please Just Text Me'",
+      "title": "'HIKER LOST FOR 24 HOURS IGNORED CALLS FROM RESCUERS BECAUSE OF UNKNOWN NUMBER' / 'PLEASE JUST TEXT ME': THE WOJAK WHO UNDERSTANDS",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y900vy/i_fully_understand/",
+      "source_name": "Reddit r/memes /u/Gxryun",
+      "image_url": "https://i.redd.it/cdtzt0opro4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/Gxryun on r/memes, 2026-11-30T05:32:51+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 4,
+          "url": "https://www.reddit.com/r/memes/comments/1y900vy/i_fully_understand/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #4 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (4,147 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'I fully understand'. A news-style headline card ('Hiker lost for 24 hours ignored calls from rescuers because of unknown number') over a mountain photo, with a Wojak drawing in a cap saying 'Please just text me'. The joke sides with the hiker (people who never answer unknown numbers); no one is named or mocked. Drawing over a landscape photo. Safety-checked this run (image viewed).",
+      "credit": "posted by u/Gxryun on r/memes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "upbeat-song-depressing-meaning",
+      "name": "Upbeat Song, Depressing Meaning",
+      "title": "'LISTENING TO AN UPBEAT SONG WITH LYRICS THAT SEEM HAPPY AND POSITIVE' / 'THE ACTUAL MEANING OF THE SONG IS SOMETHING HORRIBLE/DEPRESSING'",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y8it6k/whats_cooler_than_being_cool_ice_cold/",
+      "source_name": "Reddit r/memes /u/blue4029",
+      "image_url": "https://i.redd.it/2lqvrp6mwk4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/blue4029 on r/memes, 2026-11-29T16:32:05+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 5,
+          "url": "https://www.reddit.com/r/memes/comments/1y8it6k/whats_cooler_than_being_cool_ice_cold/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #5 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (3,628 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'what's cooler than being cool? ice cold!'. Two-panel reaction template: a smiling man for the upbeat song, the same man looking stunned for the song's real meaning. Long-running reaction template; nothing unsafe. Safety-checked this run (image viewed).",
+      "credit": "posted by u/blue4029 on r/memes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "galactus-asked-too-high-a-price",
+      "name": "Galactus Asked Too High a Price",
+      "title": "'WE ATTEMPTED TO NEGOTIATE, BUT GALACTUS, HE ASKED TOO HIGH A PRICE.' / 'HE WANTED PEOPLE TO STOP ARGUING WHEN THEY DON'T KNOW WHAT THEY'RE TALKING ABOUT'",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y8k795/thats_too_much_mate/",
+      "source_name": "Reddit r/dankmemes /u/MahmoudAO",
+      "image_url": "https://i.redd.it/0p0d2a2p6l4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/MahmoudAO on r/dankmemes, 2026-11-29T17:28:19+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "dankmemes",
+          "rank": 4,
+          "url": "https://www.reddit.com/r/dankmemes/comments/1y8k795/thats_too_much_mate/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/dankmemes #4 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (337 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title \"That's too much mate\". Three subtitled stills from a Fantastic Four film, re-captioned: 'We attempted to negotiate, but Galactus, he asked too high a price.' / 'Well, what does he want?' / 'He wanted people to stop arguing when they don't know what they're talking about'. Film stills, not footage; no network bug. r/dankmemes #2 (a hard-no skip) and #3 (film-footage skip) were not used, and #4 is this post. Safety-checked this run (image viewed).",
+      "credit": "posted by u/MahmoudAO on r/dankmemes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "what-a-year-2026-grave",
+      "name": "What a Year: 2026 at the Grave of My Sanity",
+      "title": "'MY SANITY, MY JOB, PEACE, HOPE, DREAMS.' / '2026': THE GRAVESIDE PEACE-SIGN TEMPLATE SUMS UP THE YEAR",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y8i530/what_a_year_huh/",
+      "source_name": "Reddit r/memes /u/MahmoudAO",
+      "image_url": "https://i.redd.it/s9wl6gvork4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/MahmoudAO on r/memes, 2026-11-29T16:04:12+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 8,
+          "url": "https://www.reddit.com/r/memes/comments/1y8i530/what_a_year_huh/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #8 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (1,650 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'What a year, huh'. The graveside peace-sign photo template: the headstone reads 'My sanity, my job, peace, hope, dreams.' and the smiling man crouching beside it is labeled '2026'. Long-running template; nothing unsafe. Safety-checked this run (image viewed).",
+      "credit": "posted by u/MahmoudAO on r/memes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "do-you-want-to-join-my-religion-cat",
+      "name": "'Do You Want to Join My Religion?' Cat",
+      "title": "'DO YOU WANT TO JOIN MY RELIGION?' 'WHAT'S YOUR RELIGION?' [A CAT REACHING FOR A TOY] 'I'M INTERESTED'",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y85ajn/me_irl/",
+      "source_name": "Reddit r/me_irl /u/Notmyrealname5282",
+      "image_url": "https://i.redd.it/d4w51jht8h4i1.jpeg",
+      "first_seen": "2026-11-28",
+      "first_seen_basis": "Reddit post by u/Notmyrealname5282 on r/me_irl, 2026-11-29T04:13:05+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "me_irl",
+          "rank": 7,
+          "url": "https://www.reddit.com/r/me_irl/comments/1y85ajn/me_irl/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/me_irl #7 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (1,129 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). A text-message-style exchange ('Do you want to join my religion?' / 'What's your religion?' / 'I'm interested') where the answer is a photo of a cat standing on its hind legs reaching for a feather toy while another cat watches. Cats only; the bubbles are a joke format, not a real private conversation with names. Safety-checked this run (image viewed).",
+      "credit": "posted by u/Notmyrealname5282 on r/me_irl",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "gambling-ads-call-it-trades-kalshi",
+      "name": "Gambling Ads Calling It 'Trades'",
+      "title": "'ME WHENEVER I HEAR ANOTHER GOD FORSAKEN GAMBLING AD PROMOTE THEIR GAMBLING AS \"TRADES\"': THE MR. INCREDIBLE TWO-PANEL",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y8vkn2/looking_at_you_kalshi/",
+      "source_name": "Reddit r/memes /u/Alternative_Mode9972",
+      "image_url": "https://i.redd.it/zgem9uibnn4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/Alternative_Mode9972 on r/memes, 2026-11-30T01:45:03+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 9,
+          "url": "https://www.reddit.com/r/memes/comments/1y8vkn2/looking_at_you_kalshi/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #9 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (1,349 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'Looking at YOU, Kalshi'. Two Mr. Incredible stills (The Incredibles, animated) with profane subtitles telling the ad to be quiet, under 'Me whenever I hear another god forsaken gambling ad promote their gambling as \"trades\"'. A joke about ad wording, not a claim about a person. Animated stills. Safety-checked this run (image viewed).",
+      "credit": "posted by u/Alternative_Mode9972 on r/memes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "biker-mice-from-mars-new-kids-show",
+      "name": "'We Need a New Kids Show': Biker Mice From Mars",
+      "title": "'ALRIGHT GENTLEMEN, WE NEED A NEW KIDS SHOW.' 'BIKER MICE' ... 'BIKER MICE FROM MARS': THE EXECUTIVES COMIC",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y8pqrk/me_irl/",
+      "source_name": "Reddit r/me_irl /u/oranke_dino",
+      "image_url": "https://i.redd.it/jbatf22dbm4i1.jpeg",
+      "first_seen": "2026-11-29",
+      "first_seen_basis": "Reddit post by u/oranke_dino on r/me_irl, 2026-11-29T21:16:15+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "me_irl",
+          "rank": 8,
+          "url": "https://www.reddit.com/r/me_irl/comments/1y8pqrk/me_irl/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/me_irl #8 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (819 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Three-panel black-and-white rage-comic of TV executives: 'Alright gentlemen, we need a new kids show.' / 'Biker Mice' (unimpressed) / 'Biker Mice From Mars' (shocked delight), joking about the 1990s cartoon's name. Drawings only; 'kids show' refers to a cartoon, no minors depicted. Safety-checked this run (image viewed).",
+      "credit": "posted by u/oranke_dino on r/me_irl",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
+    {
+      "id": "pecan-pie-my-god-i-get-it",
+      "name": "Pecan Pie as an Adult: 'My God, I Get It'",
+      "title": "'ME AFTER TRYING PECAN PIE FOR THE FIRST TIME SINCE I WAS A KID (KID ME DIDN'T LIKE IT):' 'MY GOD, I GET IT'",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y80cxb/trying_pecan_pie_for_the_first_time_in_20_years/",
+      "source_name": "Reddit r/memes /u/Professional_Bank_22",
+      "image_url": "https://i.redd.it/92pxiayszf4i1.jpeg",
+      "first_seen": "2026-11-28",
+      "first_seen_basis": "Reddit post by u/Professional_Bank_22 on r/memes, 2026-11-29T00:00:46+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 11,
+          "url": "https://www.reddit.com/r/memes/comments/1y80cxb/trying_pecan_pie_for_the_first_time_in_20_years/",
+          "checked": "2026-11-30"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #11 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (1,228 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'Trying pecan pie for the first time in 20 years'. A Thanksgiving-weekend reaction: a subtitled TV still of an awestruck older man in a crowd ('My God, I Get It') under 'Me after trying pecan pie for the first time since I was a kid (kid me didn't like it):'. TV still, not footage; no network bug. 'Kid' refers to the poster's younger self. Safety-checked this run (image viewed).",
+      "credit": "posted by u/Professional_Bank_22 on r/memes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
     {
       "id": "ela-esperando-pra-me-beijar",
       "name": "Ela Esperando pra Me Beijar (Talking About My Hyperfixation)",
@@ -78,7 +394,6 @@
       "notes": "Nov 29 ~12:30 AM PT midnight rebuild (no repeats from Nov 28 daily): text post by @comfortcafex, Nov 28 10:57 AM PT: 331,193 views / 11,962 likes / 3,386 quotes / 1,074 replies per X's public counts at ~12:25 AM PT Nov 29. People quote it with reactions to their own avatar (cheering, horror GIFs, 'no thanks'); X News story 2126936559614369799 updated 11:14 PM PT Nov 28. Text only; shown as a self-rendered attributed post card (not a screenshot). Nothing unsafe in the post itself. 6 AM PT Nov 29 refresh: 475,759 views / 16,556 likes / 4,632 quotes (X API).",
       "credit": "posted by @comfortcafex on X",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -108,7 +423,6 @@
       "notes": "Nov 29 ~12:30 AM PT midnight rebuild (no repeats from Nov 28 daily): r/memes #1 by score among posts since Nov 28 4 AM PT (9,919 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 29). Post title 'Next weeks developments'. The giant-vs-tiny-warrior fantasy-art template: a towering armored giant labeled 'Rockstar with all its resources and power' faces a tiny knight labeled '\"Claude, make GTA 7 with no mistakes\"', riding the GTA VI release week and AI coding jokes. Fantasy illustration, no real people. Safety-checked this run (image viewed).  6 AM PT Nov 29 re-rank (arctic-shift scores read ~6:14 AM PT, posts since Nov 27 PT): r/memes #2 (9,919 upvotes) behind the Chrome/Firefox bell curve (10,042).",
       "credit": "posted by u/ZealousidealChain473 on r/memes",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -167,7 +481,6 @@
       "notes": "Nov 29 ~12:30 AM PT midnight rebuild (no repeats from Nov 28 daily): r/dankmemes #1 by score among posts since Nov 28 4 AM PT (3,020 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 29). Post title 'Already sick of AI'. A Star Wars (1977) cantina film still of the bartender refusing droids, captioned as an anti-AI joke. Film still, not footage. Safety-checked this run (image viewed).  6 AM PT Nov 29 re-rank (arctic-shift scores read ~6:14 AM PT, posts since Nov 27 PT): r/dankmemes #1 (3,752).",
       "credit": "posted by u/govint on r/dankmemes",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -227,7 +540,6 @@
       "notes": "Nov 29 ~12:30 AM PT midnight rebuild (no repeats from Nov 28 daily): r/me_irl #2 by score among posts since Nov 28 4 AM PT (7,386 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 29). Two Wojak drawings: a crying one for missed goals, a flat 'ok' one in a fleece vest for met goals. The image carries an @WallStreetOasis watermark, so it was likely made by Wall Street Oasis; MemeStand credits the Reddit post it ranked from. Drawings only. Safety-checked this run (image viewed).  6 AM PT Nov 29 re-rank (arctic-shift scores read ~6:14 AM PT, posts since Nov 27 PT): r/me_irl #1 (16,514).",
       "credit": "posted by u/Queasy-Ticket4384 on r/me_irl",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -7287,7 +7599,6 @@
       "first_seen_basis": "X post by @starssvy, 2026-11-16T20:31Z",
       "credit": "posted by @starssvy on X",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ]
@@ -7959,7 +8270,6 @@
       "notes": "Nov 29 6 AM PT main refresh: @stxvxn_8381 'this gif ???' (Nov 28 2:35 PM PT): 1,930,333 views / 60,412 likes / 1,000 quotes / 13,013 bookmarks (X API). People re-post the same GIF with their own captions (X News story 2127025145797611736). The GIF's media id dates to about Nov 27 1:38 AM PT, so someone uploaded it earlier; the maker isn't documented (X News says it comes from Chinese animation, not verified). Credit is 'posted by' the largest post. GIF frames viewed: a CG yellow creature leaning on a wall, a hand pats its head, it sticks out its tongue. Nothing unsafe in the GIF; some quote captions elsewhere are suggestive and are not shown.",
       "credit": "posted by @stxvxn_8381 on X",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -7989,7 +8299,6 @@
       "notes": "Nov 29 6 AM PT main refresh: r/memes #1 by score among posts since Nov 27 PT (10,042 upvotes per the arctic-shift Reddit archive API, read ~6:14 AM PT). IQ bell-curve drawing: a Chrome-logo character at the low end, a Brave-logo character in the middle, a hooded Firefox-logo character at the high end. Drawings only; image viewed, nothing unsafe.",
       "credit": "posted by u/PressureCalm7971 on r/memes",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -8019,7 +8328,6 @@
       "notes": "Nov 29 6 AM PT main refresh: r/memes #3 by score among posts since Nov 27 PT (9,490 upvotes per the arctic-shift Reddit archive API, read ~6:14 AM PT). A white cat staring into the camera with the caption. Image viewed, nothing unsafe.",
       "credit": "posted by u/Accomplished-Bug4687 on r/memes",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -8061,7 +8369,6 @@
       "notes": "Nov 29 6 AM PT main refresh: @Schaffrillas' call post ('THE 7TH ANNUAL DON CHEADLE DAY HAS BEGUN ... PLEASE PHOTOSHOP THIS PHOTO OF DON CHEADLE INTO WACKY SCENARIOS'), Nov 28 9:00 PM PT: 82,072 views / 5,509 likes (X API). X recent counts for '#DonCheadleDay OR \"Don Cheadle Day\"': 1,143 posts from 9 PM PT Nov 28 to 6:17 AM PT Nov 29 (317, 195, 117, 94, 85, 51, 95, 63, 102 per hour). Many separate edits by different people (GTA VI cover by @bugloaf, 'Best Picture 2027' by @M1cioo, 'Residon Evil', '12 Angry Cheadles'). Image is the call post's cut-out photo of Don Cheadle, hotlinked (likely a professional photo, so not stored here). Friendly birthday tradition, not mockery; nothing unsafe.",
       "credit": "@Schaffrillas on X",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -8091,7 +8398,6 @@
       "notes": "Nov 29 6 AM PT main refresh: r/me_irl #2 by score among posts since Nov 27 PT (8,405 upvotes per the arctic-shift Reddit archive API, read ~6:14 AM PT). Video: a man in a cap and jacket sips from a cup in a living room under the caption; TikTok watermark @_trev50k (likely the creator; not verified, so MemeStand credits the Reddit post). Thumbnail is Reddit's video preview frame. He appears in his own video and is not mocked; nothing unsafe. Picked for the 10th daily slot over r/dankmemes #2 (same score, 856 upvotes) on real engagement.",
       "credit": "posted by u/doremonn916 on r/me_irl",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
