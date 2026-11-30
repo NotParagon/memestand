@@ -3887,6 +3887,47 @@
       "checked": "2026-11-22T01:00:00-08:00",
       "original_url": "https://www.tumblr.com/trigona-necrophaga/809460150915203072/my-devoted-but-dangerously-unstable-knight-will-be"
     },
+    "my-moon-my-meow-cat": {
+      "name": "My Moon, My Meow (Cat Version)",
+      "ids": [
+        "my-moon-my-meow-cat"
+      ],
+      "status": "full",
+      "explainer": "A TikTok sound where a cartoon cat meows a high-pitched cover of \"My Moon My Man\". People play it over videos and photo slideshows of their own cats.",
+      "origin": "The sound comes from a short animated video posted by @playthisanimation on TikTok on November 26, 2026, captioned \"My Moon, My Meow. Cat Version\". It had about 3.4 million views by November 30, and the sound is listed on TikTok as an original sound by PlayThisAnimation.\n\nCat owners started using it the same day. Versions by @bodieprints (about 5.3 million views), @sleepy.eepy and @bby3urlzz use the same sound over their own cats. It is a cat spin on the earlier \"My Moon My Man\" couple-montage trend.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://www.tiktok.com/@playthisanimation/video/7712455642014895382",
+      "source_url": "https://www.tiktok.com/@playthisanimation/video/7712455642014895382",
+      "kym_url": null,
+      "credit": "@playthisanimation on TikTok",
+      "image": "images/my-moon-my-meow-cat.jpg",
+      "sources": [
+        {
+          "name": "@playthisanimation on TikTok (original sound video)",
+          "url": "https://www.tiktok.com/@playthisanimation/video/7712455642014895382"
+        },
+        {
+          "name": "@bodieprints on TikTok (own cat version)",
+          "url": "https://www.tiktok.com/@bodieprints/video/7712497908184059149"
+        },
+        {
+          "name": "@sleepy.eepy on TikTok (own cat version)",
+          "url": "https://www.tiktok.com/@sleepy.eepy/video/7712526193987194151"
+        },
+        {
+          "name": "@bby3urlzz on TikTok (own cat version)",
+          "url": "https://www.tiktok.com/@bby3urlzz/video/7713168873381580038"
+        },
+        {
+          "name": "Virlo: My moon my meow cat",
+          "url": "https://virlo.ai/trends/my-moon-my-meow-cat"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-30",
+      "checked": "2026-11-30T11:32:00-08:00"
+    },
     "needed-a-kiss-today": {
       "name": "Needed a Kiss Today",
       "ids": [
@@ -5409,6 +5450,47 @@
       "related": [],
       "written": "2026-11-20",
       "checked": "2026-11-20T01:05:00-08:00"
+    },
+    "then-pray-alone": {
+      "name": "Then Pray Alone",
+      "ids": [
+        "then-pray-alone"
+      ],
+      "status": "full",
+      "explainer": "A meme built on an animated TikTok in which a mother says her son Josh spent six hours on GTA 6 and zero minutes praying with her, and Josh yells, \"Then pray ALONE!\" People reuse the line and the \"six hours of ___, zero minutes to pray with me\" setup for whatever they spend too much time on, or put the clip over screenshots of their own game playtime.",
+      "origin": "The clip comes from a video posted by @praywitheemma (Emma's Chronicles) on TikTok on November 21, 2026, captioned \"6 hours on gta6?\". It had about 5.9 million views by November 30. Know Your Meme lists it as the origin; its entry is a submission, still being researched.\n\nOther people made their own versions within days: @dmw11132948513 posted an edit on November 23, @bbchopper2 used it the same day for a joke about very religious people, @limemation0 remade it with Vocaloid characters on November 26, and posters on X wrote their own \"six hours of ___, zero minutes to pray with me\" captions. The full original video also promotes a Christian screen-time app.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://www.tiktok.com/@praywitheemma/video/7710669363438734605",
+      "source_url": "https://www.tiktok.com/@praywitheemma/video/7710669363438734605",
+      "kym_url": "https://knowyourmeme.com/memes/then-pray-alone",
+      "credit": "@praywitheemma on TikTok",
+      "image": "images/then-pray-alone.jpg",
+      "sources": [
+        {
+          "name": "@praywitheemma on TikTok (original video)",
+          "url": "https://www.tiktok.com/@praywitheemma/video/7710669363438734605"
+        },
+        {
+          "name": "Know Your Meme: Then Pray Alone",
+          "url": "https://knowyourmeme.com/memes/then-pray-alone"
+        },
+        {
+          "name": "@dmw11132948513 on TikTok (edit)",
+          "url": "https://www.tiktok.com/@dmw11132948513/video/7711247163870776607"
+        },
+        {
+          "name": "@bbchopper2 on TikTok (own version)",
+          "url": "https://www.tiktok.com/@bbchopper2/video/7711346067899469069"
+        },
+        {
+          "name": "@limemation0 on TikTok (remake)",
+          "url": "https://www.tiktok.com/@limemation0/video/7712529704682605846"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-30",
+      "checked": "2026-11-30T11:32:00-08:00"
     },
     "thesis-monkey": {
       "name": "Thesis Monkey",

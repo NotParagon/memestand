@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:18:25-08:00",
+  "updated": "2026-11-30T11:33:34-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -352,6 +352,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7705632105266564366",
         "buffer_post_id": "6aefe7a8004e4879a79292f4",
         "sent_at": "2026-11-08T03:10:05.823Z"
+      }
+    },
+    "feed-auto-refreshes-lost-post": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2127485862170501519",
+        "buffer_post_id": "6b0dcf3a94bdb4cca7a23207",
+        "sent_at": "2026-11-30T11:32:10-08:00"
       }
     },
     "fifteen-bucks-little-man": {
