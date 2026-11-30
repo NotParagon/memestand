@@ -3047,6 +3047,51 @@
       "how_to_use": [],
       "checked": "2026-11-07T22:51:54-08:00"
     },
+    "jason-two-apples": {
+      "name": "Jason With Two Apples (#2apples)",
+      "ids": [
+        "jason-two-apples"
+      ],
+      "status": "full",
+      "explainer": "A meme based on a GTA 6 clip of the main character, Jason Duval, happily dancing while holding an apple in each hand, usually captioned \"That feeling when you got 2 apples.\" People remake it with two of anything (ice creams, coffees), draw their own versions, or use the caption for small joys.",
+      "origin": "Know Your Meme traces it to a video taken in Grand Theft Auto VI and posted on X by @_SchizoPosting on November 22, 2026, with the caption \"That feeling when you got 2 apples.\" It passed 164,000 likes within about a week.\n\nOver the next days people made their own versions: @Cosmic199X posted an edit on November 23, @SneezeFebreeze made a two-ice-cream version and @litteralyme0 a two-coffee version on November 24, and artists drew it, including @foobango, who posted a hand-drawn animation of Jason juggling two apples on November 28. Posts using the #2apples tag were still coming in on November 30, when Know Your Meme added an entry.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://x.com/foobango/status/2126677492929081657",
+      "source_url": "https://x.com/foobango/status/2126677492929081657",
+      "kym_url": "https://knowyourmeme.com/memes/jason-with-two-apples-2apples",
+      "credit": "@foobango on X",
+      "image": "images/jason-two-apples.jpg",
+      "sources": [
+        {
+          "name": "@foobango on X (hand-drawn animation shown here)",
+          "url": "https://x.com/foobango/status/2126677492929081657"
+        },
+        {
+          "name": "@_SchizoPosting on X (first viral clip)",
+          "url": "https://x.com/_SchizoPosting/status/2124601047020626131"
+        },
+        {
+          "name": "Know Your Meme: Jason With Two Apples / #2apples",
+          "url": "https://knowyourmeme.com/memes/jason-with-two-apples-2apples"
+        },
+        {
+          "name": "@SneezeFebreeze on X (ice cream version)",
+          "url": "https://x.com/SneezeFebreeze/status/2125096425537044890"
+        },
+        {
+          "name": "@litteralyme0 on X (coffee version)",
+          "url": "https://x.com/litteralyme0/status/2125145143934083579"
+        },
+        {
+          "name": "@Cosmic199X on X (edit)",
+          "url": "https://x.com/Cosmic199X/status/2124744365499183504"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-30",
+      "checked": "2026-11-30T15:30:00-08:00"
+    },
     "jensen-huang-spy": {
       "name": "Jensen Huang Spy",
       "ids": [
@@ -4252,6 +4297,47 @@
       "related": [],
       "written": "2026-11-17",
       "checked": "2026-11-28T19:20:00-08:00"
+    },
+    "one-day-little-viking": {
+      "name": "One Day Little Viking",
+      "ids": [
+        "one-day-little-viking"
+      ],
+      "status": "full",
+      "explainer": "A meme built on an AI-generated song in which a Viking father sings \"One day, little Viking, you'll stand by my side\" and his son answers \"One day, father, I will ride every tide.\" People quote the lyrics, sing it themselves, or put the song over their own videos, mostly as a joke about how sincere and over-the-top AI \"Viking music\" videos are.",
+      "origin": "The song comes from Iron Peak, an AI music project. Know Your Meme says the full music video went up on the Iron Peak YouTube channel on November 5, 2026, and a clip of a stadium performance was posted to the @iron.peak TikTok on November 12, 2026, where it had about 2.8 million views by November 30.\n\nIn late November other people made their own versions: @ilikeuncrider sang it on November 26, @business_vr3 posted two creatures singing it in the Backrooms on November 28, and @sound.crumbs posted a crying-listener video on November 29. On X, posters quote the lyrics. Know Your Meme added an entry for it on November 30.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://www.tiktok.com/@iron.peak/video/7707285758683516182",
+      "source_url": "https://www.tiktok.com/@iron.peak/video/7707285758683516182",
+      "kym_url": "https://knowyourmeme.com/memes/one-day-little-viking",
+      "credit": "@iron.peak on TikTok",
+      "image": "images/one-day-little-viking.jpg",
+      "sources": [
+        {
+          "name": "@iron.peak on TikTok (original clip)",
+          "url": "https://www.tiktok.com/@iron.peak/video/7707285758683516182"
+        },
+        {
+          "name": "Know Your Meme: One Day Little Viking",
+          "url": "https://knowyourmeme.com/memes/one-day-little-viking"
+        },
+        {
+          "name": "@ilikeuncrider on TikTok (own version)",
+          "url": "https://www.tiktok.com/@ilikeuncrider/video/7712582472151633175"
+        },
+        {
+          "name": "@business_vr3 on TikTok (own version)",
+          "url": "https://www.tiktok.com/@business_vr3/video/7713380016075181343"
+        },
+        {
+          "name": "@sound.crumbs on TikTok (own version)",
+          "url": "https://www.tiktok.com/@sound.crumbs/video/7713612455234096415"
+        }
+      ],
+      "related": [],
+      "written": "2026-11-30",
+      "checked": "2026-11-30T15:30:00-08:00"
     },
     "orange-cat-with-a-flip-flop-gif": {
       "name": "Orange Cat With a Flip-Flop GIF",
