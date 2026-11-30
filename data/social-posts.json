@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:23:19-08:00",
+  "updated": "2026-11-29T17:17:05-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -461,6 +461,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7706649671711673613",
         "buffer_post_id": "6af3852091300263f77f3956",
         "sent_at": "2026-11-10T20:57:45.430Z"
+      }
+    },
+    "he-tryna-ignore-it": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2127199927788863861",
+        "buffer_post_id": "6b0cc4ee7409e3e862c7e938",
+        "sent_at": "2026-11-29T16:36:00-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7713756790768274702",
+        "buffer_post_id": "6b0cc4f2ccd8867028450074",
+        "sent_at": "2026-11-29T16:36:30-08:00"
       }
     },
     "here-have-a-fart-fritter": {
