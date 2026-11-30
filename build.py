@@ -1774,6 +1774,8 @@ def origin_block(info, m):
         return "", ""
     return "".join(parts_html), " ".join(parts_plain)
 
+REPORT_LINKS_MAX = 5   # meme pages list at most this many daily-report links (latest first) plus a count
+
 def trending_block(info, base):
     """Why it's trending, from this meme's archive scores and ranks. Empty when none of that is on file."""
     mom = MOMENTUM.get(info.get("slug")) or {}
@@ -1792,12 +1794,21 @@ def trending_block(info, base):
             html_parts.append(f"<p>Peak rank: {peak_html}.</p>")
             plain_parts.append(f"Peak rank: {peak_plain}.")
         items, names = [], []
-        for d in reversed(days):
+        recent = list(reversed(days))[:REPORT_LINKS_MAX]
+        for d in recent:
             dd = datetime.date.fromisoformat(d)
             items.append(f'<li><a href="{base}archive/{e(d)}.html">Daily Meme Report, {fmt_long(dd)}</a></li>')
             names.append(fmt_long(dd))
-        html_parts.append("<h3>Daily meme reports featuring it</h3><ul>" + "".join(items) + "</ul>")
-        plain_parts.append("Daily meme reports: " + "; ".join(names) + ".")
+        if len(days) > len(recent):
+            # Long runs (a meme on the monthly list every day) would otherwise print one link per day.
+            # Show the latest few plus the total; the first-seen link above and the archive cover the rest.
+            n_more = len(days) - len(recent)
+            items.append(f'<li><a href="{base}archive/">{n_more} earlier daily report{"s" if n_more != 1 else ""} in the archive</a></li>')
+            html_parts.append(f"<h3>Daily meme reports featuring it ({len(days)})</h3><ul>" + "".join(items) + "</ul>")
+            plain_parts.append(f"Featured in {len(days)} daily meme reports; latest: " + "; ".join(names) + ".")
+        else:
+            html_parts.append("<h3>Daily meme reports featuring it</h3><ul>" + "".join(items) + "</ul>")
+            plain_parts.append("Daily meme reports: " + "; ".join(names) + ".")
     fs = (info.get("latest") or {}).get("first_seen")
     if fs:
         shown = pretty_day(fs)

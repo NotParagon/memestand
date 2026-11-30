@@ -1041,6 +1041,20 @@ def test_posted_pool_explainer_credits_posted_by_and_does_not_claim_a_creator():
     assert 'http-equiv="refresh"' in snow
 
 
+def test_daily_report_links_are_capped_with_a_count():
+    days = [f"2026-11-{d:02d}" for d in range(1, 31)]
+    html, plain = build.trending_block({"slug": "zz-cap-test", "days": days, "best": {}}, "../../")
+    assert html.count(">Daily Meme Report,") == build.REPORT_LINKS_MAX
+    assert "Daily meme reports featuring it (30)" in html
+    assert "Daily Meme Report, November 30, 2026" in html
+    assert "Daily Meme Report, November 2, 2026" not in html
+    assert f"{30 - build.REPORT_LINKS_MAX} earlier daily reports in the archive" in html
+    assert 'href="../../archive/2026-11-01.html"' in html   # first-seen link is kept
+    assert "Featured in 30 daily meme reports" in plain and "November 2, 2026" not in plain
+    short_html, _ = build.trending_block({"slug": "zz-cap-test", "days": days[:3], "best": {}}, "../../")
+    assert short_html.count(">Daily Meme Report,") == 3 and "earlier daily report" not in short_html
+
+
 def main():
     fns = [v for k, v in sorted(globals().items()) if k.startswith("test_") and callable(v)]
     for fn in fns:
