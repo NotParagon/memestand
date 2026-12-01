@@ -3048,6 +3048,53 @@
       "seo_title": "I Got So Mad Meme (TikTok Trend): Meaning & Origin | MemeStand",
       "meta_description": "The 'I got so mad' meme is a TikTok comment format bragging about absurd acts of anger, like throwing a fly hard enough to crack a window. Origin and examples."
     },
+    "i-hate-chess": {
+      "name": "I Hate Chess",
+      "seo_title": "I Hate Chess Meme (Bobby Fischer Photo and Elo Recreations) | MemeStand",
+      "meta_description": "The 'I hate chess' meme: Harry Benson's 1972 photo of an exhausted Bobby Fischer, paired with his line \"I hate chess,\" and remade by people posting their own slumped-against-the-wall photos next to their much lower Elo.",
+      "ids": [
+        "i-hate-chess"
+      ],
+      "status": "short",
+      "explainer": "A meme built on Harry Benson's photo of chess champion Bobby Fischer sitting slumped on the floor against a wall at the 1972 World Chess Championship, paired with a line Fischer said in a 2005 interview: \"I hate chess.\" The first versions joked that other athletes love their sport while chess players say they hate theirs. Then people began recreating the photo themselves: they slump against a wall in the same pose and put their own name and Elo rating above the shot (for example \"Ashmin Elo: 190\") next to \"Bobby Fischer Elo: 2785.\" Other remakes swap chess for something else, such as a bunny version (\"I hate carrots\"), a Roblox version (\"i hate RoChess\") and \"I ate chess.\"",
+      "origin": "The meme took off on TikTok in late November 2026. Know Your Meme traces it to a November 21, 2026 TikTok by @ohhbi1a comparing athletes who say \"I genuinely enjoy playing my sport\" with chess players saying \"I hate chess,\" using the Fischer photo (about 807,000 views by December 1). The photo itself is a 1972 picture by photographer Harry Benson, and the quote comes from a 2005 Fischer interview.\n\nOn November 23, TikToker @124ashmin posted the first well-known recreation: himself slumped against a wall labeled \"Ashmin Elo: 190\" above \"Bobby Fischer Elo: 2785\" (about 723,000 views). This is the clip MemeStand credits. Others followed with their own versions, including @trevorlarcom's \"I ate chess\" (about 1.4 million views), @chess_mysteries, @ilikeuncrider, @deebvx, @daily.bunniess and Instagram user mrpeekygaming, who used a Rocket League rank instead of Elo.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://www.tiktok.com/@ohhbi1a/video/7710564982085274898",
+      "source_url": "https://www.tiktok.com/@124ashmin/video/7711400592110980354",
+      "credit": "@124ashmin on TikTok",
+      "image": "images/i-hate-chess.jpg",
+      "kym_url": "https://knowyourmeme.com/memes/i-hate-chess",
+      "sources": [
+        {
+          "name": "@124ashmin on TikTok ('I hate chess' recreation, Nov 23)",
+          "url": "https://www.tiktok.com/@124ashmin/video/7711400592110980354"
+        },
+        {
+          "name": "@ohhbi1a on TikTok (athletes vs chess players, Nov 21)",
+          "url": "https://www.tiktok.com/@ohhbi1a/video/7710564982085274898"
+        },
+        {
+          "name": "@trevorlarcom on TikTok ('I ate chess', Nov 28)",
+          "url": "https://www.tiktok.com/@trevorlarcom/video/7713259526354439437"
+        },
+        {
+          "name": "@ilikeuncrider on TikTok (Nov 29)",
+          "url": "https://www.tiktok.com/@ilikeuncrider/video/7713588497520610582"
+        },
+        {
+          "name": "mrpeekygaming on Instagram (Rocket League rank version)",
+          "url": "https://www.instagram.com/mrpeekygaming/p/DgNp8PnM-i1/"
+        },
+        {
+          "name": "Know Your Meme: I Hate Chess",
+          "url": "https://knowyourmeme.com/memes/i-hate-chess"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T15:19:48-08:00"
+    },
     "i-was-your-age-once-mom": {
       "name": "I Was Your Age Once (Mom, You Never Had to Deal With...)",
       "ids": [
