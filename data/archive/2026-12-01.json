@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:12-08:00",
+  "updated": "2026-12-01T02:17-08:00",
   "daily": [
     {
       "rank": 1,
@@ -22,7 +22,7 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (26,030 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Not saying the USA is perfect, but it’s nowhere near a third world country'. The Joker subway photo template: Joaquin Phoenix's Joker, sitting calmly, is labeled 'People who actually live in third world countries'; the man gesturing beside him is labeled 'Redditors online complaining about the USA being a third world country whenever a minor inconvenience happens'. A set photo template, not film footage; nobody private is mocked. Safety-checked this run (image viewed). The same user posted the same image to r/dankmemes (1y9bkf7, 773 upvotes); that is a crosspost, not a separate copy.",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (26,030 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Not saying the USA is perfect, but it’s nowhere near a third world country'. The Joker subway photo template: Joaquin Phoenix's Joker, sitting calmly, is labeled 'People who actually live in third world countries'; the man gesturing beside him is labeled 'Redditors online complaining about the USA being a third world country whenever a minor inconvenience happens'. A set photo template, not film footage; nobody private is mocked. Safety-checked this run (image viewed). The same user posted the same image to r/dankmemes (1y9bkf7, 773 upvotes); that is a crosspost, not a separate copy. Dec 1 ~2:20 AM PT light recheck: r/memes #1 by the same method (26,030 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "Redditors Calling the USA a Third World Country"
     },
     {
@@ -41,7 +41,7 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (35,740 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a young man driving a car under the caption 'POV: it's 2050 and you forgot to pay the windshield subscription', a joke about car features sold as subscriptions. He is driving a car himself and appears in his own skit; he is not being mocked. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (35,740 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a young man driving a car under the caption 'POV: it's 2050 and you forgot to pay the windshield subscription', a joke about car features sold as subscriptions. He is driving a car himself and appears in his own skit; he is not being mocked. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/me_irl #1 by the same method (35,740 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "POV: You Forgot to Pay the Windshield Subscription"
     },
     {
@@ -60,11 +60,30 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,677 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'No one is perfect, world, no one'. Two-line caption 'Someone criticizes a rich person online.' / 'Their fans:' over a still of a bearded, screaming Leonardo DiCaprio (a film still, not footage; no network bug or letterboxing). Post title 'No one is perfect, world, no one'. No specific rich person is named. Safety-checked this run (image viewed).",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,677 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'No one is perfect, world, no one'. Two-line caption 'Someone criticizes a rich person online.' / 'Their fans:' over a still of a bearded, screaming Leonardo DiCaprio (a film still, not footage; no network bug or letterboxing). Post title 'No one is perfect, world, no one'. No specific rich person is named. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/dankmemes #2 by the same method (1,677 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "Criticize a Rich Person Online, Their Fans:"
     },
     {
       "rank": 4,
+      "id": "judge-nuclear-by-50-year-old-designs-solar",
+      "title": "'HOW RIDICULOUS WOULD THAT BE IF WE DID THE SAME THING WITH SOLAR PANELS?': THE THINKING GORILLA ON NUCLEAR POWER",
+      "image": "images/judge-nuclear-by-50-year-old-designs-solar.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9444h/fair_is_fair/",
+      "source_name": "Reddit r/memes /u/Comfortable_Tutor_43",
+      "credit": "posted by u/Comfortable_Tutor_43 on r/memes",
+      "also": [],
+      "first_seen": "2026-11-30",
+      "score": 58.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,212 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Fair is fair'. Thinking-gorilla photo with the caption 'Many folk think it is ok to judge modern nuclear technology by 50 year old designs' / 'How ridiculous would that be if we did the same thing with solar panels?'. Post title 'Fair is fair'. An energy-policy joke; no person or party is attacked. Small imgflip generator mark only. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/memes #3 by the same method (5,023 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
+      "name": "Judging Nuclear by 50-Year-Old Designs"
+    },
+    {
+      "rank": 5,
       "id": "1999-spent-10-on-an-album",
       "title": "IT'S 1999, NO SPOTIFY, $10 SPENT ON AN ALBUM, AND 3 TRACKS IN IT'S BAD: THE CRYING-HEADPHONES MAN",
       "image": "images/1999-spent-10-on-an-album.jpg",
@@ -79,68 +98,11 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #3 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (7,186 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Text over the familiar photo of a man in headphones with a tear on his cheek: 'It's 1999, Spotify and iTunes don't exist yet. You've just spent $10 on an album. 3 tracks in and you realize it fucking sucks'. The caption has one profanity, so the headline describes it rather than quoting it. A long-running reaction photo; nothing unsafe. Safety-checked this run (image viewed).",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #3 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (7,186 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Text over the familiar photo of a man in headphones with a tear on his cheek: 'It's 1999, Spotify and iTunes don't exist yet. You've just spent $10 on an album. 3 tracks in and you realize it fucking sucks'. The caption has one profanity, so the headline describes it rather than quoting it. A long-running reaction photo; nothing unsafe. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/me_irl #3 by the same method (7,186 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "It's 1999 and the $10 Album Sucks"
     },
     {
-      "rank": 5,
-      "id": "all-i-want-for-christmas-not-70-percent-rent",
-      "title": "'ALL I WANT FOR CHRISTMAS IS TO NOT SPEND 70% OF MY PAYCHECK ON RENT': MARIAH CAREY SEASON MEETS THE RENT",
-      "image": "images/all-i-want-for-christmas-not-70-percent-rent.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y917gi/and_feel_free_to_throw_in_some_groceries_in_my/",
-      "source_name": "Reddit r/memes /u/Mimi_the_memer",
-      "credit": "posted by u/Mimi_the_memer on r/memes",
-      "also": [],
-      "first_seen": "2026-11-29",
-      "score": 54.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #5 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,399 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'and feel free to throw in some groceries in my stockings!'. Impact-font caption 'ALL I WANT FOR CHRISTMAS IS' / 'TO NOT SPEND 70% OF MY PAYCHECK ON RENT' on a photo of Mariah Carey in a red Santa outfit. Post title 'and feel free to throw in some groceries in my stockings!'. A still photo, no network bug; a joke about rent, not about her. Safety-checked this run (image viewed).",
-      "name": "All I Want for Christmas Is to Not Spend 70% on Rent"
-    },
-    {
       "rank": 6,
-      "id": "gta-vi-traffic-doing-missions",
-      "title": "'GTA VI TRAFFIC WHEN YOU'RE DOING ABSOLUTELY NOTHING' VS 'WHEN YOU'RE DOING MISSIONS': EMPTY STREET, THEN GRIDLOCK",
-      "image": "images/gta-vi-traffic-doing-missions.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y96dbu/not_trying_to_get_violent_or_irredeemable_so_im/",
-      "source_name": "Reddit r/dankmemes /u/MikeisTOOOTALLL",
-      "credit": "posted by u/MikeisTOOOTALLL on r/dankmemes",
-      "also": [],
-      "first_seen": "2026-11-30",
-      "score": 54.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #4 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (875 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Not trying to get Violent or Irredeemable so I’m going to relax……'. Two photos: an empty tree-lined street under 'GTA VI traffic when you're doing absolutely nothing', and a jammed highway under 'GTA VI traffic when you're doing missions'. Real-world photos, not game footage; nothing unsafe. A different joke from the Nov 30 GTA VI gangsters entry. Safety-checked this run (image viewed).",
-      "name": "GTA VI Traffic When You're Doing Missions"
-    },
-    {
-      "rank": 7,
-      "id": "judge-nuclear-by-50-year-old-designs-solar",
-      "title": "'HOW RIDICULOUS WOULD THAT BE IF WE DID THE SAME THING WITH SOLAR PANELS?': THE THINKING GORILLA ON NUCLEAR POWER",
-      "image": "images/judge-nuclear-by-50-year-old-designs-solar.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y9444h/fair_is_fair/",
-      "source_name": "Reddit r/memes /u/Comfortable_Tutor_43",
-      "credit": "posted by u/Comfortable_Tutor_43 on r/memes",
-      "also": [],
-      "first_seen": "2026-11-30",
-      "score": 52.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,212 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Fair is fair'. Thinking-gorilla photo with the caption 'Many folk think it is ok to judge modern nuclear technology by 50 year old designs' / 'How ridiculous would that be if we did the same thing with solar panels?'. Post title 'Fair is fair'. An energy-policy joke; no person or party is attacked. Small imgflip generator mark only. Safety-checked this run (image viewed).",
-      "name": "Judging Nuclear by 50-Year-Old Designs"
-    },
-    {
-      "rank": 8,
       "id": "pov-that-one-drop-of-oil-frying-pan",
       "title": "'POV: THAT ONE DROP OF OIL IN YOUR FRYING PAN': A TINY EDITED FIGURE SLIDES ACROSS THE PAN",
       "image": "images/pov-that-one-drop-of-oil-frying-pan.jpg",
@@ -151,12 +113,50 @@
       "credit": "posted by u/Inevitable_Truth5200 on r/me_irl",
       "also": [],
       "first_seen": "2026-11-30",
-      "score": 50.0,
+      "score": 54.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (3,205 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a woman cooking in pajamas, with a tiny edited figure on the counter by the pan, under 'POV: that one drop of oil in your frying pan'. She appears in her own skit; nothing unsafe in the frame. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (3,205 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a woman cooking in pajamas, with a tiny edited figure on the counter by the pan, under 'POV: that one drop of oil in your frying pan'. She appears in her own skit; nothing unsafe in the frame. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/me_irl #4 by the same method (6,840 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "POV: That One Drop of Oil in Your Frying Pan"
+    },
+    {
+      "rank": 7,
+      "id": "all-i-want-for-christmas-not-70-percent-rent",
+      "title": "'ALL I WANT FOR CHRISTMAS IS TO NOT SPEND 70% OF MY PAYCHECK ON RENT': MARIAH CAREY SEASON MEETS THE RENT",
+      "image": "images/all-i-want-for-christmas-not-70-percent-rent.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1y917gi/and_feel_free_to_throw_in_some_groceries_in_my/",
+      "source_name": "Reddit r/memes /u/Mimi_the_memer",
+      "credit": "posted by u/Mimi_the_memer on r/memes",
+      "also": [],
+      "first_seen": "2026-11-29",
+      "score": 52.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #5 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,399 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'and feel free to throw in some groceries in my stockings!'. Impact-font caption 'ALL I WANT FOR CHRISTMAS IS' / 'TO NOT SPEND 70% OF MY PAYCHECK ON RENT' on a photo of Mariah Carey in a red Santa outfit. Post title 'and feel free to throw in some groceries in my stockings!'. A still photo, no network bug; a joke about rent, not about her. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/memes #6 by the same method (4,399 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
+      "name": "All I Want for Christmas Is to Not Spend 70% on Rent"
+    },
+    {
+      "rank": 8,
+      "id": "gta-vi-traffic-doing-missions",
+      "title": "'GTA VI TRAFFIC WHEN YOU'RE DOING ABSOLUTELY NOTHING' VS 'WHEN YOU'RE DOING MISSIONS': EMPTY STREET, THEN GRIDLOCK",
+      "image": "images/gta-vi-traffic-doing-missions.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y96dbu/not_trying_to_get_violent_or_irredeemable_so_im/",
+      "source_name": "Reddit r/dankmemes /u/MikeisTOOOTALLL",
+      "credit": "posted by u/MikeisTOOOTALLL on r/dankmemes",
+      "also": [],
+      "first_seen": "2026-11-30",
+      "score": 52.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #4 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (875 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Not trying to get Violent or Irredeemable so I’m going to relax……'. Two photos: an empty tree-lined street under 'GTA VI traffic when you're doing absolutely nothing', and a jammed highway under 'GTA VI traffic when you're doing missions'. Real-world photos, not game footage; nothing unsafe. A different joke from the Nov 30 GTA VI gangsters entry. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/dankmemes #5 by the same method (875 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
+      "name": "GTA VI Traffic When You're Doing Missions"
     },
     {
       "rank": 9,
@@ -170,11 +170,11 @@
       "credit": "posted by u/PJ-The-Awesome on r/dankmemes",
       "also": [],
       "first_seen": "2026-11-30",
-      "score": 50.0,
+      "score": 48.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (626 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'And this is objectively one of the LESS bad options.'. Caption '\"I WISH POKEMON WERE REAL\" MFS WHEN A TYRANITAR LEVELS THEIR ENTIRE CITY:' over a still of streamer IShowSpeed covering his mouth in shock (a widely used reaction image of a public figure). Post title 'And this is objectively one of the LESS bad options.'. Nothing unsafe; small imgflip generator mark only. Safety-checked this run (image viewed).",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (626 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'And this is objectively one of the LESS bad options.'. Caption '\"I WISH POKEMON WERE REAL\" MFS WHEN A TYRANITAR LEVELS THEIR ENTIRE CITY:' over a still of streamer IShowSpeed covering his mouth in shock (a widely used reaction image of a public figure). Post title 'And this is objectively one of the LESS bad options.'. Nothing unsafe; small imgflip generator mark only. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/dankmemes #7 by the same method (626 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "'I Wish Pokemon Were Real' vs a Tyranitar"
     },
     {
@@ -193,7 +193,7 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #8 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,044 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'It's all just boiling water'. Two re-captioned animated stills of Family Guy clowns: 'They say fusion is supposed to be the most powerful and fuel efficient source of electricty in the entire wor...' / 'And shit, it's going to be just boiling water again isn't it? It's going to be boiling water.' (spelling as posted). Post title \"It's all just boiling water\". Animated stills with no network bug or letterboxing; the joke is that power plants mostly boil water to spin turbines. Safety-checked this run (image viewed).",
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #8 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,044 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'It's all just boiling water'. Two re-captioned animated stills of Family Guy clowns: 'They say fusion is supposed to be the most powerful and fuel efficient source of electricty in the entire wor...' / 'And shit, it's going to be just boiling water again isn't it? It's going to be boiling water.' (spelling as posted). Post title \"It's all just boiling water\". Animated stills with no network bug or letterboxing; the joke is that power plants mostly boil water to spin turbines. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/memes #8 by the same method (4,044 upvotes per arctic-shift, read ~2:15 AM PT Dec 1).",
       "name": "Fusion Power? It's Going to Be Boiling Water"
     }
   ],
