@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:21:59-08:00",
+  "updated": "2026-11-30T16:17:59-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -539,6 +539,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7711210602131180813",
         "buffer_post_id": "6b03b933c72676f5e983267a",
         "sent_at": "2026-11-23T03:56:13.002Z"
+      }
+    },
+    "jason-two-apples": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2127545893196910988",
+        "buffer_post_id": "6b0e0720cc1c975dc369f091",
+        "sent_at": "2026-11-30T15:30:43-08:00"
       }
     },
     "jensen-huang-spy": {
