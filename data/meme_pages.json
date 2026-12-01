@@ -1,6 +1,28 @@
 {
   "_doc": "Persistent per-meme explainer store for the /meme/<slug>/ pages, keyed by slug. build.py reads it and never regenerates written text. ids = candidate ids that map to this page (keep the slug forever). status: 'full' (real explanation + origin with sources) or 'short' (only what is known). Text must follow UPDATE.md 'Legal rules' and 'Meme pages': neutral, factual, attributed, no invented origins. Fields: explainer = 2-4 sentence plain-English meaning; origin = who/where/when if verified and how it spread, in our own words ('\\n\\n' between paragraphs); origin_confirmed = true only if the first post/creator is documented, false if unknown (the page then says so), null = not yet researched and must not be labeled the original; how_to_use = 0-2 captions that exactly equal a source card_text or post-card quote tied to a direct post URL (explainer and origin prose are not evidence; [] if none); original_url = verified creator post when one is documented (View original uses it only when origin_confirmed is true; never drop it on a refresh); sources = [{name,url}] links that back the text (must return 200); checked = ISO datetime (PT) the text was last written or reviewed (feeds dateModified + sitemap lastmod). build.py adds a stub (explainer null) for any new ranked meme; the daily routine fills it in (UPDATE.md step 5). Optional seo_title is the full public title (do not append another brand suffix). Optional meta_description replaces the generated meta description. A written explainer or origin stays on /meme/<slug>/ after the meme leaves the ranked lists. An entry with a written date stays too, so a meme that has ranked keeps its page after it drops, even before the explainer is filled in. An entry with no text and no written date does not get a page. Sitemap lastmod and dateModified use checked when it is set. datePublished is the start of the first-seen Pacific day (the written date, or the earliest archive day) and is never later than dateModified. Know Your Meme is an explainer, not the original post. Optional credit and image are used when the meme is not in a ranking snapshot (a posted pool item). For credit_kind posted_by, credit is 'Posted by @handle on X' and never claims they created it. build.py also writes a small alias page at /meme/<id>/ for every ids[] value (and any other mapped alias) that differs from the canonical slug, so social captions that used the candidate id do not 404. Alias pages point at the canonical URL and are not listed in the A-Z index or the sitemap. Existing canonical URLs are never renamed or deleted.",
   "memes": {
+    "1999-spent-10-on-an-album": {
+      "name": "It's 1999 and the $10 Album Sucks",
+      "ids": [
+        "1999-spent-10-on-an-album"
+      ],
+      "status": "short",
+      "explainer": "Text over the well-known photo of a man in headphones with a tear on his cheek: in 1999, before Spotify and iTunes, you paid $10 for an album and realized three tracks in that it was bad. It's a nostalgia joke about being stuck with a purchase you couldn't skip or stream around.",
+      "origin": "Posted by u/EzamArya on r/me_irl on November 30, 2026 (6:21 AM PT) with the subreddit's usual title 'me_irl'. It was #3 on r/me_irl by score among the posts from the previous ~32 hours that MemeStand checked, with about 7,186 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. The crying-headphones photo is a long-running reaction image. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y99b5z/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/EzamArya on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1y99b5z/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
+    },
     "affleck-i-voted-smoking": {
       "name": "Ben Affleck 'I Voted' Smoking Update",
       "ids": [
@@ -243,6 +265,28 @@
       "related": [],
       "written": "2026-11-04",
       "checked": "2026-11-07T22:51:54-08:00"
+    },
+    "all-i-want-for-christmas-not-70-percent-rent": {
+      "name": "All I Want for Christmas Is to Not Spend 70% on Rent",
+      "ids": [
+        "all-i-want-for-christmas-not-70-percent-rent"
+      ],
+      "status": "short",
+      "explainer": "A photo of Mariah Carey in a red Santa outfit with the caption 'All I want for Christmas is to not spend 70% of my paycheck on rent', riffing on her holiday song. The joke is about housing costs eating most of a paycheck, timed for the start of Christmas-song season.",
+      "origin": "Posted by u/Mimi_the_memer on r/memes on November 29, 2026 (10:39 PM PT) with the title 'and feel free to throw in some groceries in my stockings!'. It was #5 on r/memes by score among the posts from the previous ~32 hours that MemeStand checked, with about 4,399 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1y917gi/and_feel_free_to_throw_in_some_groceries_in_my/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Mimi_the_memer on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1y917gi/and_feel_free_to_throw_in_some_groceries_in_my/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
     },
     "altman-apollo-4kb": {
       "name": "Apollo Had 4KB of RAM",
@@ -1513,6 +1557,28 @@
       "written": "2026-11-05",
       "checked": "2026-11-09T14:17:26-08:00"
     },
+    "criticize-rich-person-their-fans": {
+      "name": "Criticize a Rich Person Online, Their Fans:",
+      "ids": [
+        "criticize-rich-person-their-fans"
+      ],
+      "status": "short",
+      "explainer": "A two-line setup, 'Someone criticizes a rich person online.' and 'Their fans:', over a still of a screaming, bearded Leonardo DiCaprio from a film. The joke is how fiercely fans defend wealthy celebrities and founders from any criticism, as if it hurt them personally. No specific rich person is named.",
+      "origin": "Posted by u/MahmoudAO on r/dankmemes on November 30, 2026 (8:03 AM PT) with the title 'No one is perfect, world, no one'. It was #2 on r/dankmemes by score among the posts from the previous ~32 hours that MemeStand checked, with about 1,677 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y9btxd/no_one_is_perfect_world_no_one/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/MahmoudAO on r/dankmemes",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1y9btxd/no_one_is_perfect_world_no_one/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
+    },
     "cyber-attack-faulty-router": {
       "name": "It Was Just a Faulty Router",
       "ids": [
@@ -2084,6 +2150,28 @@
       "written": "2026-11-18",
       "checked": "2026-11-18T07:20:00-08:00"
     },
+    "forgot-to-pay-windshield-subscription-2050": {
+      "name": "POV: You Forgot to Pay the Windshield Subscription",
+      "ids": [
+        "forgot-to-pay-windshield-subscription-2050"
+      ],
+      "status": "short",
+      "explainer": "A short skit video captioned 'POV: it's 2050 and you forgot to pay the windshield subscription', showing a young man driving. It jokes about carmakers and apps putting basic features behind monthly subscriptions, imagining a future where even the windshield is paywalled.",
+      "origin": "Posted by u/avamich11 on r/me_irl on November 30, 2026 (4:55 AM PT) as a video with the subreddit's usual title 'me_irl'. It was #1 on r/me_irl by score among the posts from the previous ~32 hours that MemeStand checked, with about 35,740 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. The person who filmed the skit isn't named in the post, so MemeStand credits the Reddit poster. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/avamich11 on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
+    },
     "frutiger-aero-yams": {
       "name": "Frutiger Aero Yams",
       "ids": [
@@ -2121,6 +2209,28 @@
       "related": [],
       "written": "2026-11-04",
       "checked": "2026-11-07T23:13:29-08:00"
+    },
+    "fusion-its-going-to-be-boiling-water": {
+      "name": "Fusion Power? It's Going to Be Boiling Water",
+      "ids": [
+        "fusion-its-going-to-be-boiling-water"
+      ],
+      "status": "short",
+      "explainer": "Two re-captioned animated stills of clowns from Family Guy: one says fusion is supposed to be the most powerful and efficient source of electricity, and the other realizes it will just be boiling water again. The joke is that most power plants, nuclear and fusion included, end up heating water into steam to spin turbines.",
+      "origin": "Posted by u/EaterOfSeagull on r/memes on November 30, 2026 (8:53 AM PT) with the title \"It's all just boiling water\". It was #8 on r/memes by score among the posts from the previous ~32 hours that MemeStand checked, with about 4,044 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9d5r3/its_all_just_boiling_water/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/EaterOfSeagull on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1y9d5r3/its_all_just_boiling_water/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
     },
     "galactus-asked-too-high-a-price": {
       "name": "Galactus Asked Too High a Price",
@@ -2499,6 +2609,28 @@
       "related": [],
       "written": "2026-11-21",
       "checked": "2026-11-21T01:05:00-08:00"
+    },
+    "gta-vi-traffic-doing-missions": {
+      "name": "GTA VI Traffic When You're Doing Missions",
+      "ids": [
+        "gta-vi-traffic-doing-missions"
+      ],
+      "status": "short",
+      "explainer": "Two photos: an empty, tree-lined street labeled as GTA VI traffic when you're doing absolutely nothing, and a jammed highway labeled as GTA VI traffic when you're doing missions. It plays on the familiar open-world game feeling that traffic appears exactly when you're in a hurry, applied to the upcoming GTA VI.",
+      "origin": "Posted by u/MikeisTOOOTALLL on r/dankmemes on November 30, 2026 (3:59 AM PT) with the title 'Not trying to get Violent or Irredeemable so I’m going to relax……'. It was #4 on r/dankmemes by score among the posts from the previous ~32 hours that MemeStand checked, with about 875 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y96dbu/not_trying_to_get_violent_or_irredeemable_so_im/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/MikeisTOOOTALLL on r/dankmemes",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1y96dbu/not_trying_to_get_violent_or_irredeemable_so_im/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
     },
     "gus-fring-ai-assistants-not-same": {
       "name": "Gus Fring: First AI Assistants, We're Not the Same",
@@ -2912,6 +3044,28 @@
       "seo_title": "I Wish for Straight Teeth Meme (Wait, I Already Have Straight Teeth) | MemeStand",
       "meta_description": "\"I wish for straight teeth... Wait! I already have straight teeth\": the TikTok wish-gone-wrong skit that 180 creators remade in a week."
     },
+    "i-wish-pokemon-were-real-tyranitar": {
+      "name": "'I Wish Pokemon Were Real' vs a Tyranitar",
+      "ids": [
+        "i-wish-pokemon-were-real-tyranitar"
+      ],
+      "status": "short",
+      "explainer": "A caption about people who say they wish Pokemon were real, at the moment a Tyranitar levels their whole city, over a still of streamer IShowSpeed covering his mouth in shock. The joke is that real Pokemon would include some very destructive ones, not just cute companions.",
+      "origin": "Posted by u/PJ-The-Awesome on r/dankmemes on November 30, 2026 (2:18 AM PT) with the title 'And this is objectively one of the LESS bad options.'. It was #6 on r/dankmemes by score among the posts from the previous ~32 hours that MemeStand checked, with about 626 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y94p9k/and_this_is_objectively_one_of_the_less_bad/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/PJ-The-Awesome on r/dankmemes",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1y94p9k/and_this_is_objectively_one_of_the_less_bad/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
+    },
     "if-tigers-are-so-dangerous-tiger-loaf": {
       "name": "If Tigers Are So Dangerous, Explain This (Tiger Loaf)",
       "ids": [
@@ -3157,6 +3311,28 @@
       "checked": "2026-11-30T08:20:00-08:00",
       "seo_title": "Jiren Dance Meme: Dragon Ball's 'I'm So in Love With You' Trend | MemeStand",
       "meta_description": "Jiren dance meme meaning: Dragon Ball's stone-faced Jiren dancing like a lovesick teen to Mthu's \"it's like i'm not even here\". Most clips animated by TikToker @dblgiuzman."
+    },
+    "judge-nuclear-by-50-year-old-designs-solar": {
+      "name": "Judging Nuclear by 50-Year-Old Designs",
+      "ids": [
+        "judge-nuclear-by-50-year-old-designs-solar"
+      ],
+      "status": "short",
+      "explainer": "The thinking-gorilla image with a two-part caption: many people judge modern nuclear technology by 50-year-old designs, and how ridiculous would it be to judge solar panels the same way. It's a pro-nuclear energy joke about holding one technology to its oldest version while comparing it to the newest version of another.",
+      "origin": "Posted by u/Comfortable_Tutor_43 on r/memes on November 30, 2026 (1:42 AM PT) with the title 'Fair is fair'. It was #6 on r/memes by score among the posts from the previous ~32 hours that MemeStand checked, with about 4,212 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9444h/fair_is_fair/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Comfortable_Tutor_43 on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1y9444h/fair_is_fair/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
     },
     "jump-rope-toy-soldiers": {
       "name": "Jump Rope Toy Soldiers",
@@ -4620,6 +4796,28 @@
       "how_to_use": [],
       "checked": "2026-11-07T22:51:54-08:00"
     },
+    "pov-that-one-drop-of-oil-frying-pan": {
+      "name": "POV: That One Drop of Oil in Your Frying Pan",
+      "ids": [
+        "pov-that-one-drop-of-oil-frying-pan"
+      ],
+      "status": "short",
+      "explainer": "A short skit video captioned 'POV: that one drop of oil in your frying pan', with a tiny edited figure next to a pan on a kitchen counter. The joke is the single bead of oil that skates around a hot pan, played by a person shrunk down to its size.",
+      "origin": "Posted by u/Inevitable_Truth5200 on r/me_irl on November 30, 2026 (10:57 AM PT) as a video with the subreddit's usual title 'me_irl'. It was #6 on r/me_irl by score among the posts from the previous ~32 hours that MemeStand checked, with about 3,205 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. The person who made the skit isn't named in the post, so MemeStand credits the Reddit poster. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y9gh9v/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Inevitable_Truth5200 on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1y9gh9v/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
+    },
     "pov-youre-the-villain-but": {
       "name": "POV: You're the Villain But...",
       "ids": [
@@ -5832,6 +6030,28 @@
       "related": [],
       "written": "2026-11-12",
       "checked": "2026-11-12T06:25:00-08:00"
+    },
+    "usa-third-world-country-minor-inconvenience": {
+      "name": "Redditors Calling the USA a Third World Country",
+      "ids": [
+        "usa-third-world-country-minor-inconvenience"
+      ],
+      "status": "short",
+      "explainer": "The Joker subway template: the calm Joker is labeled as people who actually live in third world countries, and the man gesturing next to him is labeled as Redditors who call the USA a third world country whenever something minor goes wrong. The joke is about online exaggeration: the people with real hardships are the quiet ones in the scene.",
+      "origin": "Posted by u/ChickenWingExtreme on r/memes on November 30, 2026 (7:53 AM PT) with the title 'Not saying the USA is perfect, but it’s nowhere near a third world country'. It was #1 on r/memes by score among the posts from the previous ~32 hours that MemeStand checked, with about 26,030 upvotes per the arctic-shift Reddit archive at about 12:20 AM PT on December 1, 2026. The same user also crossposted the image to r/dankmemes. The Joker subway photo has been a meme template for years. Who first made this caption hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9bjsr/not_saying_the_usa_is_perfect_but_its_nowhere/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/ChickenWingExtreme on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1y9bjsr/not_saying_the_usa_is_perfect_but_its_nowhere/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-01",
+      "checked": "2026-12-01T00:40:00-08:00"
     },
     "volturi-peaceful-life-no-news": {
       "name": "A Very Peaceful Life, I Imagine (Volturi)",

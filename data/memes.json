@@ -1,209 +1,200 @@
 {
-  "updated": "2026-11-30T21:21-08:00",
+  "updated": "2026-12-01T00:24-08:00",
   "daily": [
     {
       "rank": 1,
-      "id": "stop-spamming-it-fahhh-voiceline",
-      "title": "'WHEN YOU WATCHED A YOUTUBE SHORT AND THE CREATOR KEPT SPAMMING \"FAHHH!\" VOICELINE': THE UNIMPRESSED OWL",
-      "image": "images/stop-spamming-it-fahhh-voiceline.jpg",
+      "id": "usa-third-world-country-minor-inconvenience",
+      "title": "'REDDITORS ONLINE COMPLAINING ABOUT THE USA BEING A THIRD WORLD COUNTRY WHENEVER A MINOR INCONVENIENCE HAPPENS': THE JOKER SUBWAY TEMPLATE",
+      "image": "images/usa-third-world-country-minor-inconvenience.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y89zn1/stop_spamming_it/",
-      "source_name": "Reddit r/dankmemes /u/Thedolls12",
-      "credit": "posted by u/Thedolls12 on r/dankmemes",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9bjsr/not_saying_the_usa_is_perfect_but_its_nowhere/",
+      "source_name": "Reddit r/memes /u/ChickenWingExtreme",
+      "credit": "posted by u/ChickenWingExtreme on r/memes",
       "also": [
         {
-          "name": "Reddit r/memes / u/Thedolls12 (same image, 2,996 upvotes)",
-          "url": "https://www.reddit.com/r/memes/comments/1y89z9c/stop_spamming_it/"
+          "name": "Reddit r/dankmemes / u/ChickenWingExtreme (same image crossposted, 773 upvotes)",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1y9bkf7/not_saying_the_usa_is_perfect_but_its_nowhere/"
         }
       ],
-      "first_seen": "2026-11-29",
+      "first_seen": "2026-11-30",
+      "score": 62.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (26,030 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Not saying the USA is perfect, but it’s nowhere near a third world country'. The Joker subway photo template: Joaquin Phoenix's Joker, sitting calmly, is labeled 'People who actually live in third world countries'; the man gesturing beside him is labeled 'Redditors online complaining about the USA being a third world country whenever a minor inconvenience happens'. A set photo template, not film footage; nobody private is mocked. Safety-checked this run (image viewed). The same user posted the same image to r/dankmemes (1y9bkf7, 773 upvotes); that is a crosspost, not a separate copy.",
+      "name": "Redditors Calling the USA a Third World Country"
+    },
+    {
+      "rank": 2,
+      "id": "forgot-to-pay-windshield-subscription-2050",
+      "title": "'POV: IT'S 2050 AND YOU FORGOT TO PAY THE WINDSHIELD SUBSCRIPTION': A SKIT ABOUT SUBSCRIPTION EVERYTHING",
+      "image": "images/forgot-to-pay-windshield-subscription-2050.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/",
+      "source_name": "Reddit r/me_irl /u/avamich11",
+      "credit": "posted by u/avamich11 on r/me_irl",
+      "also": [],
+      "first_seen": "2026-11-30",
       "score": 60.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/dankmemes #1 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (3,312 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'Stop spamming it'. A close-up photo of an annoyed-looking owl-like bird under the caption 'When you watched a youtube short and the creator kept spamming \"FAHHH!\" voiceline'. The same user posted the same image to r/memes a minute earlier (1y89z9c, 2,996 upvotes, r/memes #6 in the same window); that is a crosspost, not a separate copy. Animal photo, no people. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/dankmemes #1 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,522 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "Creator Kept Spamming the 'FAHHH!' Voiceline"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (35,740 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a young man driving a car under the caption 'POV: it's 2050 and you forgot to pay the windshield subscription', a joke about car features sold as subscriptions. He is driving a car himself and appears in his own skit; he is not being mocked. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed).",
+      "name": "POV: You Forgot to Pay the Windshield Subscription"
     },
     {
-      "rank": 2,
-      "id": "feed-auto-refreshes-lost-post",
-      "title": "'WHEN THE FEED AUTO-REFRESHES 0.1 SECONDS AFTER I SAW A GOOD POST AND NOW I CAN NEVER FIND THAT POST AGAIN': REDDIT USERS RIFF ON THE APP'S REFRESH",
-      "image": "images/feed-auto-refreshes-lost-post.jpg",
+      "rank": 3,
+      "id": "criticize-rich-person-their-fans",
+      "title": "'SOMEONE CRITICIZES A RICH PERSON ONLINE. THEIR FANS:': A SCREAMING-MAN STILL",
+      "image": "images/criticize-rich-person-their-fans.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1y8u768/me_irl/",
-      "source_name": "Reddit r/me_irl /u/SOMOEAGLE",
-      "credit": "posted by u/SOMOEAGLE on r/me_irl",
-      "also": [
-        {
-          "name": "Reddit r/memes / u/_404_LogicNotFound_: 'Undo refresh' boardroom version (2,876 upvotes)",
-          "url": "https://www.reddit.com/r/memes/comments/1y8gh6r/the_first_two_got_a_raise/"
-        },
-        {
-          "name": "Reddit r/me_irl / u/HamedAliKhan: Homelander 'app worse with every update' version (2,015 upvotes)",
-          "url": "https://www.reddit.com/r/me_irl/comments/1y89l63/me_irl/"
-        }
-      ],
-      "first_seen": "2026-11-29",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y9btxd/no_one_is_perfect_world_no_one/",
+      "source_name": "Reddit r/dankmemes /u/MahmoudAO",
+      "credit": "posted by u/MahmoudAO on r/dankmemes",
+      "also": [],
+      "first_seen": "2026-11-30",
       "score": 58.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/me_irl #2 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (7,749 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Photo of Brad Pitt winding up to throw a phone, captioned 'When the feed auto-refreshes 0.1 seconds after I saw a good post and now I can never find that post again'. Same-day cluster from independent posters on the same complaint (all per the arctic-shift archive at ~12:20 AM PT Nov 30): u/_404_LogicNotFound_ on r/memes, Nov 29 6:52 AM PT, Boardroom Meeting template with YouTube/TikTok/Reddit logos and '\"Undo refresh\" button' (2,876 upvotes, title 'the first two got a raise'); u/HamedAliKhan on r/me_irl, Nov 29 12:18 AM PT, Homelander still captioned 'Me watching reddit make the app worse with every update...' (2,015 upvotes, r/me_irl #3). Grouped as one entry; credit goes to the most-upvoted post. Celebrity photo and a cartoon template; nobody private is mocked. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/me_irl #2 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (7,749 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "Feed Auto-Refreshes and the Good Post Is Gone"
-    },
-    {
-      "rank": 3,
-      "id": "hiker-ignored-calls-please-just-text-me",
-      "title": "'HIKER LOST FOR 24 HOURS IGNORED CALLS FROM RESCUERS BECAUSE OF UNKNOWN NUMBER' / 'PLEASE JUST TEXT ME': THE WOJAK WHO UNDERSTANDS",
-      "image": "images/hiker-ignored-calls-please-just-text-me.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y900vy/i_fully_understand/",
-      "source_name": "Reddit r/memes /u/Gxryun",
-      "credit": "posted by u/Gxryun on r/memes",
-      "also": [],
-      "first_seen": "2026-11-29",
-      "score": 56.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #4 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (4,147 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'I fully understand'. A news-style headline card ('Hiker lost for 24 hours ignored calls from rescuers because of unknown number') over a mountain photo, with a Wojak drawing in a cap saying 'Please just text me'. The joke sides with the hiker (people who never answer unknown numbers); no one is named or mocked. Drawing over a landscape photo. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/memes #4 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,156 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "Hiker Ignored Calls From Unknown Number: 'Please Just Text Me'"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,677 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'No one is perfect, world, no one'. Two-line caption 'Someone criticizes a rich person online.' / 'Their fans:' over a still of a bearded, screaming Leonardo DiCaprio (a film still, not footage; no network bug or letterboxing). Post title 'No one is perfect, world, no one'. No specific rich person is named. Safety-checked this run (image viewed).",
+      "name": "Criticize a Rich Person Online, Their Fans:"
     },
     {
       "rank": 4,
-      "id": "mfs-who-upload-movies-on-youtube-bow-to-no-one",
-      "title": "'MFS WHO UPLOAD MOVIES ON YOUTUBE' / 'MY FRIENDS, YOU BOW TO NO ONE.'",
-      "image": "images/mfs-who-upload-movies-on-youtube-bow-to-no-one.jpg",
+      "id": "1999-spent-10-on-an-album",
+      "title": "IT'S 1999, NO SPOTIFY, $10 SPENT ON AN ALBUM, AND 3 TRACKS IN IT'S BAD: THE CRYING-HEADPHONES MAN",
+      "image": "images/1999-spent-10-on-an-album.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y92ufw/the_true_heroes/",
-      "source_name": "Reddit r/dankmemes /u/Regina_Lapis",
-      "credit": "posted by u/Regina_Lapis on r/dankmemes",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y99b5z/me_irl/",
+      "source_name": "Reddit r/me_irl /u/EzamArya",
+      "credit": "posted by u/EzamArya on r/me_irl",
       "also": [],
       "first_seen": "2026-11-30",
       "score": 56.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 6 AM PT main refresh: r/dankmemes #3 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (960 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30). Post title 'The true heroes'. Two imgflip-captioned stills from The Lord of the Rings: The Return of the King (2003): the four hobbits in the coronation crowd captioned 'Mfs who upload movies on Youtube', above Aragorn's subtitled line 'My friends, you bow to no one.' Film stills, not footage; no network bug. r/dankmemes #2 is a crosspost of an already-logged skip. Reddit post URL and image returned 200 at ~6:30 AM PT. Safety-checked this run (image viewed).",
-      "name": "'Mfs Who Upload Movies on YouTube': You Bow to No One"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #3 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (7,186 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Text over the familiar photo of a man in headphones with a tear on his cheek: 'It's 1999, Spotify and iTunes don't exist yet. You've just spent $10 on an album. 3 tracks in and you realize it fucking sucks'. The caption has one profanity, so the headline describes it rather than quoting it. A long-running reaction photo; nothing unsafe. Safety-checked this run (image viewed).",
+      "name": "It's 1999 and the $10 Album Sucks"
     },
     {
       "rank": 5,
-      "id": "upbeat-song-depressing-meaning",
-      "title": "'LISTENING TO AN UPBEAT SONG WITH LYRICS THAT SEEM HAPPY AND POSITIVE' / 'THE ACTUAL MEANING OF THE SONG IS SOMETHING HORRIBLE/DEPRESSING'",
-      "image": "images/upbeat-song-depressing-meaning.jpg",
+      "id": "all-i-want-for-christmas-not-70-percent-rent",
+      "title": "'ALL I WANT FOR CHRISTMAS IS TO NOT SPEND 70% OF MY PAYCHECK ON RENT': MARIAH CAREY SEASON MEETS THE RENT",
+      "image": "images/all-i-want-for-christmas-not-70-percent-rent.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y8it6k/whats_cooler_than_being_cool_ice_cold/",
-      "source_name": "Reddit r/memes /u/blue4029",
-      "credit": "posted by u/blue4029 on r/memes",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y917gi/and_feel_free_to_throw_in_some_groceries_in_my/",
+      "source_name": "Reddit r/memes /u/Mimi_the_memer",
+      "credit": "posted by u/Mimi_the_memer on r/memes",
       "also": [],
       "first_seen": "2026-11-29",
+      "score": 54.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #5 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,399 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'and feel free to throw in some groceries in my stockings!'. Impact-font caption 'ALL I WANT FOR CHRISTMAS IS' / 'TO NOT SPEND 70% OF MY PAYCHECK ON RENT' on a photo of Mariah Carey in a red Santa outfit. Post title 'and feel free to throw in some groceries in my stockings!'. A still photo, no network bug; a joke about rent, not about her. Safety-checked this run (image viewed).",
+      "name": "All I Want for Christmas Is to Not Spend 70% on Rent"
+    },
+    {
+      "rank": 6,
+      "id": "gta-vi-traffic-doing-missions",
+      "title": "'GTA VI TRAFFIC WHEN YOU'RE DOING ABSOLUTELY NOTHING' VS 'WHEN YOU'RE DOING MISSIONS': EMPTY STREET, THEN GRIDLOCK",
+      "image": "images/gta-vi-traffic-doing-missions.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y96dbu/not_trying_to_get_violent_or_irredeemable_so_im/",
+      "source_name": "Reddit r/dankmemes /u/MikeisTOOOTALLL",
+      "credit": "posted by u/MikeisTOOOTALLL on r/dankmemes",
+      "also": [],
+      "first_seen": "2026-11-30",
+      "score": 54.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #4 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (875 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Not trying to get Violent or Irredeemable so I’m going to relax……'. Two photos: an empty tree-lined street under 'GTA VI traffic when you're doing absolutely nothing', and a jammed highway under 'GTA VI traffic when you're doing missions'. Real-world photos, not game footage; nothing unsafe. A different joke from the Nov 30 GTA VI gangsters entry. Safety-checked this run (image viewed).",
+      "name": "GTA VI Traffic When You're Doing Missions"
+    },
+    {
+      "rank": 7,
+      "id": "judge-nuclear-by-50-year-old-designs-solar",
+      "title": "'HOW RIDICULOUS WOULD THAT BE IF WE DID THE SAME THING WITH SOLAR PANELS?': THE THINKING GORILLA ON NUCLEAR POWER",
+      "image": "images/judge-nuclear-by-50-year-old-designs-solar.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9444h/fair_is_fair/",
+      "source_name": "Reddit r/memes /u/Comfortable_Tutor_43",
+      "credit": "posted by u/Comfortable_Tutor_43 on r/memes",
+      "also": [],
+      "first_seen": "2026-11-30",
       "score": 52.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #5 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (3,628 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'what's cooler than being cool? ice cold!'. Two-panel reaction template: a smiling man for the upbeat song, the same man looking stunned for the song's real meaning. Long-running reaction template; nothing unsafe. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/memes #6 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (3,628 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "Upbeat Song, Depressing Meaning"
-    },
-    {
-      "rank": 6,
-      "id": "galactus-asked-too-high-a-price",
-      "title": "'WE ATTEMPTED TO NEGOTIATE, BUT GALACTUS, HE ASKED TOO HIGH A PRICE.' / 'HE WANTED PEOPLE TO STOP ARGUING WHEN THEY DON'T KNOW WHAT THEY'RE TALKING ABOUT'",
-      "image": "images/galactus-asked-too-high-a-price.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y8k795/thats_too_much_mate/",
-      "source_name": "Reddit r/dankmemes /u/MahmoudAO",
-      "credit": "posted by u/MahmoudAO on r/dankmemes",
-      "also": [],
-      "first_seen": "2026-11-29",
-      "score": 48.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/dankmemes #4 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (337 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title \"That's too much mate\". Three subtitled stills from a Fantastic Four film, re-captioned: 'We attempted to negotiate, but Galactus, he asked too high a price.' / 'Well, what does he want?' / 'He wanted people to stop arguing when they don't know what they're talking about'. Film stills, not footage; no network bug. r/dankmemes #2 (a hard-no skip) and #3 (film-footage skip) were not used, and #4 is this post. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/dankmemes #7 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (337 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "Galactus Asked Too High a Price"
-    },
-    {
-      "rank": 7,
-      "id": "do-you-want-to-join-my-religion-cat",
-      "title": "'DO YOU WANT TO JOIN MY RELIGION?' 'WHAT'S YOUR RELIGION?' [A CAT REACHING FOR A TOY] 'I'M INTERESTED'",
-      "image": "images/do-you-want-to-join-my-religion-cat.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1y85ajn/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Notmyrealname5282",
-      "credit": "posted by u/Notmyrealname5282 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-11-28",
-      "score": 48.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/me_irl #7 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (1,129 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). A text-message-style exchange ('Do you want to join my religion?' / 'What's your religion?' / 'I'm interested') where the answer is a photo of a cat standing on its hind legs reaching for a feather toy while another cat watches. Cats only; the bubbles are a joke format, not a real private conversation with names. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/me_irl #7 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,129 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "'Do You Want to Join My Religion?' Cat"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,212 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'Fair is fair'. Thinking-gorilla photo with the caption 'Many folk think it is ok to judge modern nuclear technology by 50 year old designs' / 'How ridiculous would that be if we did the same thing with solar panels?'. Post title 'Fair is fair'. An energy-policy joke; no person or party is attacked. Small imgflip generator mark only. Safety-checked this run (image viewed).",
+      "name": "Judging Nuclear by 50-Year-Old Designs"
     },
     {
       "rank": 8,
-      "id": "biker-mice-from-mars-new-kids-show",
-      "title": "'ALRIGHT GENTLEMEN, WE NEED A NEW KIDS SHOW.' 'BIKER MICE' ... 'BIKER MICE FROM MARS': THE EXECUTIVES COMIC",
-      "image": "images/biker-mice-from-mars-new-kids-show.jpg",
+      "id": "pov-that-one-drop-of-oil-frying-pan",
+      "title": "'POV: THAT ONE DROP OF OIL IN YOUR FRYING PAN': A TINY EDITED FIGURE SLIDES ACROSS THE PAN",
+      "image": "images/pov-that-one-drop-of-oil-frying-pan.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1y8pqrk/me_irl/",
-      "source_name": "Reddit r/me_irl /u/oranke_dino",
-      "credit": "posted by u/oranke_dino on r/me_irl",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1y9gh9v/me_irl/",
+      "source_name": "Reddit r/me_irl /u/Inevitable_Truth5200",
+      "credit": "posted by u/Inevitable_Truth5200 on r/me_irl",
       "also": [],
-      "first_seen": "2026-11-29",
-      "score": 46.0,
+      "first_seen": "2026-11-30",
+      "score": 50.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/me_irl #8 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (819 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Three-panel black-and-white rage-comic of TV executives: 'Alright gentlemen, we need a new kids show.' / 'Biker Mice' (unimpressed) / 'Biker Mice From Mars' (shocked delight), joking about the 1990s cartoon's name. Drawings only; 'kids show' refers to a cartoon, no minors depicted. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/me_irl #8 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,091 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "'We Need a New Kids Show': Biker Mice From Mars"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (3,205 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a woman cooking in pajamas, with a tiny edited figure on the counter by the pan, under 'POV: that one drop of oil in your frying pan'. She appears in her own skit; nothing unsafe in the frame. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed).",
+      "name": "POV: That One Drop of Oil in Your Frying Pan"
     },
     {
       "rank": 9,
-      "id": "gta-vi-gangsters-after-trying-to-rob-me",
-      "title": "'GTA VI GANGSTERS ONE SECOND AFTER TRYING TO ROB ME:' PATRICK STAR WITH A HOLE THROUGH HIS HEAD",
-      "image": "images/gta-vi-gangsters-after-trying-to-rob-me.jpg",
+      "id": "i-wish-pokemon-were-real-tyranitar",
+      "title": "'\"I WISH POKEMON WERE REAL\" MFS WHEN A TYRANITAR LEVELS THEIR ENTIRE CITY': IShowSpeed'S SHOCKED FACE",
+      "image": "images/i-wish-pokemon-were-real-tyranitar.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y92hmf/gt_fuck_out_my_way/",
-      "source_name": "Reddit r/memes /u/XbluesackboyX",
-      "credit": "posted by u/XbluesackboyX on r/memes",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y94p9k/and_this_is_objectively_one_of_the_less_bad/",
+      "source_name": "Reddit r/dankmemes /u/PJ-The-Awesome",
+      "credit": "posted by u/PJ-The-Awesome on r/dankmemes",
       "also": [],
       "first_seen": "2026-11-30",
-      "score": 46.0,
+      "score": 50.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 6 AM PT main refresh: r/memes #9 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (2,020 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30). Post title 'GT Fuck out my way.' A SpongeBob SquarePants cartoon still of Patrick Star with a hole through his head, edited with a gold '$4$' chain, under 'GTA VI Gangsters one second after trying to rob me:'. Cartoon still, no blood, not footage. Higher r/memes posts #1-3 and #5, #7, #8 are logged skips, crossposts or grouped copies of entries already listed. Reddit post URL and image returned 200 at ~6:30 AM PT. Safety-checked this run (image viewed).",
-      "name": "GTA VI Gangsters One Second After Trying to Rob Me"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #6 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (626 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'And this is objectively one of the LESS bad options.'. Caption '\"I WISH POKEMON WERE REAL\" MFS WHEN A TYRANITAR LEVELS THEIR ENTIRE CITY:' over a still of streamer IShowSpeed covering his mouth in shock (a widely used reaction image of a public figure). Post title 'And this is objectively one of the LESS bad options.'. Nothing unsafe; small imgflip generator mark only. Safety-checked this run (image viewed).",
+      "name": "'I Wish Pokemon Were Real' vs a Tyranitar"
     },
     {
       "rank": 10,
-      "id": "what-a-year-2026-grave",
-      "title": "'MY SANITY, MY JOB, PEACE, HOPE, DREAMS.' / '2026': THE GRAVESIDE PEACE-SIGN TEMPLATE SUMS UP THE YEAR",
-      "image": "images/what-a-year-2026-grave.jpg",
+      "id": "fusion-its-going-to-be-boiling-water",
+      "title": "'AND SHIT, IT'S GOING TO BE JUST BOILING WATER AGAIN ISN'T IT?': FAMILY GUY CLOWNS ON FUSION POWER",
+      "image": "images/fusion-its-going-to-be-boiling-water.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1y8i530/what_a_year_huh/",
-      "source_name": "Reddit r/memes /u/MahmoudAO",
-      "credit": "posted by u/MahmoudAO on r/memes",
+      "source_url": "https://www.reddit.com/r/memes/comments/1y9d5r3/its_all_just_boiling_water/",
+      "source_name": "Reddit r/memes /u/EaterOfSeagull",
+      "credit": "posted by u/EaterOfSeagull on r/memes",
       "also": [],
-      "first_seen": "2026-11-29",
-      "score": 44.0,
+      "first_seen": "2026-11-30",
+      "score": 48.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Nov 30 ~12:30 AM PT midnight rebuild (no repeats from Nov 29 daily): r/memes #8 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and image-deleted posts not counted (1,650 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Nov 30). Post title 'What a year, huh'. The graveside peace-sign photo template: the headstone reads 'My sanity, my job, peace, hope, dreams.' and the smiling man crouching beside it is labeled '2026'. Long-running template; nothing unsafe. Safety-checked this run (image viewed). Nov 30 6 AM PT main refresh: r/memes #10 by score among posts since Nov 28 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,650 upvotes per the arctic-shift Reddit archive API, read ~6:25 AM PT Nov 30).",
-      "name": "What a Year: 2026 at the Grave of My Sanity"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/memes #8 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (4,044 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'It's all just boiling water'. Two re-captioned animated stills of Family Guy clowns: 'They say fusion is supposed to be the most powerful and fuel efficient source of electricty in the entire wor...' / 'And shit, it's going to be just boiling water again isn't it? It's going to be boiling water.' (spelling as posted). Post title \"It's all just boiling water\". Animated stills with no network bug or letterboxing; the joke is that power plants mostly boil water to spin turbines. Safety-checked this run (image viewed).",
+      "name": "Fusion Power? It's Going to Be Boiling Water"
     }
   ],
   "weekly": [
