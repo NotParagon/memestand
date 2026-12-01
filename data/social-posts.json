@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:28:57-08:00",
+  "updated": "2026-12-01T07:20:10-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -553,6 +553,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7711210602131180813",
         "buffer_post_id": "6b03b933c72676f5e983267a",
         "sent_at": "2026-11-23T03:56:13.002Z"
+      }
+    },
+    "jason-duval-method-of-conversation": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2127773560739393803",
+        "buffer_post_id": "6b0edb2acfd049ab072bf5a3",
+        "sent_at": "2026-12-01T06:35:24-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7714344180088147213",
+        "buffer_post_id": "6b0edb2e8083b9c2f07a84ff",
+        "sent_at": "2026-12-01T06:35:24-08:00"
       }
     },
     "jason-two-apples": {
