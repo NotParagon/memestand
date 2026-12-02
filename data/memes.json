@@ -1,27 +1,8 @@
 {
-  "updated": "2026-12-02T00:23-08:00",
+  "updated": "2026-12-02T01:24-08:00",
   "daily": [
     {
       "rank": 1,
-      "id": "influencers-less-influence-if-you-stopped-watching",
-      "title": "'INFLUENCERS WOULD HAVE LESS INFLUENCE IF YOU SIMPLY STOPPED WATCHING THEM': THE INTERNET, AS AN ANGRY CARTOON CAT, READS IT",
-      "image": "images/influencers-less-influence-if-you-stopped-watching.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ya344n/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Onepluss99",
-      "credit": "posted by u/Onepluss99 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-01",
-      "score": 56.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #3 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (4,714 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Me_irl'. Two-panel cartoon image: a book page reads 'Influencers would have less influence if you simply stopped watching them', and below it an angry, smoking cartoon cat labeled 'THE INTERNET' reads the book. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
-      "name": "Influencers Would Have Less Influence If You Simply Stopped Watching Them"
-    },
-    {
-      "rank": 2,
       "id": "zoom-job-interview-ai-avatar-sarah-connor",
       "title": "'WHEN I LOG INTO THE ZOOM JOB INTERVIEW AND THE INTERVIEWER IS AN AI AVATAR': A GRIM SARAH CONNOR STILL",
       "image": "images/zoom-job-interview-ai-avatar-sarah-connor.jpg",
@@ -36,11 +17,49 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #4 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (5,926 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title '*my inner Sarah Connor intensifies*'. Caption 'when I log into the Zoom job interview and the interviewer is an AI avatar' over a still of Linda Hamilton as Sarah Connor from Terminator 2, smoking and staring grimly (post title '*my inner Sarah Connor intensifies*'). The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #4 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (5,926 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title '*my inner Sarah Connor intensifies*'. Caption 'when I log into the Zoom job interview and the interviewer is an AI avatar' over a still of Linda Hamilton as Sarah Connor from Terminator 2, smoking and staring grimly (post title '*my inner Sarah Connor intensifies*'). The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/memes #4, 5,926 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank.",
       "name": "Zoom Job Interview With an AI Avatar (Sarah Connor)"
     },
     {
+      "rank": 2,
+      "id": "how-quickly-the-day-passes-no-school-or-work",
+      "title": "'HOW QUICKLY THE DAY PASSES WHEN YOU DON'T HAVE SCHOOL OR WORK': A SHORT VIDEO",
+      "image": "images/how-quickly-the-day-passes-no-school-or-work.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yab7e8/me_irl/",
+      "source_name": "Reddit r/me_irl /u/gigagaming1256",
+      "credit": "posted by u/gigagaming1256 on r/me_irl",
+      "also": [],
+      "first_seen": "2026-12-01",
+      "score": 56.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,532 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Me_irl'. Short video captioned 'How quickly the day passes when you don't have school or work:'. Reddit's preview frame shows the caption over the back doors of a house; the video itself could not be fetched from this box. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/me_irl #3, 6,766 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); arctic-shift re-scored it upward, so r/me_irl #5->#3.",
+      "name": "How Quickly the Day Passes When You Don't Have School or Work"
+    },
+    {
       "rank": 3,
+      "id": "influencers-less-influence-if-you-stopped-watching",
+      "title": "'INFLUENCERS WOULD HAVE LESS INFLUENCE IF YOU SIMPLY STOPPED WATCHING THEM': THE INTERNET, AS AN ANGRY CARTOON CAT, READS IT",
+      "image": "images/influencers-less-influence-if-you-stopped-watching.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1ya344n/me_irl/",
+      "source_name": "Reddit r/me_irl /u/Onepluss99",
+      "credit": "posted by u/Onepluss99 on r/me_irl",
+      "also": [],
+      "first_seen": "2026-12-01",
+      "score": 54.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #3 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (4,714 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Me_irl'. Two-panel cartoon image: a book page reads 'Influencers would have less influence if you simply stopped watching them', and below it an angry, smoking cartoon cat labeled 'THE INTERNET' reads the book. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/me_irl #4, 4,714 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); 1yab7e8 (day passes) was re-scored past it, so r/me_irl #3->#4.",
+      "name": "Influencers Would Have Less Influence If You Simply Stopped Watching Them"
+    },
+    {
+      "rank": 4,
       "id": "jan-1-dec-1-2026-blinking-guy",
       "title": "'JAN 1, 2026' TO 'DEC 1, 2026': THE BLINKING GUY MEME FOR SURVIVING ANOTHER 'END OF THE WORLD'",
       "image": "images/jan-1-dec-1-2026-blinking-guy.jpg",
@@ -55,11 +74,11 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (5,007 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Survived another \"end of the world\"'. The three-frame blinking guy reaction image, labeled 'Jan 1, 2026' on the first frame and 'Dec 1, 2026' on the last, under the post title 'Survived another \"end of the world\"'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (5,007 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Survived another \"end of the world\"'. The three-frame blinking guy reaction image, labeled 'Jan 1, 2026' on the first frame and 'Dec 1, 2026' on the last, under the post title 'Survived another \"end of the world\"'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/memes #5, 5,007 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank.",
       "name": "Jan 1, 2026 to Dec 1, 2026 (Blinking Guy)"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "dogs-vs-cats-when-they-do-something-wrong",
       "title": "'DOGS WHEN THEY DO SOMETHING WRONG' VS 'CATS WHEN THEY DO SOMETHING WRONG': SIDE-EYE PUPPET VS WIDE-EYED STARE",
       "image": "images/dogs-vs-cats-when-they-do-something-wrong.jpg",
@@ -70,15 +89,15 @@
       "credit": "posted by u/EzamArya on r/me_irl",
       "also": [],
       "first_seen": "2026-12-01",
-      "score": 54.0,
+      "score": 52.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #4 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (3,855 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'me_irl'. Two-row comparison: 'Dogs when they do something wrong:' over the side-eye monkey puppet reaction frames, and 'Cats when they do something wrong:' over two frames of a wide-eyed man in a tank top staring straight ahead. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #4 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (3,855 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'me_irl'. Two-row comparison: 'Dogs when they do something wrong:' over the side-eye monkey puppet reaction frames, and 'Cats when they do something wrong:' over two frames of a wide-eyed man in a tank top staring straight ahead. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/me_irl #5, 3,855 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); 1yab7e8 (day passes) was re-scored past it, so r/me_irl #4->#5.",
       "name": "Dogs vs Cats When They Do Something Wrong"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "2027-planning-new-wtf-moments",
       "title": "'2027 LOOKING AT HUMANITY AND PLANNING NEW WTF MOMENTS FOR US': A SCHEMING HAND-RUB FROM THE AUDIENCE",
       "image": "images/2027-planning-new-wtf-moments.jpg",
@@ -93,11 +112,11 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #6 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (4,194 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Leave us alone please'. Caption '2027 looking at humanity and planning new wtf moments for us' over a photo of a smirking blonde woman in an awards-show audience rubbing her hands together with her tongue out. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #6 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (4,194 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Leave us alone please'. Caption '2027 looking at humanity and planning new wtf moments for us' over a photo of a smirking blonde woman in an awards-show audience rubbing her hands together with her tongue out. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/memes #6, 4,194 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank.",
       "name": "2027 Planning New WTF Moments for Humanity"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "unsupervised-toddler-pitbull-named-cupcake",
       "title": "'AN UNSUPERVISED TODDLER' VS 'A PITBULL NAMED \"CUPCAKE\"': TWO ANIMATED X-MEN VILLAINS SQUARE UP",
       "image": "images/unsupervised-toddler-pitbull-named-cupcake.jpg",
@@ -112,27 +131,8 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/dankmemes #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (650 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Don't worry, she's friendly'. Two-panel animated face-off: Magneto unleashing his powers labeled 'AN UNSUPERVISED TODDLER', and a snarling red-eyed robot villain labeled 'A PITBULL NAMED \"CUPCAKE\"' (post title 'Don't worry, she's friendly'). The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/dankmemes #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (650 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Don't worry, she's friendly'. Two-panel animated face-off: Magneto unleashing his powers labeled 'AN UNSUPERVISED TODDLER', and a snarling red-eyed robot villain labeled 'A PITBULL NAMED \"CUPCAKE\"' (post title 'Don't worry, she's friendly'). The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/dankmemes #5, 650 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank.",
       "name": "An Unsupervised Toddler vs a Pitbull Named 'Cupcake'"
-    },
-    {
-      "rank": 7,
-      "id": "how-quickly-the-day-passes-no-school-or-work",
-      "title": "'HOW QUICKLY THE DAY PASSES WHEN YOU DON'T HAVE SCHOOL OR WORK': A SHORT VIDEO",
-      "image": "images/how-quickly-the-day-passes-no-school-or-work.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1yab7e8/me_irl/",
-      "source_name": "Reddit r/me_irl /u/gigagaming1256",
-      "credit": "posted by u/gigagaming1256 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-01",
-      "score": 52.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,532 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Me_irl'. Short video captioned 'How quickly the day passes when you don't have school or work:'. Reddit's preview frame shows the caption over the back doors of a house; the video itself could not be fetched from this box. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
-      "name": "How Quickly the Day Passes When You Don't Have School or Work"
     },
     {
       "rank": 8,
@@ -150,27 +150,27 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #7 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,376 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Playing the long game'. Short video captioned 'Big Pharma watching me crack open my 3rd white Monster on an empty stomach knowing my kidneys will pay for their yacht', over a dark, rainy shot of a duck-like figure watching from a lit window (post title 'Playing the long game'). Reddit's preview frame was viewed; the video itself could not be fetched. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #7 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,376 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Playing the long game'. Short video captioned 'Big Pharma watching me crack open my 3rd white Monster on an empty stomach knowing my kidneys will pay for their yacht', over a dark, rainy shot of a duck-like figure watching from a lit window (post title 'Playing the long game'). Reddit's preview frame was viewed; the video itself could not be fetched. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/memes #7, 2,376 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank.",
       "name": "Big Pharma Watching Me Crack Open My 3rd White Monster"
     },
     {
       "rank": 9,
-      "id": "cab-odometer-169420-runs-smoother-than-your-car",
-      "title": "'WHEN THE CAB'S ODOMETER READS 169,420 MILES BUT IT RUNS SMOOTHER THAN YOUR CAR AT 27,000 MILES': A WEARY HULK",
-      "image": "images/cab-odometer-169420-runs-smoother-than-your-car.jpg",
+      "id": "car-noise-only-while-driving",
+      "title": "'TRYING TO FIGURE OUT THE NOISE YOUR CAR ONLY MAKES WHILE DRIVING': A SHORT VIDEO",
+      "image": "images/car-noise-only-while-driving.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1y9tx9y/me_irl/",
-      "source_name": "Reddit r/me_irl /u/GyaneAryan",
-      "credit": "posted by u/GyaneAryan on r/me_irl",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yabdma/me_irl/",
+      "source_name": "Reddit r/me_irl /u/gigagaming1256",
+      "credit": "posted by u/gigagaming1256 on r/me_irl",
       "also": [],
-      "first_seen": "2026-11-30",
+      "first_seen": "2026-12-01",
       "score": 50.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/me_irl #6 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (1,667 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'me_irl'. Caption 'When the cab's odometer reads 169,420 miles but it runs smoother than your car at 27,000 miles' over an edited image of the Hulk with a tired, droopy-eyed face. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
-      "name": "When the Cab's Odometer Reads 169,420 Miles"
+      "notes": "Dec 2 1 AM PT light recheck (not in the Dec 1 daily): r/me_irl #6 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,165 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 2; not mod-removed or deleted; was 808 at the 12 AM read). Post title 'Me_irl'. Short video captioned 'Trying to figure out the noise your car only makes while driving', over a dusk shot of a silver car with its hood up and one person leaning in through the driver's door. Reddit's preview frame was viewed; the video itself could not be fetched. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (preview frame viewed).",
+      "name": "Trying to Figure Out the Noise Your Car Only Makes While Driving"
     },
     {
       "rank": 10,
@@ -188,7 +188,7 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #8 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,231 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Literally me'. Caption 'Me in high school when I got an 89% on a test:' over an anguished, teeth-gritted Leonardo DiCaprio movie still (post title 'Literally me'). Posted as a Reddit-hosted video; the preview frame was viewed, and it carries a 'litteralyme0' watermark. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #8 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,231 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Literally me'. Caption 'Me in high school when I got an 89% on a test:' over an anguished, teeth-gritted Leonardo DiCaprio movie still (post title 'Literally me'). Posted as a Reddit-hosted video; the preview frame was viewed, and it carries a 'litteralyme0' watermark. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/memes #8, 2,231 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank.",
       "name": "Me in High School When I Got an 89% on a Test"
     }
   ],
