@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:24:21-08:00",
+  "updated": "2026-12-02T07:24:55-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -85,6 +85,18 @@
         "url": "https://x.com/MemeStandHQ/status/2127850233090494506",
         "buffer_post_id": "6b0f21599167db00b23c9208",
         "sent_at": "2026-12-01T11:35:06-08:00"
+      }
+    },
+    "barking-anyway-your-car-is-gone": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2128137860167413950",
+        "buffer_post_id": "6b102e70bfff7be03bebcb12",
+        "sent_at": "2026-12-02T06:42:59-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7714717108172508430",
+        "buffer_post_id": "6b102e79f00d5d886b02aab4",
+        "sent_at": "2026-12-02T06:43:55-08:00"
       }
     },
     "beans-greens-potatoes-tomatoes-thanksgiving": {
