@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:22:21-08:00",
+  "updated": "2026-12-01T16:20:11-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -576,6 +576,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7708175770316721422",
         "buffer_post_id": "6af8f114b9a106584c771164",
         "sent_at": "2026-11-14T23:39:41.102Z"
+      }
+    },
+    "i-hate-chess": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2127908629298786444",
+        "buffer_post_id": "6b0f58f3c64318af524c03e0",
+        "sent_at": "2026-12-01T15:38:00-08:00"
       }
     },
     "i-wish-pokemon-were-real-tyranitar": {
