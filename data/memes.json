@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:25-08:00",
+  "updated": "2026-12-02T14:29-08:00",
   "daily": [
     {
       "rank": 1,
@@ -117,25 +117,6 @@
     },
     {
       "rank": 7,
-      "id": "me-after-successfully-guessing-my-own-password",
-      "title": "'ME AFTER SUCCESFULLY GUESSING MY OWN PASSWORD': RYAN GOSLING'S VICTORY STRUT",
-      "image": "images/me-after-successfully-guessing-my-own-password.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1yb1htc/finally/",
-      "source_name": "Reddit r/memes /u/LeonePlays",
-      "credit": "posted by u/LeonePlays on r/memes",
-      "also": [],
-      "first_seen": "2026-12-02",
-      "score": 52.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 2 2 PM PT light recheck (not in the Dec 1 daily): r/memes #6 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (7,020 upvotes per the arctic-shift Reddit archive API, read ~2:15 PM PT Dec 2; not mod-removed or deleted; was 3,358 at the 1 PM read, re-scored ~1:27 PM PT). Post title 'Finally!!!!'. A 6-second Reddit-hosted video captioned 'Me after succesfully guessing my own password' (spelling as posted) over a clip of Ryan Gosling striding out of a green room past a 'Ryan Gosling' door screen, shaking hands and pointing triumphantly. The preview frame and the video (4 frames) were viewed; a partly legible 'literallyme'-style watermark sits at the bottom, like the 'litteralyme0' mark on the same poster's 'Literally me' post. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (video frames viewed; adult celebrity, nothing unsafe). 52 pts, daily.",
-      "name": "Me After Succesfully Guessing My Own Password"
-    },
-    {
-      "rank": 8,
       "id": "dogs-vs-cats-when-they-do-something-wrong",
       "title": "'DOGS WHEN THEY DO SOMETHING WRONG' VS 'CATS WHEN THEY DO SOMETHING WRONG': SIDE-EYE PUPPET VS WIDE-EYED STARE",
       "image": "images/dogs-vs-cats-when-they-do-something-wrong.jpg",
@@ -154,7 +135,7 @@
       "name": "Dogs vs Cats When They Do Something Wrong"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "id": "me-in-high-school-89-percent-on-a-test",
       "title": "'ME IN HIGH SCHOOL WHEN I GOT AN 89% ON A TEST': AN ANGUISHED LEONARDO DICAPRIO",
       "image": "images/me-in-high-school-89-percent-on-a-test.jpg",
@@ -173,7 +154,7 @@
       "name": "Me in High School When I Got an 89% on a Test"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "id": "jan-1-dec-1-2026-blinking-guy",
       "title": "'JAN 1, 2026' TO 'DEC 1, 2026': THE BLINKING GUY MEME FOR SURVIVING ANOTHER 'END OF THE WORLD'",
       "image": "images/jan-1-dec-1-2026-blinking-guy.jpg",
@@ -190,6 +171,25 @@
       ],
       "notes": "Dec 2 ~12:20 AM PT midnight rebuild (no repeats from the Dec 1 daily): r/memes #5 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (5,007 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 2). Post title 'Survived another \"end of the world\"'. The three-frame blinking guy reaction image, labeled 'Jan 1, 2026' on the first frame and 'Dec 1, 2026' on the last, under the post title 'Survived another \"end of the world\"'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 2 1 AM PT light recheck: r/memes #5, 5,007 upvotes per arctic-shift (read ~1:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 4 AM PT light recheck: r/memes #6, 5,007 upvotes per arctic-shift (read ~4:20 AM PT Dec 2; not mod-removed or deleted); 1yar2ti (Mythbusters comic) was re-scored past it, so r/memes #5->#6. Dec 2 5 AM PT light recheck: r/memes #6, 5,007 upvotes per arctic-shift (read ~5:15 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 6 AM PT main recheck: r/memes #4, 6,453 upvotes per arctic-shift (read ~6:15 AM PT Dec 2; not mod-removed or deleted); arctic-shift re-scored it 5,007->6,453, past the Sarah Connor and Mythbusters posts, so r/memes #6->#4. Dec 2 8 AM PT light recheck: r/memes #6, 6,453 upvotes per arctic-shift (read ~8:25 AM PT Dec 2; not mod-removed or deleted); Sarah Connor and the 89% test post were re-scored past it, so r/memes #4->#6. Dec 2 9 AM PT light recheck: r/memes #6, 6,453 upvotes per arctic-shift (read ~9:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 12 PM PT light recheck: r/memes #6, 6,453 upvotes per arctic-shift (read ~12:15 PM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 2 PM PT light recheck: r/memes #8, 6,453 upvotes per arctic-shift (read ~2:15 PM PT Dec 2; not mod-removed or deleted); Emotional damage and Finally!!!! passed it, so r/memes #6->#8 (48 pts); ties r/me_irl #7 car-noise (4,214) at 48 and keeps daily #10 on most upvotes.",
       "name": "Jan 1, 2026 to Dec 1, 2026 (Blinking Guy)"
+    },
+    {
+      "rank": 10,
+      "id": "car-noise-only-while-driving",
+      "title": "'TRYING TO FIGURE OUT THE NOISE YOUR CAR ONLY MAKES WHILE DRIVING': A SHORT VIDEO",
+      "image": "images/car-noise-only-while-driving.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yabdma/me_irl/",
+      "source_name": "Reddit r/me_irl /u/gigagaming1256",
+      "credit": "posted by u/gigagaming1256 on r/me_irl",
+      "also": [],
+      "first_seen": "2026-12-01",
+      "score": 48.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 2 1 AM PT light recheck (not in the Dec 1 daily): r/me_irl #6 by score among posts since Nov 30 4 PM PT, mod-removed and deleted posts not counted (2,165 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 2; not mod-removed or deleted; was 808 at the 12 AM read). Post title 'Me_irl'. Short video captioned 'Trying to figure out the noise your car only makes while driving', over a dusk shot of a silver car with its hood up and one person leaning in through the driver's door. Reddit's preview frame was viewed; the video itself could not be fetched. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (preview frame viewed). Dec 2 4 AM PT light recheck: r/me_irl #6, 2,165 upvotes per arctic-shift (read ~4:20 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 5 AM PT light recheck: r/me_irl #6, 2,165 upvotes per arctic-shift (read ~5:15 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 6 AM PT main recheck: r/me_irl #6, 2,165 upvotes per arctic-shift (read ~6:15 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 8 AM PT light recheck: r/me_irl #6, 2,165 upvotes per arctic-shift (read ~8:25 AM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 9 AM PT light recheck: r/me_irl #7, 2,165 upvotes per arctic-shift (read ~9:20 AM PT Dec 2; not mod-removed or deleted); new me_irl post 1yazgma ('better world for our children', 4,029) passed it, so r/me_irl #6->#7 (48 pts); ties Mythbusters (r/memes #8, 5,054) and leaves the daily on fewer upvotes, stays weekly/monthly. Dec 2 12 PM PT light recheck: r/me_irl #7, 4,214 upvotes per arctic-shift (read ~12:15 PM PT Dec 2; not mod-removed or deleted); same subreddit rank (48 pts); re-scored 2,165->4,214; with Mythbusters (r/memes 1yar2ti) mod-removed, it ties r/memes #8 1yasbfm (Emotional damage, 4,183) and dank #7 1yb37xf (398) at 48 and returns to the daily on most upvotes. Minor check (12 PM PT): the 'children' keyword match comes from another post's title quoted in these notes; the preview frame (re-viewed) shows a person leaning into a car, no minor featured or mocked. Dec 2 1 PM PT light recheck: r/me_irl #7, 4,214 upvotes per arctic-shift (read ~1:20 PM PT Dec 2; not mod-removed or deleted); same subreddit rank (48 pts); still daily #10 on most upvotes over r/memes #8 1yasbfm (Emotional damage, 4,183, 48). Dec 2 2 PM PT light recheck: r/me_irl #7, 4,214 upvotes per arctic-shift (read ~2:15 PM PT Dec 2; not mod-removed or deleted); same subreddit rank (48 pts), but it now ties the blinking-guy post (r/memes #8, 6,453) at 48 for the last daily spot and loses on fewer upvotes; off the daily, stays weekly/monthly. Dec 2 2 PM PT fix: r/me_irl #7, 4,214 upvotes per arctic-shift (read ~2:30 PM PT Dec 2; not mod-removed or deleted); same subreddit rank (48 pts). The Ryan Gosling talk-show clip (r/memes 1yb1htc) came off every list as broadcast footage, so this returns to the daily as #10: next non-repeat entry by score, tied at 48 with the blinking-guy post (6,453, stays ahead on more upvotes). Broadcast check: the video itself was fetched this time and 6 frames viewed; it is a creator skit (a man in a pirate costume leaps into the car's engine bay at night), not TV, network, league or movie footage. Nothing unsafe.",
+      "name": "Trying to Figure Out the Noise Your Car Only Makes While Driving"
     }
   ],
   "weekly": [
