@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T18:18:14-08:00",
+  "updated": "2026-12-01T19:20:55-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -256,6 +256,11 @@
         "url": "https://x.com/MemeStandHQ/status/2127804318719914295",
         "buffer_post_id": "6b0ef7cf6ff0c953ae27d7a2",
         "sent_at": "2026-12-01T08:37:37-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7714537847197289742",
+        "buffer_post_id": "6b0f8b5bf77e1a4f4aa6a8fb",
+        "sent_at": "2026-12-02T03:08:49.339Z"
       }
     },
     "copy-gif-orange-cat": {
