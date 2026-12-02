@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:22-08:00",
+  "updated": "2026-12-01T22:21-08:00",
   "daily": [
     {
       "rank": 1,
@@ -60,25 +60,6 @@
     },
     {
       "rank": 4,
-      "id": "criticize-rich-person-their-fans",
-      "title": "'SOMEONE CRITICIZES A RICH PERSON ONLINE. THEIR FANS:': A SCREAMING-MAN STILL",
-      "image": "images/criticize-rich-person-their-fans.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y9btxd/no_one_is_perfect_world_no_one/",
-      "source_name": "Reddit r/dankmemes /u/MahmoudAO",
-      "credit": "posted by u/MahmoudAO on r/dankmemes",
-      "also": [],
-      "first_seen": "2026-11-30",
-      "score": 58.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,677 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'No one is perfect, world, no one'. Two-line caption 'Someone criticizes a rich person online.' / 'Their fans:' over a still of a bearded, screaming Leonardo DiCaprio (a film still, not footage; no network bug or letterboxing). Post title 'No one is perfect, world, no one'. No specific rich person is named. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/dankmemes #2 by the same method (1,677 upvotes per arctic-shift, read ~2:15 AM PT Dec 1). Dec 1 ~3:20 AM PT light recheck: same subreddit rank and upvotes per arctic-shift (read ~3:20 AM PT Dec 1). Dec 1 ~4:15 AM PT light recheck: same subreddit rank per arctic-shift (read ~4:15 AM PT Dec 1). Dec 1 ~6:25 AM PT main refresh: r/dankmemes #2 by score among posts since Nov 29 4 PM PT, now also leaving out posts the arctic-shift archive marks as moderator-removed or deleted later (1,677 upvotes per arctic-shift, read ~6:25 AM PT Dec 1). Dec 1 ~8:25 AM PT light recheck: same subreddit rank (r/dankmemes #2, 2,253 upvotes per arctic-shift, read ~8:23 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~9:25 AM PT light recheck: same subreddit rank (r/dankmemes #2, 2,253 upvotes per arctic-shift, read ~9:21 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~10:20 AM PT light recheck: same subreddit rank (r/dankmemes #2, 2,253 upvotes per arctic-shift, read ~10:16 AM PT Dec 1; not mod-removed or deleted). Dec 1 6 PM PT recheck: a newer r/dankmemes post (u/metalpanda420 'Rough Day', 2,276 upvotes, not removed) passed it in the arctic-shift archive, so r/dankmemes #2->#3 (2,253 upvotes, read ~6:15 PM PT Dec 1; not mod-removed or deleted). Dec 1 8 PM PT recheck: arctic-shift re-scored it upward (2,476 upvotes, read ~8:15 PM PT Dec 1; not mod-removed or deleted), back above the 'Rough Day' post (2,276), so r/dankmemes #3->#2.",
-      "name": "Criticize a Rich Person Online, Their Fans:"
-    },
-    {
-      "rank": 5,
       "id": "this-day-extracts-a-heavy-toll-caine-buffett",
       "title": "'THIS DAY EXTRACTS A HEAVY TOLL': THANOS MOURNS MICHAEL CAINE AND WARREN BUFFETT, WHO BOTH DIED DEC 1",
       "image": "images/this-day-extracts-a-heavy-toll-caine-buffett.jpg",
@@ -89,12 +70,31 @@
       "credit": "posted by u/metalpanda420 on r/dankmemes",
       "also": [],
       "first_seen": "2026-12-01",
+      "score": 60.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 1 6 PM PT light recheck: new post, r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed or deleted posts not counted (2,276 upvotes per the arctic-shift Reddit archive API, score read by arctic-shift ~6:06 PM PT Dec 1; not mod-removed, not marked over-18). Posted 3:36 PM PT Dec 1 with the title 'Rough Day'; not in the Nov 30 daily archive, so not a repeat. Image: a Thanos film still (Avengers: Infinity War, a still, not footage) captioned 'This day extracts a heavy toll' above two tribute cards, 'Sir Michael Caine 1933-2026, renowned actor dies at age 93' and 'Warren Buffett 1930-2026'. Both deaths verified as real Dec 1, 2026 news (AP and BBC for Caine; Berkshire Hathaway release and CNBC for Buffett), so not a death hoax. A mourning reaction to two public figures dying the same day; nobody is mocked; nothing unsafe. Safety-checked this run (image viewed). One-off Reddit post: an X search for heavy-toll/Thanos Caine/Buffett image posts found only 2 low-engagement posts, so no independent-copy format and not in the social pool. The Reddit poster is credited; who made the image was not found. Dec 1 8 PM PT recheck: 2,276 upvotes (unchanged) per arctic-shift, read ~8:15 PM PT Dec 1; not mod-removed or deleted; the 'No one is perfect' post was re-scored to 2,476 and passed it again, so r/dankmemes #2->#3. Dec 1 10 PM PT recheck: arctic-shift re-scored it upward (5,248 upvotes, read ~10:20 PM PT Dec 1; not mod-removed or deleted), passing 1y92ufw (2,953) and 1y9btxd (2,476), so r/dankmemes #3->#1.",
+      "name": "This Day Extracts a Heavy Toll (Michael Caine and Warren Buffett)"
+    },
+    {
+      "rank": 5,
+      "id": "criticize-rich-person-their-fans",
+      "title": "'SOMEONE CRITICIZES A RICH PERSON ONLINE. THEIR FANS:': A SCREAMING-MAN STILL",
+      "image": "images/criticize-rich-person-their-fans.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1y9btxd/no_one_is_perfect_world_no_one/",
+      "source_name": "Reddit r/dankmemes /u/MahmoudAO",
+      "credit": "posted by u/MahmoudAO on r/dankmemes",
+      "also": [],
+      "first_seen": "2026-11-30",
       "score": 56.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 1 6 PM PT light recheck: new post, r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed or deleted posts not counted (2,276 upvotes per the arctic-shift Reddit archive API, score read by arctic-shift ~6:06 PM PT Dec 1; not mod-removed, not marked over-18). Posted 3:36 PM PT Dec 1 with the title 'Rough Day'; not in the Nov 30 daily archive, so not a repeat. Image: a Thanos film still (Avengers: Infinity War, a still, not footage) captioned 'This day extracts a heavy toll' above two tribute cards, 'Sir Michael Caine 1933-2026, renowned actor dies at age 93' and 'Warren Buffett 1930-2026'. Both deaths verified as real Dec 1, 2026 news (AP and BBC for Caine; Berkshire Hathaway release and CNBC for Buffett), so not a death hoax. A mourning reaction to two public figures dying the same day; nobody is mocked; nothing unsafe. Safety-checked this run (image viewed). One-off Reddit post: an X search for heavy-toll/Thanos Caine/Buffett image posts found only 2 low-engagement posts, so no independent-copy format and not in the social pool. The Reddit poster is credited; who made the image was not found. Dec 1 8 PM PT recheck: 2,276 upvotes (unchanged) per arctic-shift, read ~8:15 PM PT Dec 1; not mod-removed or deleted; the 'No one is perfect' post was re-scored to 2,476 and passed it again, so r/dankmemes #2->#3.",
-      "name": "This Day Extracts a Heavy Toll (Michael Caine and Warren Buffett)"
+      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/dankmemes #2 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (1,677 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'No one is perfect, world, no one'. Two-line caption 'Someone criticizes a rich person online.' / 'Their fans:' over a still of a bearded, screaming Leonardo DiCaprio (a film still, not footage; no network bug or letterboxing). Post title 'No one is perfect, world, no one'. No specific rich person is named. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/dankmemes #2 by the same method (1,677 upvotes per arctic-shift, read ~2:15 AM PT Dec 1). Dec 1 ~3:20 AM PT light recheck: same subreddit rank and upvotes per arctic-shift (read ~3:20 AM PT Dec 1). Dec 1 ~4:15 AM PT light recheck: same subreddit rank per arctic-shift (read ~4:15 AM PT Dec 1). Dec 1 ~6:25 AM PT main refresh: r/dankmemes #2 by score among posts since Nov 29 4 PM PT, now also leaving out posts the arctic-shift archive marks as moderator-removed or deleted later (1,677 upvotes per arctic-shift, read ~6:25 AM PT Dec 1). Dec 1 ~8:25 AM PT light recheck: same subreddit rank (r/dankmemes #2, 2,253 upvotes per arctic-shift, read ~8:23 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~9:25 AM PT light recheck: same subreddit rank (r/dankmemes #2, 2,253 upvotes per arctic-shift, read ~9:21 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~10:20 AM PT light recheck: same subreddit rank (r/dankmemes #2, 2,253 upvotes per arctic-shift, read ~10:16 AM PT Dec 1; not mod-removed or deleted). Dec 1 6 PM PT recheck: a newer r/dankmemes post (u/metalpanda420 'Rough Day', 2,276 upvotes, not removed) passed it in the arctic-shift archive, so r/dankmemes #2->#3 (2,253 upvotes, read ~6:15 PM PT Dec 1; not mod-removed or deleted). Dec 1 8 PM PT recheck: arctic-shift re-scored it upward (2,476 upvotes, read ~8:15 PM PT Dec 1; not mod-removed or deleted), back above the 'Rough Day' post (2,276), so r/dankmemes #3->#2. Dec 1 10 PM PT recheck: 2,476 upvotes (unchanged) per arctic-shift, read ~10:20 PM PT Dec 1; not mod-removed or deleted; 'Rough Day' 1yaitaj was re-scored to 5,248 and passed it, so r/dankmemes #2->#3.",
+      "name": "Criticize a Rich Person Online, Their Fans:"
     },
     {
       "rank": 6,
