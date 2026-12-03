@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:27:01-08:00",
+  "updated": "2026-12-03T08:22:25-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1210,6 +1210,13 @@
         "url": "https://x.com/MemeStandHQ/status/2123547956439568615",
         "buffer_post_id": "6aff7bc4ef915da8dbc5e56d",
         "sent_at": "2026-11-19T14:44:21-08:00"
+      }
+    },
+    "ugly-sea-of-sorrow-bug": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2128512700552450148",
+        "buffer_post_id": "6b118b8b10aa201aea4c58c5",
+        "sent_at": "2026-12-03T07:32:28-08:00"
       }
     },
     "unsupervised-toddler-pitbull-named-cupcake": {
