@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:18:28-08:00",
+  "updated": "2026-12-03T07:27:01-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -565,6 +565,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7713756790768274702",
         "buffer_post_id": "6b0cc4f2ccd8867028450074",
         "sent_at": "2026-11-29T16:36:30-08:00"
+      }
+    },
+    "heather-day-no-sweater": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2128497914481721346",
+        "buffer_post_id": "6b117dc6b513ce208726d396",
+        "sent_at": "2026-12-03T06:33:43-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7715085900916608270",
+        "buffer_post_id": "6b117dca50865cf0574594a0",
+        "sent_at": "2026-12-03T06:34:27-08:00"
       }
     },
     "here-have-a-fart-fritter": {
