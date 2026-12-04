@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T16:18:55-08:00",
+  "updated": "2026-12-03T17:21:26-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1068,6 +1068,13 @@
         "url": "https://x.com/MemeStandHQ/status/2122892325479211109",
         "buffer_post_id": "6afd19299f3765f6ab2a9bbe",
         "sent_at": "2026-11-18T03:19:06.785Z"
+      }
+    },
+    "rudolph-if-it-wasnt-foggy": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2128649759283986796",
+        "buffer_post_id": "6b120b302171fcbd6bf4b37d",
+        "sent_at": "2026-12-03T16:37:00-08:00"
       }
     },
     "seatbelt-dog": {
