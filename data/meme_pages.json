@@ -1,6 +1,28 @@
 {
   "_doc": "Persistent per-meme explainer store for the /meme/<slug>/ pages, keyed by slug. build.py reads it and never regenerates written text. ids = candidate ids that map to this page (keep the slug forever). status: 'full' (real explanation + origin with sources) or 'short' (only what is known). Text must follow UPDATE.md 'Legal rules' and 'Meme pages': neutral, factual, attributed, no invented origins. Fields: explainer = 2-4 sentence plain-English meaning; origin = who/where/when if verified and how it spread, in our own words ('\\n\\n' between paragraphs); origin_confirmed = true only if the first post/creator is documented, false if unknown (the page then says so), null = not yet researched and must not be labeled the original; how_to_use = 0-2 captions that exactly equal a source card_text or post-card quote tied to a direct post URL (explainer and origin prose are not evidence; [] if none); original_url = verified creator post when one is documented (View original uses it only when origin_confirmed is true; never drop it on a refresh); sources = [{name,url}] links that back the text (must return 200); checked = ISO datetime (PT) the text was last written or reviewed (feeds dateModified + sitemap lastmod). build.py adds a stub (explainer null) for any new ranked meme; the daily routine fills it in (UPDATE.md step 5). Optional seo_title is the full public title (do not append another brand suffix). Optional meta_description replaces the generated meta description. A written explainer or origin stays on /meme/<slug>/ after the meme leaves the ranked lists. An entry with a written date stays too, so a meme that has ranked keeps its page after it drops, even before the explainer is filled in. An entry with no text and no written date does not get a page. Sitemap lastmod and dateModified use checked when it is set. datePublished is the start of the first-seen Pacific day (the written date, or the earliest archive day) and is never later than dateModified. Know Your Meme is an explainer, not the original post. Optional credit and image are used when the meme is not in a ranking snapshot (a posted pool item). For credit_kind posted_by, credit is 'Posted by @handle on X' and never claims they created it. build.py also writes a small alias page at /meme/<id>/ for every ids[] value (and any other mapped alias) that differs from the canonical slug, so social captions that used the candidate id do not 404. Alias pages point at the canonical URL and are not listed in the A-Z index or the sitemap. Existing canonical URLs are never renamed or deleted.",
   "memes": {
+    "10th-floor-elevator-shakey-todays-the-day-starfish": {
+      "name": "When You Live on the 10th Floor and the Elevator Gets Shakey",
+      "ids": [
+        "10th-floor-elevator-shakey-todays-the-day-starfish"
+      ],
+      "status": "short",
+      "explainer": "A caption, 'When you live on the 10th floor and the elevator starts getting a bit too shakey', over a still of a grinning pink starfish from Pixar's Finding Nemo with the subtitle 'Today's the daaaayyyy!'. It is gallows humor: instead of panicking about a wobbly elevator, the tired narrator sounds excited, which the post title 'Sweet release...' spells out.",
+      "origin": "Posted by u/Thegentlehooligan on r/memes on December 3, 2026 (5:47 AM PT) with the title 'Sweet release...'. It was #4 on r/memes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 1,940 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1ybui4j/sweet_release/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Thegentlehooligan on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1ybui4j/sweet_release/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
+    },
     "1999-spent-10-on-an-album": {
       "name": "It's 1999 and the $10 Album Sucks",
       "ids": [
@@ -405,6 +427,28 @@
       "related": [],
       "written": "2026-11-05",
       "checked": "2026-11-07T23:13:29-08:00"
+    },
+    "amazon-only-3-left-in-stock-warehouse": {
+      "name": "Amazon: Hurry, Only 3 Left in Stock!!!",
+      "ids": [
+        "amazon-only-3-left-in-stock-warehouse"
+      ],
+      "status": "short",
+      "explainer": "A two-line caption, 'Amazon: hurry, only 3 left in stock!!!' and 'Amazon's warehouse:', over a cartoon still of a man on a phone in a corridor walled floor to ceiling with identical boxes. The joke is the online-store urgency message that claims stock is almost gone while the warehouse is clearly overflowing.",
+      "origin": "Posted by u/shastictuncmhy on r/me_irl on December 3, 2026 (7:09 AM PT) with the title 'Me_irl'. It was #8 on r/me_irl by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 2,050 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1ybweor/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/shastictuncmhy on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1ybweor/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
     },
     "amo-meu-curso-i-love-my-course": {
       "name": "Amo Meu Curso (I Love My Course)",
@@ -2286,6 +2330,28 @@
       "written": "2026-11-20",
       "checked": "2026-11-20T01:05:00-08:00"
     },
+    "employer-wont-extend-contract-mission-finally-over": {
+      "name": "How I'm Feeling After My Employer Won't Extend My Contract",
+      "ids": [
+        "employer-wont-extend-contract-mission-finally-over"
+      ],
+      "status": "short",
+      "explainer": "A caption, 'How I'm feeling today after my employer told me they won't extend my contract (I caused 389 000$ worth of damage, caused 5 fatalities and stole all the copper wiring):', over an animated Star Wars clone-trooper still subtitled 'The mission, the nightmares... they're finally... over.' The joke is the relieved 'free at last' reaction to losing a job, undercut by the absurd list of disasters the narrator caused there.",
+      "origin": "Posted by u/Morzheimer on r/dankmemes on December 3, 2026 (2:22 AM PT) with the title 'I’ve passed the torch (I’m a pyromaniac)'. It was #8 on r/dankmemes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 307 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ybqot8/ive_passed_the_torch_im_a_pyromaniac/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Morzheimer on r/dankmemes",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1ybqot8/ive_passed_the_torch_im_a_pyromaniac/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
+    },
     "ethan-klein-h3-memes": {
       "name": "Ethan Klein H3 Memes",
       "ids": [
@@ -2399,6 +2465,28 @@
       "written": "2026-11-04",
       "checked": "2026-11-07T22:51:54-08:00",
       "original_url": "https://www.tiktok.com/@leehoustonx/video/7703227788160961806"
+    },
+    "fandoms-united-hating-the-last-season": {
+      "name": "Fandoms United: Hating the Last Season",
+      "ids": [
+        "fandoms-united-hating-the-last-season"
+      ],
+      "status": "short",
+      "explainer": "The swords-in-a-circle knights illustration, where every knight puts a blade on one shared cause. The knights are labeled Arcane fandom '(for some reason)', Game of Thrones fandom, How I Met Your Mother fandom, Sherlock fandom, The Boys fandom, Stranger Things fandom and House of Cards fandom, and the shared cause is 'HATING THE LAST SEASON'. The joke is how many TV fan bases end up united by a disappointing final season (post title 'Kinda weird how frequently this happens').",
+      "origin": "Posted by u/Prace_Ace on r/memes on December 3, 2026 (7:41 AM PT) with the title 'Kinda weird how frequently this happens'. It was #10 on r/memes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 1,039 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1ybx6js/kinda_weird_how_frequently_this_happens/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Prace_Ace on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1ybx6js/kinda_weird_how_frequently_this_happens/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
     },
     "feed-auto-refreshes-lost-post": {
       "name": "Feed Auto-Refreshes and the Good Post Is Gone",
@@ -2771,6 +2859,28 @@
       "related": [],
       "written": "2026-11-18",
       "checked": "2026-11-18T07:20:00-08:00"
+    },
+    "going-to-an-antique-store-in-2026": {
+      "name": "Going to an Antique Store in 2026",
+      "ids": [
+        "going-to-an-antique-store-in-2026"
+      ],
+      "status": "short",
+      "explainer": "A short video captioned 'Going to an antique store in 2026:', showing a young woman in a cluttered store aisle glancing sideways with a knowing smile. The setup points at the feeling of browsing an antique shop in 2026, where the 'antiques' start to look like things from your own childhood. MemeStand viewed Reddit's preview frame; the video itself could not be fetched, so the punchline inside the clip isn't described here.",
+      "origin": "Posted by u/Separate_Finance_183 on r/me_irl on December 3, 2026 (6:37 PM PT) with the title 'me_irl'. It was #7 on r/me_irl by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 2,115 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yccsqc/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Separate_Finance_183 on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1yccsqc/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
     },
     "gta-5-goodbye-ai-farewell": {
       "name": "GTA 5 Goodbye (AI Farewell)",
@@ -3782,6 +3892,28 @@
       "written": "2026-12-02",
       "checked": "2026-12-02T00:24:00-08:00"
     },
+    "iron-man-out-next-year-made-by-ea": {
+      "name": "Iron Man Is Out Next Year... Made by EA",
+      "ids": [
+        "iron-man-out-next-year-made-by-ea"
+      ],
+      "status": "short",
+      "explainer": "The two-panel Squidward lounge-chair template. In the first panel Squidward sets up his beach chair next to 'Iron Man is out next year'; in the second he carries it back into his house next to 'Made by EA'. The joke is gamers' excitement for an Iron Man game collapsing once they hear which publisher is behind it (post title 'Wasted Potential').",
+      "origin": "Posted by u/Kingsausage167 on r/memes on December 3, 2026 (11:58 AM PT) with the title 'Wasted Potential'. It was #9 on r/memes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 1,058 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1yc3s4i/wasted_potential/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Kingsausage167 on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1yc3s4i/wasted_potential/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
+    },
     "jacket-still-works": {
       "name": "The Jacket Still Works",
       "ids": [
@@ -3825,6 +3957,28 @@
       "related": [],
       "written": "2026-12-02",
       "checked": "2026-12-02T00:24:00-08:00"
+    },
+    "japan-heard-the-christmas-story-once-freestyle": {
+      "name": "Japan Heard the Christmas Story Once and Decided to Freestyle the Rest",
+      "ids": [
+        "japan-heard-the-christmas-story-once-freestyle"
+      ],
+      "status": "short",
+      "explainer": "A caption, 'Japan heard the Christmas story once and decided to freestyle the rest:', over a photo of a shop-window display where Santa Claus is mounted on a cross, with a woman walking past. The joke mashes up the religious and commercial sides of Christmas as if someone only half-heard the story. The photo has circulated online for years; MemeStand hasn't confirmed where or when it was taken, so the caption's claim about Japan is part of the joke, not a verified fact.",
+      "origin": "Posted by u/jattplayas on r/dankmemes on December 3, 2026 (11:17 AM PT) with the title 'Christmas: The alternate ending'. It was #6 on r/dankmemes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 348 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1yc2q31/christmas_the_alternate_ending/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/jattplayas on r/dankmemes",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1yc2q31/christmas_the_alternate_ending/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
     },
     "jason-duval-method-of-conversation": {
       "name": "Jason Duval Method of Conversation",
@@ -5582,6 +5736,28 @@
       "written": "2026-11-09",
       "checked": "2026-11-09T14:17:26-08:00"
     },
+    "people-who-use-this-meme-correctly-vs-incorrectly": {
+      "name": "People Who Use This Meme Correctly vs. Incorrectly",
+      "ids": [
+        "people-who-use-this-meme-correctly-vs-incorrectly"
+      ],
+      "status": "short",
+      "explainer": "A dark fantasy painting of a huge armored knight towering over a tiny warrior, labeled 'People who use this meme correctly' (the giant) and 'People who use this meme incorrectly' (the small figure). The joke is a self-referential use of the giant-versus-tiny template, with the poster's title 'If YKYK meme' adding that only people who already know the format get it.",
+      "origin": "Posted by u/Teddy-24 on r/memes on December 3, 2026 (2:42 AM PT) with the title 'If YKYK meme'. It was #3 on r/memes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 5,316 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1ybr08m/if_ykyk_meme/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Teddy-24 on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1ybr08m/if_ykyk_meme/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
+    },
     "polymarket-good-ending": {
       "name": "Good Ending (Polymarket Bet)",
       "ids": [
@@ -6888,6 +7064,28 @@
       "written": "2026-11-04",
       "checked": "2026-11-07T22:51:54-08:00"
     },
+    "they-just-dropped-a-porta-potty-onto-the-bridge": {
+      "name": "They Just Dropped a Porta-Potty Onto the Bridge",
+      "ids": [
+        "they-just-dropped-a-porta-potty-onto-the-bridge"
+      ],
+      "status": "short",
+      "explainer": "A short video filmed from inside a car on a bridge under construction, with a tower crane overhead, captioned 'They just dropped a porta-potty onto the bridge'. Posted to r/me_irl, it plays as a 'this is my life' moment of everyday chaos. MemeStand viewed Reddit's preview frame; the video itself could not be fetched, and where it was filmed hasn't been confirmed.",
+      "origin": "Posted by u/Silent-OCN on r/me_irl on December 3, 2026 (4:57 AM PT) with the title 'me_irl'. It was #9 on r/me_irl by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 1,790 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1ybtfvj/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Silent-OCN on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1ybtfvj/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
+    },
     "this-day-extracts-a-heavy-toll-caine-buffett": {
       "name": "This Day Extracts a Heavy Toll (Michael Caine and Warren Buffett)",
       "ids": [
@@ -7523,6 +7721,28 @@
       "checked": "2026-11-30T08:20:00-08:00",
       "seo_title": "While They're Out Partying Meme: The TikTok Skill Trend Explained | MemeStand",
       "meta_description": "While They're Out Partying is a TikTok caption trend: people show off an oddly specific, mostly useless skill they mastered while everyone else was out having fun."
+    },
+    "who-is-ray-and-why-are-we-tracing-him": {
+      "name": "Armed Goons Want to Know Who Ray Is and Why They're Tracing Him",
+      "ids": [
+        "who-is-ray-and-why-are-we-tracing-him"
+      ],
+      "status": "short",
+      "explainer": "A stock-style photo of three tough-looking men, one in a balaclava, aiming guns at the camera, captioned 'WHO THE FUCK IS RAY' and 'AND WHY ARE WE TRACING HIM'. It is a pun on ray tracing, the video-game lighting technique, read literally as hunting down a man named Ray (post title 'Tracing of Ray').",
+      "origin": "Posted by u/sir_t9awed on r/dankmemes on December 3, 2026 (7:02 AM PT) with the title 'Tracing of Ray'. It was #5 on r/dankmemes by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 384 upvotes per the arctic-shift Reddit archive at about 12:15 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ybw94i/tracing_of_ray/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/sir_t9awed on r/dankmemes",
+          "url": "https://www.reddit.com/r/dankmemes/comments/1ybw94i/tracing_of_ray/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T00:18:00-08:00"
     },
     "why-do-i-need-proof-that-i-was-born-cat": {
       "name": "Why Do I Need Proof That I Was Born (Cat)",
