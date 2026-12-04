@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:25:57-08:00",
+  "updated": "2026-12-04T07:23:01-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -223,6 +223,13 @@
         "url": "https://x.com/MemeStandHQ/status/2124288213569134629",
         "buffer_post_id": "6b022d2f02479690920dc258",
         "sent_at": "2026-11-21T15:45:52-08:00"
+      }
+    },
+    "circle-bug-dance": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2128861608390557824",
+        "buffer_post_id": "6b12d07b27b613328e98549c",
+        "sent_at": "2026-12-04T06:38:54-08:00"
       }
     },
     "circular-toilet-bench": {
