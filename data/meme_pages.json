@@ -7441,6 +7441,28 @@
       "written": "2026-11-18",
       "checked": "2026-11-18T01:04:00-08:00"
     },
+    "waiting-on-cashier-after-self-checkout-orangutan": {
+      "name": "Waiting on the Cashier After I Screwed Up at Self-Checkout",
+      "ids": [
+        "waiting-on-cashier-after-self-checkout-orangutan"
+      ],
+      "status": "short",
+      "explainer": "A caption, 'Waiting on the cashier to come help me after I screwed up at self-checkout (I'm not sure what I did)', over a photo of an orangutan standing upright in the grass, hunched and looking away. The joke is the awkward, slightly guilty wait at a self-checkout machine that has stopped and called for staff when you can't tell what went wrong.",
+      "origin": "Posted by u/Small_Necessary on r/me_irl on December 3, 2026 (6:43 PM PT) with the title 'me_irl'. It was #10 on r/me_irl by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 1,561 upvotes per the arctic-shift Reddit archive at about 1:20 AM PT on December 4, 2026. The original maker isn't named in the post, so MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yccx2t/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Small_Necessary on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1yccx2t/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T01:20:00-08:00"
+    },
     "wassup-in-a-minute": {
       "name": "Wassup In a Minute Wassup",
       "ids": [
