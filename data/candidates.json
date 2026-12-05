@@ -10726,7 +10726,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 15,
+          "rank": 16,
           "url": "https://www.reddit.com/r/memes/comments/1yclj71/we_are_not_getting_a_dog_few_months_later/",
           "checked": "2026-12-05"
         },
@@ -10734,10 +10734,9 @@
           "Reddit"
         ]
       },
-      "notes": "Dec 5 ~6:20 AM PT light recheck (6 AM main refresh): r/memes #15 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 5). Dec 5 ~4:20 AM PT light recheck: r/memes #15 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~4:20 AM PT Dec 5; was #14). Dec 5 ~3:15 AM PT light recheck: r/memes #14 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~3:15 AM PT Dec 5). Dec 5 ~1:20 AM PT light recheck (picked in the midnight rebuild, no repeats from the Dec 4 daily): r/memes #12 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (1,985 upvotes per the arctic-shift Reddit archive API, read ~1:15 AM PT Dec 5); 40 points. Post title '\"We are NOT getting a dog.\" few months later:'. Caption 'EVERY SINGLE DAD IN HISTORY, WITHOUT EXCEPTION' over a photo of a smiling older man wearing a T-shirt printed with his dog's face while holding the dog, which wears a little shirt printed with his face. Post title '\"We are NOT getting a dog.\" few months later:'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 5 ~2:25 AM PT light recheck: r/memes #12 -> #14 (1,985) by score among posts since Dec 3 4 PM PT (mod-removed/deleted not counted).",
+      "notes": "Dec 5 ~7:25 AM PT light recheck (7 AM refresh): r/memes #15 -> #16 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~7:25 AM PT Dec 5); 32 points, now #11 and off the daily 10. Dec 5 ~6:20 AM PT light recheck (6 AM main refresh): r/memes #15 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 5). Dec 5 ~4:20 AM PT light recheck: r/memes #15 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~4:20 AM PT Dec 5; was #14). Dec 5 ~3:15 AM PT light recheck: r/memes #14 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (2,200 upvotes per the arctic-shift Reddit archive API, read ~3:15 AM PT Dec 5). Dec 5 ~1:20 AM PT light recheck (picked in the midnight rebuild, no repeats from the Dec 4 daily): r/memes #12 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (1,985 upvotes per the arctic-shift Reddit archive API, read ~1:15 AM PT Dec 5); 40 points. Post title '\"We are NOT getting a dog.\" few months later:'. Caption 'EVERY SINGLE DAD IN HISTORY, WITHOUT EXCEPTION' over a photo of a smiling older man wearing a T-shirt printed with his dog's face while holding the dog, which wears a little shirt printed with his face. Post title '\"We are NOT getting a dog.\" few months later:'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 5 ~2:25 AM PT light recheck: r/memes #12 -> #14 (1,985) by score among posts since Dec 3 4 PM PT (mod-removed/deleted not counted).",
       "credit": "posted by u/AfterMidnight_00 on r/memes",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -10856,6 +10855,36 @@
       },
       "notes": "Dec 5 ~6:20 AM PT light recheck (6 AM main refresh): r/me_irl #12 -> #13 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (961 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 5). Dec 5 ~3:15 AM PT light recheck (new to the daily list this run, not in the Dec 4 daily): r/me_irl #12 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (961 upvotes per the arctic-shift Reddit archive API, read ~3:15 AM PT Dec 5). Post title 'me_irl'. A text-message screenshot headed 'We all know a person like this:'. One person texts 'So I come to pick you up at 11, so in 2 hours.', 'Okay, I am now leaving, it takes me 30 minutes to drive there.', 'Soon there, like 10 minutes.', 'Last traffic lights, couple more minutes.' and 'I'm at the door.'; the other answers 'Yes.', 'Ok', 'Ok', 'Ok', then 'Okay, just give me 5 minutes.' The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
       "credit": "posted by u/oranke_dino on r/me_irl",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "rickroll-face-swap-why-would-i-give-you-up",
+      "name": "Rickroll Face Swap: \"Why Would I Give You Up\"",
+      "title": "'WHY WOULD I GIVE YOU UP': A RICKROLL FACE SWAP",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ydf4sj/have_i_ever_let_you_down/",
+      "source_name": "Reddit r/dankmemes /u/tozpeak",
+      "image_url": "https://i.redd.it/35njav042q5i1.png",
+      "first_seen": "2026-12-05",
+      "first_seen_basis": "Reddit post by u/tozpeak on r/dankmemes, 2026-12-05T10:55:39+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "dankmemes",
+          "rank": 13,
+          "url": "https://www.reddit.com/r/dankmemes/comments/1ydf4sj/have_i_ever_let_you_down/",
+          "checked": "2026-12-05"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Dec 5 ~7:25 AM PT light recheck (7 AM refresh): r/dankmemes #13 by score among posts since Dec 3 4 PM PT, mod-removed and deleted not counted (53 upvotes per the arctic-shift Reddit archive API, read ~7:25 AM PT Dec 5); 36 points. Post title 'Have I ever let you down?'. Image: Rick Astley's face cut out and pasted over the face of a long-haired person, captioned 'WHY WOULD I GIVE YOU UP', a riff on the 'Never Gonna Give You Up' Rickroll. A still edit, not TV or film footage; nothing mocks the person underneath. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "credit": "posted by u/tozpeak on r/dankmemes",
       "periods": [
         "daily",
         "weekly",
