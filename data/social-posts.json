@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:15:02-08:00",
+  "updated": "2026-12-04T19:16:23-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -498,6 +498,13 @@
         "sent_at": "2026-11-10T14:53:17.258Z"
       }
     },
+    "girlfriend-tells-you-about-her-first-kill": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2129042618088591560",
+        "buffer_post_id": "6b137911eaa13026b6313ab5",
+        "sent_at": "2026-12-05T02:38:10Z"
+      }
+    },
     "glove-knock-dunpig-effect": {
       "x": {
         "url": "https://x.com/MemeStandHQ/status/2126328941476524376",
@@ -914,6 +921,11 @@
         "url": "https://x.com/MemeStandHQ/status/2128951366508786081",
         "buffer_post_id": "6b1324151925655da3c23a87",
         "sent_at": "2026-12-04T20:35:56.695Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7715651894022130957",
+        "buffer_post_id": "6b138097553e4aa09ce2a49a",
+        "sent_at": "2026-12-05T03:10:25.349Z"
       }
     },
     "my-moon-my-meow-cat": {
