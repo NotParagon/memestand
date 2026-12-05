@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:23:43-08:00",
+  "updated": "2026-12-05T08:22:36-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -763,6 +763,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7706598807198240014",
         "buffer_post_id": "6af356ee341cea4af624d5b7",
         "sent_at": "2026-11-10T17:40:39.596Z"
+      }
+    },
+    "john-oc-trend": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2129237688939110609",
+        "buffer_post_id": "6b142ebeb72dcf877c449014",
+        "sent_at": "2026-12-05T15:32:30Z"
       }
     },
     "judge-nuclear-by-50-year-old-designs-solar": {
