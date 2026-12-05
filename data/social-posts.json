@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T13:26:16-08:00",
+  "updated": "2026-12-05T14:22:09-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -192,6 +192,13 @@
         "url": "https://x.com/MemeStandHQ/status/2123139565418344610",
         "buffer_post_id": "6afdff6c69eb70080772b772",
         "sent_at": "2026-11-18T19:41:33.381Z"
+      }
+    },
+    "cant-go-the-rest-of-my-life-asking-if-its-ai-or-not-cow": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2129328569067184203",
+        "buffer_post_id": "6b148361917a597feb5e6c1a",
+        "sent_at": "2026-12-05T21:34:26Z"
       }
     },
     "cat-in-towel-gif": {
