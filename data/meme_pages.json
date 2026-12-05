@@ -7963,6 +7963,28 @@
       "written": "2026-12-04",
       "checked": "2026-12-04T05:16:00-08:00"
     },
+    "which-party-you-cried-in-my-car": {
+      "name": "Which Party (You Cried in My Car)",
+      "ids": [
+        "which-party-you-cried-in-my-car"
+      ],
+      "status": "short",
+      "explainer": "A screenshot of a phone text conversation. Someone writes 'hey it's me from the party', the reply is 'which party', the first person says 'you cried in my car', and the reply is again 'which party'. The joke is that crying in a stranger's car after a party happens so often to the person replying that the detail doesn't narrow it down at all. Posted on r/me_irl, where people share memes that feel like their own life.",
+      "origin": "Posted by u/Fhoxyd22 on r/me_irl on December 4, 2026 (about 3:19 PM PT) with the title 'me_irl'. It was #4 on r/me_irl by score among the posts since December 2 at 4 PM PT that MemeStand checked, with about 10,478 upvotes per the arctic-shift Reddit archive at about 10:20 PM PT on December 4, 2026. The post doesn't say who made the screenshot, so MemeStand credits the Reddit poster.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yd2gea/me_irl/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Fhoxyd22 on r/me_irl",
+          "url": "https://www.reddit.com/r/me_irl/comments/1yd2gea/me_irl/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-04",
+      "checked": "2026-12-04T22:25:00-08:00"
+    },
     "while-theyre-out-partying": {
       "name": "While They're Out Partying",
       "ids": [
