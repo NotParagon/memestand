@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:27:41-08:00",
+  "updated": "2026-12-06T07:19:40-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1297,6 +1297,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7713351547245071646",
         "buffer_post_id": "6b0b54726deb644351e41974",
         "sent_at": "2026-11-28T14:24:27-08:00"
+      }
+    },
+    "sona-vs-wrapped": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2129586182212231251",
+        "buffer_post_id": "6b15734d8f3fff7d7200d5ba",
+        "sent_at": "2026-12-06T14:38:06Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7716200168051297549",
+        "buffer_post_id": "6b15734d1835e1e9e95bab57",
+        "sent_at": "2026-12-06T14:38:10Z"
       }
     },
     "spongebob-patrick-package-deal": {
