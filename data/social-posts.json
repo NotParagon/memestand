@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:19:40-08:00",
+  "updated": "2026-12-06T08:23:06-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -52,6 +52,13 @@
         "url": "https://x.com/MemeStandHQ/status/2123576958462066919",
         "buffer_post_id": "6aff96c4d5f8acdd0d5b9b11",
         "sent_at": "2026-11-19T16:39:36-08:00"
+      }
+    },
+    "asked-my-mom-if-the-cat-is-eating-okay-while-im-away": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2129599498607268220",
+        "buffer_post_id": "6b157fb3288c645b13315483",
+        "sent_at": "2026-12-06T15:33:00Z"
       }
     },
     "asking-claude-if-your-idea-is-good": {
