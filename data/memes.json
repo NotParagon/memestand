@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:22-08:00",
+  "updated": "2026-12-06T01:18-08:00",
   "daily": [
     {
       "rank": 1,
@@ -117,22 +117,22 @@
     },
     {
       "rank": 7,
-      "id": "my-bank-account-back-then-0-now-0-gta-v-gta-vi",
-      "title": "'MY BANK ACCOUNT BACK THEN: $0' / 'MY BANK ACCOUNT NOW: $0': FROM GTA V TO GTA VI",
-      "image": "images/my-bank-account-back-then-0-now-0-gta-v-gta-vi.jpg",
+      "id": "videogames-today-vs-before-just-follow-the-light",
+      "title": "'VIDEOGAMES TODAY': 'JUST FOLLOW THE LIGHT' VS 'VIDEOGAMES BEFORE': 'BRO?!'",
+      "image": "images/videogames-today-vs-before-just-follow-the-light.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1ydmjpo/im_very_very_very_consistent/",
-      "source_name": "Reddit r/memes /u/MahmoudAO",
-      "credit": "posted by u/MahmoudAO on r/memes",
+      "source_url": "https://www.reddit.com/r/memes/comments/1ydcy0d/is_it_true_or_is_it_just_nostalgia/",
+      "source_name": "Reddit r/memes /u/Ok_Top_581",
+      "credit": "posted by u/Ok_Top_581 on r/memes",
       "also": [],
       "first_seen": "2026-12-05",
       "score": 42.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,071 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'I'm very very very consistent'. Two-row comparison: the GTA V logo next to 'My bank account back then: $0', and the GTA VI logo next to 'My bank account now: $0'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
-      "name": "My Bank Account Back Then: $0, Now: $0 (GTA V to GTA VI)"
+      "notes": "Dec 6 ~1:20 AM PT 1 AM light re-rank (score rose from 1,003 to 1,200 since 12:25 AM, entering the daily top 10; not on the Dec 5 archive list): r/memes #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,200 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 6). Post title 'Is it true? Or is it just nostalgia?'. Two-column comparison. Left, 'Videogames Today': a drawn cartoon man with wires attached to his exposed brain, captioned 'Just follow the light'. Right, 'Videogames Before': caricatures of Nikola Tesla and Albert Einstein in space holding Morrowind (Xbox) and Resident Evil (PlayStation) boxes, captioned 'BRO?!' and 'Where the fuck should I go?'. The joke is that modern games guide players everywhere while older games left them lost. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "name": "Videogames Today vs. Videogames Before"
     },
     {
       "rank": 8,
@@ -155,6 +155,25 @@
     },
     {
       "rank": 9,
+      "id": "my-bank-account-back-then-0-now-0-gta-v-gta-vi",
+      "title": "'MY BANK ACCOUNT BACK THEN: $0' / 'MY BANK ACCOUNT NOW: $0': FROM GTA V TO GTA VI",
+      "image": "images/my-bank-account-back-then-0-now-0-gta-v-gta-vi.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1ydmjpo/im_very_very_very_consistent/",
+      "source_name": "Reddit r/memes /u/MahmoudAO",
+      "credit": "posted by u/MahmoudAO on r/memes",
+      "also": [],
+      "first_seen": "2026-12-05",
+      "score": 40.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 6 ~1:20 AM PT 1 AM light re-rank: r/memes #12 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,071 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 6); was r/memes #11 at 12:25 AM (another post's score rose past it). Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,071 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'I'm very very very consistent'. Two-row comparison: the GTA V logo next to 'My bank account back then: $0', and the GTA VI logo next to 'My bank account now: $0'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "name": "My Bank Account Back Then: $0, Now: $0 (GTA V to GTA VI)"
+    },
+    {
+      "rank": 10,
       "id": "when-you-wash-a-spoon-in-the-sink-splash",
       "title": "'WHEN YOU WASH A SPOON IN THE SINK.': A MAN HIT BY A WALL OF SPLASHING WATER",
       "image": "images/when-you-wash-a-spoon-in-the-sink-splash.jpg",
@@ -171,25 +190,6 @@
       ],
       "notes": "Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/me_irl #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,077 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'me_irl'. Caption 'When you wash a spoon in the sink.' over a photo of a man in a blue shirt being hit by a big splash of water in the sea, the joke being how water sprays off a spoon under the tap. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
       "name": "When You Wash a Spoon in the Sink"
-    },
-    {
-      "rank": 10,
-      "id": "btc-long-at-52k-immediately-dumps-to-41k",
-      "title": "'ME OPENING A BTC LONG AT $52K' / 'BTC IMMEDIATELY DUMPS TO $41K': A GRIN TURNS TO WORRY",
-      "image": "images/btc-long-at-52k-immediately-dumps-to-41k.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1yduhg3/my_trading_luck/",
-      "source_name": "Reddit r/memes /u/AI_enthusiast2027",
-      "credit": "posted by u/AI_enthusiast2027 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-05",
-      "score": 40.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #12 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,048 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'My trading luck'. Two-panel reaction: a man grinning next to 'Me opening a BTC long at $52K', then the same man looking worried next to 'BTC immediately dumps to $41K'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
-      "name": "Me Opening a BTC Long at $52K, BTC Immediately Dumps to $41K"
     }
   ],
   "weekly": [

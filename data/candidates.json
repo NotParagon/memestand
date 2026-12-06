@@ -11251,7 +11251,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 11,
+          "rank": 12,
           "url": "https://www.reddit.com/r/memes/comments/1ydmjpo/im_very_very_very_consistent/",
           "checked": "2026-12-06"
         },
@@ -11259,7 +11259,7 @@
           "Reddit"
         ]
       },
-      "notes": "Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,071 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'I'm very very very consistent'. Two-row comparison: the GTA V logo next to 'My bank account back then: $0', and the GTA VI logo next to 'My bank account now: $0'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 6 ~1:20 AM PT 1 AM light re-rank: r/memes #12 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,071 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 6); was r/memes #11 at 12:25 AM (another post's score rose past it). Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,071 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'I'm very very very consistent'. Two-row comparison: the GTA V logo next to 'My bank account back then: $0', and the GTA VI logo next to 'My bank account now: $0'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
       "credit": "posted by u/MahmoudAO on r/memes",
       "periods": [
         "daily",
@@ -11311,7 +11311,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 12,
+          "rank": 13,
           "url": "https://www.reddit.com/r/memes/comments/1yduhg3/my_trading_luck/",
           "checked": "2026-12-06"
         },
@@ -11319,8 +11319,38 @@
           "Reddit"
         ]
       },
-      "notes": "Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #12 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,048 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'My trading luck'. Two-panel reaction: a man grinning next to 'Me opening a BTC long at $52K', then the same man looking worried next to 'BTC immediately dumps to $41K'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 6 ~1:20 AM PT 1 AM light re-rank: r/memes #13 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,048 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 6); was r/memes #12 at 12:25 AM (another post's score rose past it). Dec 6 ~12:25 AM PT midnight re-rank (picked in the 12 AM rebuild, no repeats from the Dec 5 daily): r/memes #12 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,048 upvotes per the arctic-shift Reddit archive API, read ~12:25 AM PT Dec 6). Post title 'My trading luck'. Two-panel reaction: a man grinning next to 'Me opening a BTC long at $52K', then the same man looking worried next to 'BTC immediately dumps to $41K'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
       "credit": "posted by u/AI_enthusiast2027 on r/memes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
+      "id": "videogames-today-vs-before-just-follow-the-light",
+      "name": "Videogames Today vs. Videogames Before",
+      "title": "'VIDEOGAMES TODAY': 'JUST FOLLOW THE LIGHT' VS 'VIDEOGAMES BEFORE': 'BRO?!'",
+      "source_url": "https://www.reddit.com/r/memes/comments/1ydcy0d/is_it_true_or_is_it_just_nostalgia/",
+      "source_name": "Reddit r/memes /u/Ok_Top_581",
+      "image_url": "https://i.redd.it/29sg2inhcp5i1.png",
+      "first_seen": "2026-12-05",
+      "first_seen_basis": "Reddit post by u/Ok_Top_581 on r/memes, 2026-12-05T08:33:58+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 11,
+          "url": "https://www.reddit.com/r/memes/comments/1ydcy0d/is_it_true_or_is_it_just_nostalgia/",
+          "checked": "2026-12-06"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Dec 6 ~1:20 AM PT 1 AM light re-rank (score rose from 1,003 to 1,200 since 12:25 AM, entering the daily top 10; not on the Dec 5 archive list): r/memes #11 by score among posts since Dec 4 4 PM PT, mod-removed and deleted not counted (1,200 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 6). Post title 'Is it true? Or is it just nostalgia?'. Two-column comparison. Left, 'Videogames Today': a drawn cartoon man with wires attached to his exposed brain, captioned 'Just follow the light'. Right, 'Videogames Before': caricatures of Nikola Tesla and Albert Einstein in space holding Morrowind (Xbox) and Resident Evil (PlayStation) boxes, captioned 'BRO?!' and 'Where the fuck should I go?'. The joke is that modern games guide players everywhere while older games left them lost. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "credit": "posted by u/Ok_Top_581 on r/memes",
       "periods": [
         "daily",
         "weekly",
