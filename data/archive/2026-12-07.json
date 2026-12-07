@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-07T05:22-08:00",
+  "updated": "2026-12-07T06:24-08:00",
   "daily": [
     {
       "rank": 1,
+      "id": "about-to-lose-my-tempura",
+      "title": "'ABOUT TO LOSE MY TEMPURA': A CAT-SHAPED SHRIMP TEMPURA GIF BECOMES X'S GO-TO REACTION",
+      "image": "images/about-to-lose-my-tempura.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/shinypotato____/status/2128919370856624501",
+      "source_name": "X / @shinypotato____",
+      "credit": "posted by @shinypotato____ on X",
+      "also": [
+        {
+          "name": "X / @shinypotato____ (13.2M views)",
+          "url": "https://x.com/shinypotato____/status/2128919370856624501"
+        },
+        {
+          "name": "X / @irlmafuyu666 (quote, 3.8M views)",
+          "url": "https://x.com/irlmafuyu666/status/2129499594018984081"
+        },
+        {
+          "name": "X / @justmrbunniee (same GIF as a reply)",
+          "url": "https://x.com/justmrbunniee/status/2129564851504812353"
+        },
+        {
+          "name": "X News (Tempura Cat GIF Captures Everyday Exasperation)",
+          "url": "https://x.com/i/trending/2129627875460489675"
+        }
+      ],
+      "first_seen": "2026-12-04",
+      "score": 70.8,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 7 6 AM PT main refresh (X News 'meme' search, 24h): looping GIF of an orange cat drawn as a fried shrimp tempura (shrimp tail, battered body, cat face with long white whiskers) on a blue background, captioned 'About to lose my Tempura', a pun on 'about to lose my temper'. Earliest post found: @shinypotato____ on X, Dec 4 2026 10:28 AM PT, 'my new favourite gif' (X API ~6:20 AM PT Dec 7: 13,185,839 views, 259,170 likes, 565 quotes). The poster calls it a favourite, not their own work; Tenor copies were uploaded later (Dec 5-6), so who drew it is not documented; origin_confirmed false. Window evidence: @irlmafuyu666 quote 'HOW DO I SAVE A GIF TO MY GALLERY?? PLS HELP ME I NEED THIS' posted Dec 6 12:54 AM PT, 3,810,131 views / 134,612 likes (used for the daily score); @justmrbunniee reply reusing the same media (media_source_tweet = the original) Dec 6 5:13 AM PT, 25,799 views; separate GIF posts with the caption by @OceanStateBoy (#AboutToLoseMyTempura), @PnutLatte, @imboredBORED29 and a photo post by @shunguangribbon (8,111 views / 1,717 likes). X recent counts for '\"lose my tempura\" OR \"losing my tempura\" OR #AboutToLoseMyTempura' (no retweets): 0 Dec 4 UTC, 9 Dec 5, 24 Dec 6, 17 Dec 7 through 14:00 UTC. X News stories 'Tempura Cat GIF Captures Everyday Exasperation' (updated Dec 7 01:01 UTC) and 'Tempura Cat GIF Captures About to Lose My Tempura Mood' (Dec 6). A memecoin named after it exists (not linked). Drawn cat, no people; safety-checked this run (GIF thumbnail viewed). Not on the Dec 6 daily list.",
+      "name": "About to Lose My Tempura (Tempura Cat GIF)"
+    },
+    {
+      "rank": 2,
       "id": "my-body-is-a-machine-that-turns-minor-pimples-into-open-wounds",
       "title": "'MY BODY IS A MACHINE THAT TURNS MINOR PIMPLES INTO OPEN WOUNDS': THE WEIGHTLIFTING SKELETON",
       "image": "images/my-body-is-a-machine-that-turns-minor-pimples-into-open-wounds.jpg",
@@ -17,11 +53,11 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (8:09 AM PT); not on the Dec 6 archive list): r/memes #4 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (5,175 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'I don't know why I'm like this'. Image: a skeleton squatting a loaded barbell on a black background with the text 'MY BODY IS A MACHINE THAT TURNS minor pimples INTO open wounds'. A drawn/rendered skeleton, no real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (8:09 AM PT); not on the Dec 6 archive list): r/memes #4 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (5,175 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'I don't know why I'm like this'. Image: a skeleton squatting a loaded barbell on a black background with the text 'MY BODY IS A MACHINE THAT TURNS minor pimples INTO open wounds'. A drawn/rendered skeleton, no real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 7 6 AM PT main refresh: r/memes #4 by score, 5,175 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted); same subreddit rank.",
       "name": "My Body Is a Machine That Turns Minor Pimples Into Open Wounds"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "how-insurance-companies-think-people-under-25-drive",
       "title": "'HOW INSURANCE COMPANIES THINK PEOPLE UNDER 25 DRIVE': A CHAOTIC CAR VIDEO",
       "image": "images/how-insurance-companies-think-people-under-25-drive.jpg",
@@ -36,11 +72,11 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (6:42 PM PT); not on the Dec 6 archive list): r/me_irl #4 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (4,346 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'Me_irl'. Video (8 s, frames viewed this run): inside a car, the driver lounges with his feet up near the wheel while someone leans out of the sunroof, caption 'How insurance companies Think people under 25 drive'. Phone footage, not TV, film or league footage. Image is Reddit's preview still. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (6:42 PM PT); not on the Dec 6 archive list): r/me_irl #4 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (4,346 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'Me_irl'. Video (8 s, frames viewed this run): inside a car, the driver lounges with his feet up near the wheel while someone leans out of the sunroof, caption 'How insurance companies Think people under 25 drive'. Phone footage, not TV, film or league footage. Image is Reddit's preview still. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 7 6 AM PT main refresh: r/me_irl #4 by score, 4,346 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted); same subreddit rank.",
       "name": "How Insurance Companies Think People Under 25 Drive"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "dentist-dont-eat-12-hours-before-your-surgery-whens-my-surgery",
       "title": "'DENTIST: DON'T EAT 12 HOURS BEFORE YOUR SURGERY' / 'PATIENT: OK, WHEN'S MY SURGERY?': THE SHRUG",
       "image": "images/dentist-dont-eat-12-hours-before-your-surgery-whens-my-surgery.jpg",
@@ -51,15 +87,15 @@
       "credit": "posted by u/DavidBlackjack on r/memes",
       "also": [],
       "first_seen": "2026-12-06",
-      "score": 44.0,
+      "score": 42.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (10:30 AM PT); not on the Dec 6 archive list): r/memes #10 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (2,880 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'God, I hate dentists'. Image: text dialogue 'Dentist: “don’t eat 12 hours before your surgery” / Patient: “ok, when’s my surgery?” / Dentist:' above three smiling, shrugging photos of actor Zac Efron (a promo-style photo shoot, not film or TV footage); 'made with mematic' watermark. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/memes #9 (was #8), 2,880 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #10 (was #9), 2,880 upvotes per arctic-shift.",
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (10:30 AM PT); not on the Dec 6 archive list): r/memes #10 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (2,880 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'God, I hate dentists'. Image: text dialogue 'Dentist: “don’t eat 12 hours before your surgery” / Patient: “ok, when’s my surgery?” / Dentist:' above three smiling, shrugging photos of actor Zac Efron (a promo-style photo shoot, not film or TV footage); 'made with mematic' watermark. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/memes #9 (was #8), 2,880 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #10 (was #9), 2,880 upvotes per arctic-shift. Dec 7 6 AM PT main refresh: r/memes #11 by score, 2,880 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted) (was #10).",
       "name": "Dentist: Don't Eat 12 Hours Before Your Surgery"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "fast-food-restaurants-back-then-vs-fast-food-restaurants-now",
       "title": "'FAST FOOD RESTAURANTS BACK THEN' VS 'FAST FOOD RESTAURANTS NOW'",
       "image": "images/fast-food-restaurants-back-then-vs-fast-food-restaurants-now.jpg",
@@ -74,11 +110,30 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~5:20 AM PT light re-rank (added in the 5 AM rebuild; posted December 7, 2026 (1:55 AM PT); not on the Dec 6 archive list): r/dankmemes #10 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (158 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 7). Post title 'Color is for chumps'. Image: a widely reused two-person car selfie template, a smiling woman with rainbow-dyed hair labeled 'Fast food restaurants back then' next to an unsmiling woman with dark hair and glasses labeled 'Fast food restaurants now'. The joke is about restaurant decor and branding going from colorful to drab; the two people are a stock reaction template and are not the target. Photo, not film or TV footage. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed).",
+      "notes": "Dec 7 ~5:20 AM PT light re-rank (added in the 5 AM rebuild; posted December 7, 2026 (1:55 AM PT); not on the Dec 6 archive list): r/dankmemes #10 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (158 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 7). Post title 'Color is for chumps'. Image: a widely reused two-person car selfie template, a smiling woman with rainbow-dyed hair labeled 'Fast food restaurants back then' next to an unsmiling woman with dark hair and glasses labeled 'Fast food restaurants now'. The joke is about restaurant decor and branding going from colorful to drab; the two people are a stock reaction template and are not the target. Photo, not film or TV footage. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 7 6 AM PT main refresh: r/dankmemes #10 by score, 158 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted); same subreddit rank.",
       "name": "Fast Food Restaurants Back Then vs. Fast Food Restaurants Now"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "id": "girls-vs-boys-with-a-time-machine-shift-the-pyramid",
+      "title": "'GIRLS WITH TIME MACHINE' VS 'BOYS WITH TIME MACHINE': 'SHIFT THE PYRAMID 7.8 METERS TO THE NORTH'",
+      "image": "images/girls-vs-boys-with-a-time-machine-shift-the-pyramid.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1yead5u/and_well_still_be_talking_about_it_4000_years/",
+      "source_name": "Reddit r/memes /u/Silenceisgrey",
+      "credit": "posted by u/Silenceisgrey on r/memes",
+      "also": [],
+      "first_seen": "2026-12-06",
+      "score": 36.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (5:41 AM PT); not on the Dec 6 archive list): r/memes #16 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (1,334 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'And we'll still be talking about it 4000 years from now'. Image: drawn wojak-style comic, 'Girls with time machine:' ('HI GRANDMA' / Russian reply 'Что вы делаете в моём доме?') and 'Boys with time machine:' (trollface 'SHIFT THE PYRAMID 7.8 METERS TO THE NORTH' / pharaoh 'OK'). Cartoon characters, no real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~3:20 AM PT Dec 7: r/memes #15 (was #14), 1,334 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #16 (was #15), 1,334 upvotes per arctic-shift. Dec 7 6 AM PT main refresh: r/memes #14 by score, 2,379 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted) (was #16).",
+      "name": "Girls With Time Machine vs. Boys With Time Machine"
+    },
+    {
+      "rank": 7,
       "id": "buying-a-product-after-2-bad-reviews-and-1462-good-ones",
       "title": "'ME THINKING IF I SHOULD BUY A PRODUCT AFTER READING 2 BAD REVIEWS AND 1462 GOOD ONES'",
       "image": "images/buying-a-product-after-2-bad-reviews-and-1462-good-ones.jpg",
@@ -89,15 +144,15 @@
       "credit": "posted by u/doremonn916 on r/me_irl",
       "also": [],
       "first_seen": "2026-12-06",
-      "score": 38.0,
+      "score": 36.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (8:35 PM PT); not on the Dec 6 archive list): r/me_irl #12 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (259 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'me_irl'. Image: caption 'Me thinking if I should buy a product after reading 2 bad reviews and 1462 good ones' above a photo of Dwayne Johnson sitting on a hotel-style bed with his fist to his mouth, thinking. A still photo reaction image, not film or TV footage. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/me_irl #16 (was #15), 259 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/me_irl #11 (was #16), 818 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/me_irl #12 (was #11), 818 upvotes per arctic-shift.",
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (8:35 PM PT); not on the Dec 6 archive list): r/me_irl #12 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (259 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'me_irl'. Image: caption 'Me thinking if I should buy a product after reading 2 bad reviews and 1462 good ones' above a photo of Dwayne Johnson sitting on a hotel-style bed with his fist to his mouth, thinking. A still photo reaction image, not film or TV footage. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/me_irl #16 (was #15), 259 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/me_irl #11 (was #16), 818 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/me_irl #12 (was #11), 818 upvotes per arctic-shift. Dec 7 6 AM PT main refresh: r/me_irl #13 by score, 818 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted) (was #12).",
       "name": "Me Thinking if I Should Buy a Product After Reading 2 Bad Reviews and 1462 Good Ones"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "id": "is-it-js-me-or-does-everybody-else-know-a-place-that-looks-exactly-like-this",
       "title": "'IS IT JS ME, OR DOES EVERYBODY ELSE KNOW A PLACE THAT LOOKS EXACTLY LIKE THIS': THE GENERIC GREY ROADSIDE",
       "image": "images/is-it-js-me-or-does-everybody-else-know-a-place-that-looks-exactly-like-this.jpg",
@@ -108,15 +163,15 @@
       "credit": "posted by u/Icyhooman on r/me_irl",
       "also": [],
       "first_seen": "2026-12-06",
-      "score": 36.0,
+      "score": 34.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (9:09 AM PT); not on the Dec 6 archive list): r/me_irl #13 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (817 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'me_irl'. Image: an overcast photo of a highway overpass, street lights and a roadside with one small distant figure walking, with the caption 'Is it js me, or does everybody else know a place that looks exactly like this' (spelling as posted). The figure is tiny and not identifiable. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/me_irl #10 (was #9), 817 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/me_irl #12 (was #10), 817 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/me_irl #13 (was #12), 817 upvotes per arctic-shift.",
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (9:09 AM PT); not on the Dec 6 archive list): r/me_irl #13 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (817 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'me_irl'. Image: an overcast photo of a highway overpass, street lights and a roadside with one small distant figure walking, with the caption 'Is it js me, or does everybody else know a place that looks exactly like this' (spelling as posted). The figure is tiny and not identifiable. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/me_irl #10 (was #9), 817 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/me_irl #12 (was #10), 817 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/me_irl #13 (was #12), 817 upvotes per arctic-shift. Dec 7 6 AM PT main refresh: r/me_irl #14 by score, 817 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted) (was #13).",
       "name": "Is It Js Me, or Does Everybody Else Know a Place That Looks Exactly Like This"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "id": "someone-gave-luigi-the-wrong-power-up-mushroom",
       "title": "'SOMEONE GAVE LUIGI THE WRONG POWER-UP MUSHROOM': A WIDE-EYED LUIGI FIGURE",
       "image": "images/someone-gave-luigi-the-wrong-power-up-mushroom.jpg",
@@ -127,15 +182,15 @@
       "credit": "posted by u/Just_a_random_guy018 on r/memes",
       "also": [],
       "first_seen": "2026-12-06",
-      "score": 36.0,
+      "score": 34.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (1:01 PM PT); not on the Dec 6 archive list): r/memes #14 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (977 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'Luigi doesn’t feel right'. Image: a photo of Mario and Luigi figures, Luigi with wide, unfocused eyes, under the caption 'Someone gave Luigi the wrong Power-Up Mushroom'. Toy/figure photo, no real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/memes #18 (was #17), 977 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/memes #12 (was #18), 1,839 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #14 (was #12), 1,839 upvotes per arctic-shift.",
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (1:01 PM PT); not on the Dec 6 archive list): r/memes #14 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (977 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'Luigi doesn’t feel right'. Image: a photo of Mario and Luigi figures, Luigi with wide, unfocused eyes, under the caption 'Someone gave Luigi the wrong Power-Up Mushroom'. Toy/figure photo, no real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/memes #18 (was #17), 977 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/memes #12 (was #18), 1,839 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #14 (was #12), 1,839 upvotes per arctic-shift. Dec 7 6 AM PT main refresh: r/memes #15 by score, 1,839 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted) (was #14).",
       "name": "Someone Gave Luigi the Wrong Power-Up Mushroom"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "id": "the-first-guy-who-discovered-milk-probably-did-a-whole-lot-of-other-weird",
       "title": "'THE FIRST GUY WHO DISCOVERED MILK PROBABLY DID A WHOLE LOT OF OTHER WEIRD SHIT': A COW'S UDDER",
       "image": "images/the-first-guy-who-discovered-milk-probably-did-a-whole-lot-of-other-weird.jpg",
@@ -146,50 +201,12 @@
       "credit": "posted by u/Aaslam_ on r/memes",
       "also": [],
       "first_seen": "2026-12-06",
-      "score": 34.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (4:25 AM PT); not on the Dec 6 archive list): r/memes #15 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (1,583 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'Who discovered milk???'. Image: close-up photo of a cow's udder with the caption 'The first guy who discovered milk probably did a whole lot of other weird shit'. Farm-animal photo; no people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~3:20 AM PT Dec 7: r/memes #13 (was #12), 1,583 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #15 (was #13), 1,583 upvotes per arctic-shift.",
-      "name": "The First Guy Who Discovered Milk"
-    },
-    {
-      "rank": 9,
-      "id": "movies-be-like-good-guys-ship-vs-bad-guys-ship",
-      "title": "'MOVIES BE LIKE...': 'GOOD GUYS SHIP' VS 'BAD GUYS SHIP'",
-      "image": "images/movies-be-like-good-guys-ship-vs-bad-guys-ship.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1yewft1/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Morning1980",
-      "credit": "posted by u/Morning1980 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-06",
-      "score": 34.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 7 ~2:20 AM PT light re-rank (added in the 2 AM rebuild; posted December 6, 2026 (10:47 PM PT); not on the Dec 6 archive list): r/me_irl #14 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (284 upvotes per the arctic-shift Reddit archive API, read ~2:20 AM PT Dec 7). Post title 'Me_irl'. Image: the heading 'Movies be like...' over two near-identical illustrations of the same white-and-orange spaceship in a cloudy sky, the top one labeled 'Good guys ship' with clean blue engine glow and the bottom one labeled 'Bad guys ship' with black smoke pouring from its engines. Illustrated spaceship, no real people and no film or TV footage. Post flaired 'Original Content'. The Reddit poster is credited; the post is flaired Original Content but the original maker isn't otherwise documented. Safety-checked this run (image viewed). Rechecked ~3:20 AM PT Dec 7: r/me_irl #17 (was #15), 284 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/me_irl #14 (was #17), 799 upvotes per arctic-shift.",
-      "name": "Movies Be Like: Good Guys Ship vs. Bad Guys Ship"
-    },
-    {
-      "rank": 10,
-      "id": "who-got-you-smiling-the-voices-in-my-head-cracked-a-joke",
-      "title": "'“WHO GOT YOU SMILING?” THE VOICES IN MY HEAD CRACKED A JOKE LEAVE ME ALONE'",
-      "image": "images/who-got-you-smiling-the-voices-in-my-head-cracked-a-joke.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ydxa1x/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Ok_Limit9877",
-      "credit": "posted by u/Ok_Limit9877 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-05",
       "score": 32.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 5, 2026 (5:06 PM PT); not on the Dec 6 archive list): r/me_irl #15 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (759 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'me_irl'. Image: a screenshot of a Facebook-style post by 'Kappalot' (dated 19 Aug) reading '“who got you smiling?” the voices in my head cracked a joke leave me alone'. Text screenshot as posted on Reddit; the Reddit poster is credited and the screenshot shows the Kappalot page name. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~2:20 AM PT Dec 7: r/me_irl #11 (was #10), 759 upvotes per arctic-shift. Rechecked ~3:20 AM PT Dec 7: r/me_irl #13 (was #11), 759 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/me_irl #15 (was #13), 760 upvotes per arctic-shift.",
-      "name": "Who Got You Smiling? The Voices in My Head Cracked a Joke"
+      "notes": "Dec 7 ~1:20 AM PT first-run-after-midnight re-rank (picked in the 1 AM rebuild; posted December 6, 2026 (4:25 AM PT); not on the Dec 6 archive list): r/memes #15 by score among posts since Dec 5 4 PM PT, mod-removed and deleted not counted (1,583 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 7). Post title 'Who discovered milk???'. Image: close-up photo of a cow's udder with the caption 'The first guy who discovered milk probably did a whole lot of other weird shit'. Farm-animal photo; no people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Rechecked ~3:20 AM PT Dec 7: r/memes #13 (was #12), 1,583 upvotes per arctic-shift. Rechecked ~5:20 AM PT Dec 7: r/memes #15 (was #13), 1,583 upvotes per arctic-shift. Dec 7 6 AM PT main refresh: r/memes #16 by score, 1,583 upvotes per arctic-shift (read ~6:20 AM PT Dec 7; posts since Dec 5 4 PM PT, mod-removed and deleted not counted) (was #15).",
+      "name": "The First Guy Who Discovered Milk"
     }
   ],
   "weekly": [
