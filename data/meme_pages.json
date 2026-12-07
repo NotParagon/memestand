@@ -3966,6 +3966,48 @@
       "written": "2026-12-05",
       "checked": "2026-12-05T00:30:00-08:00"
     },
+    "how-i-see-every": {
+      "name": "How I See Every ___",
+      "seo_title": "'How I See Every ___' Meme Explained: The Doodle Card Trend on X | MemeStand",
+      "meta_description": "'How I see every ___' is an X trend where people post a set of doodle cards, one per company or type of person, each with a logo, a cartoon drawing and a one-line roast.",
+      "ids": [
+        "how-i-see-every"
+      ],
+      "status": "short",
+      "explainer": "People post a carousel of cards captioned \"How I see every ___\" (big AI company, payment company, DevOps tool, job platform, AI model, tech billionaire...). Each card has a logo or name at the top, a simple wojak-style doodle of a person standing in for it, and a one-line joke underneath. In the first set, for example, the Anthropic card says \"You're absolutely right! I also deleted the production database.\" and the Apple card says \"The new Siri is almost ready. Same as last year.\"",
+      "origin": "The earliest post in this format that MemeStand found is \"How I see every big AI company\" by @MitcheIl on X on December 5, 2026 (6:59 AM PT), a set of 14 cards with about 707,000 views and 5,000 likes when we checked on December 7. Over the next two days dozens of accounts posted their own sets, for example payment companies (@VadimStrizheus, December 5), DevOps tools (@twtayaan, December 6, about 655,000 views), tech billionaires (@voidyaps, December 6, about 709,000 views) and job platforms (@alohaproxy, December 7). X posts with images using the phrase went from 33 to 319 in the 24 hours before 11 AM PT on December 7. The post doesn't say who drew the cards, so the original artist hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/MitcheIl/status/2129229059670384906",
+      "kym_url": null,
+      "credit": "Earliest post found: @MitcheIl on X (artist not confirmed)",
+      "image": "images/how-i-see-every.jpg",
+      "sources": [
+        {
+          "name": "@MitcheIl on X ('How I see every big AI company', Dec 5, 2026)",
+          "url": "https://x.com/MitcheIl/status/2129229059670384906"
+        },
+        {
+          "name": "@VadimStrizheus on X ('how i see every payment company')",
+          "url": "https://x.com/VadimStrizheus/status/2129378137045901707"
+        },
+        {
+          "name": "@twtayaan on X ('How I see every major DevOps tool')",
+          "url": "https://x.com/twtayaan/status/2129578355511243065"
+        },
+        {
+          "name": "@voidyaps on X ('how i see every tech billionaire')",
+          "url": "https://x.com/voidyaps/status/2129591137950470209"
+        },
+        {
+          "name": "@alohaproxy on X ('How I see every job platform')",
+          "url": "https://x.com/alohaproxy/status/2129855430927032706"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-07",
+      "checked": "2026-12-07T11:32:32-08:00"
+    },
     "how-insurance-companies-think-people-under-25-drive": {
       "name": "How Insurance Companies Think People Under 25 Drive",
       "ids": [
@@ -6734,6 +6776,51 @@
       "related": [],
       "written": "2026-12-04",
       "checked": "2026-12-04T00:18:00-08:00"
+    },
+    "pleccative-numbers": {
+      "name": "Pleccative Numbers",
+      "seo_title": "Pleccative Numbers Meme Explained: The 'Third Type of Number' | MemeStand",
+      "meta_description": "Pleccative numbers are a joke 'third type of number' (neither positive nor negative) drawn by @kittenfacerb on X, which people keep extending with fake math, symbols and fan art.",
+      "ids": [
+        "pleccative-numbers"
+      ],
+      "status": "short",
+      "explainer": "A hand-drawn number line that splits into three branches: Negative (-1, -2, -3...), Positive (+1, +2, +3...) and a new green branch labeled \"Pleccative\", posted with the caption \"i made a third type of number\". People ran with it as if it were real math: equations, a pleccative sign in 3D, research servers trying to make the rules work, and even fan art of a 'Plecc-tan' mascot, often tagged #pleccative or #inventiontwt. It's part of the same 'invent a new thing' wave on X as Pord, the third temperature.",
+      "origin": "Posted by @kittenfacerb on X on November 30, 2026 (4:58 PM PT); the post had about 8 million views and 69,000 likes when MemeStand checked on December 7. Know Your Meme documents the spread: @GranderUtai posted a 'pleccative algebraic equation' on December 1, @number_pizza111 shared a community trying to make pleccatives work on December 3, and @6M0TI posted positive/negative/pleccative signs in 3D on December 4. New versions were still being posted on December 7, though overall posts were down from the day before.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://x.com/kittenfacerb/status/2127567883794628648",
+      "source_url": "https://x.com/kittenfacerb/status/2127567883794628648",
+      "kym_url": "https://knowyourmeme.com/memes/pleccative-numbers",
+      "credit": "Original drawing by @kittenfacerb on X",
+      "image": "images/pleccative-numbers.jpg",
+      "sources": [
+        {
+          "name": "@kittenfacerb on X (original, Nov 30, 2026)",
+          "url": "https://x.com/kittenfacerb/status/2127567883794628648"
+        },
+        {
+          "name": "@GranderUtai on X (pleccative algebraic equation)",
+          "url": "https://x.com/GranderUtai/status/2127865547933073709"
+        },
+        {
+          "name": "@number_pizza111 on X (community trying to make pleccatives work)",
+          "url": "https://x.com/number_pizza111/status/2128675157434855581"
+        },
+        {
+          "name": "@6M0TI on X (pleccative signs in 3D)",
+          "url": "https://x.com/6M0TI/status/2129014522161623480"
+        },
+        {
+          "name": "Know Your Meme: Pleccative Numbers",
+          "url": "https://knowyourmeme.com/memes/pleccative-numbers"
+        }
+      ],
+      "related": [
+        "pord-the-third-temperature"
+      ],
+      "written": "2026-12-07",
+      "checked": "2026-12-07T11:32:32-08:00"
     },
     "polymarket-good-ending": {
       "name": "Good Ending (Polymarket Bet)",
