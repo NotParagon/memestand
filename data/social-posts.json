@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T06:24:35-08:00",
+  "updated": "2026-12-07T07:26:31-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -17,6 +17,18 @@
         "url": "https://x.com/MemeStandHQ/status/2129251974319054968",
         "buffer_post_id": "6b143c0ba0f36ef161f5215b",
         "sent_at": "2026-12-05T16:32:00Z"
+      }
+    },
+    "about-to-lose-my-tempura": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2129949524328100301",
+        "buffer_post_id": "6b16c5aed4e0b52ed98ecbf6",
+        "sent_at": "2026-12-07T14:41:54Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7716572223389125902",
+        "buffer_post_id": "6b16c5b561e966098b0127d6",
+        "sent_at": "2026-12-07T14:42:40Z"
       }
     },
     "altman-ram": {
