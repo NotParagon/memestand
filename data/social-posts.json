@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:18:35-08:00",
+  "updated": "2026-12-08T10:33:42-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1659,6 +1659,13 @@
         "url": "https://x.com/MemeStandHQ/status/2127606163751440574",
         "buffer_post_id": "6b0e3f4448bc0a8b6ed715f7",
         "sent_at": "2026-11-30T19:30:00-08:00"
+      }
+    },
+    "when-a-patient-doesnt-scroll-on-their-phone-while-waiting": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130355558704157013",
+        "buffer_post_id": "6b183fd4fcf8dae6723fb468",
+        "sent_at": "2026-12-08T17:35:20Z"
       }
     },
     "when-i-feel-stomach-pain-but-its-just-trapped-gas": {
