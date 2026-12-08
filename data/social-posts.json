@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:24:02-08:00",
+  "updated": "2026-12-08T12:23:28-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1467,6 +1467,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7709567809092717838",
         "buffer_post_id": "6afde33d04a6b901dd5ecab7",
         "sent_at": "2026-11-18T17:41:58.554Z"
+      }
+    },
+    "talking-john-dog-wants-access": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130392310504411563",
+        "buffer_post_id": "6b186211c731c7cb6cd6891f",
+        "sent_at": "2026-12-08T20:01:22Z"
       }
     },
     "telegram-microsoft": {
