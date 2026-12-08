@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:18:00-08:00",
+  "updated": "2026-12-07T21:20:54-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1647,6 +1647,13 @@
         "url": "https://x.com/MemeStandHQ/status/2129055681374228577",
         "buffer_post_id": "6b13853c791eaf0af249b657",
         "sent_at": "2026-12-05T03:30:00Z"
+      }
+    },
+    "when-you-download-an-image-but-the-format-isnt-jpeg": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130161055955337445",
+        "buffer_post_id": "6b178ab22b7208a76148445b",
+        "sent_at": "2026-12-08T04:42:27Z"
       }
     },
     "your-pfp-is-you-in-your-next-life": {
