@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:29:29-08:00",
+  "updated": "2026-12-07T17:22:21-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -512,6 +512,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7705632105266564366",
         "buffer_post_id": "6aefe7a8004e4879a79292f4",
         "sent_at": "2026-11-08T03:10:05.823Z"
+      }
+    },
+    "fast-food-restaurants-back-then-vs-fast-food-restaurants-now": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130105585307725825",
+        "buffer_post_id": "6b175708a8ee5de04690d366",
+        "sent_at": "2026-12-08T01:02:01Z"
       }
     },
     "feed-auto-refreshes-lost-post": {
