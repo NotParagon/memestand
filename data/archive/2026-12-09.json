@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:23-08:00",
+  "updated": "2026-12-09T04:16-08:00",
   "daily": [
     {
       "rank": 1,
@@ -60,6 +60,25 @@
     },
     {
       "rank": 4,
+      "id": "that-one-unemployed-friend-with-mysterious-source-of-income",
+      "title": "'THAT ONE UNEMPLOYED FRIEND WITH MYSTERIOUS SOURCE OF INCOME': CJ'S SHOPPING SPREE",
+      "image": "images/that-one-unemployed-friend-with-mysterious-source-of-income.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1ygigmj/like_where_the_hell_they_got_their_money_from/",
+      "source_name": "Reddit r/memes /u/Dona_Shirogane",
+      "credit": "posted by u/Dona_Shirogane on r/memes",
+      "also": [],
+      "first_seen": "2026-12-08",
+      "score": 52.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 9 ~12:20 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 8, 2026 (9:31 PM PT); not on the Dec 8 archive list): r/memes #10 by score among posts since Dec 7 4 PM PT, mod-removed and deleted not counted (3,432 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 9). Post title 'Like where the hell they got their money from!?'. Image: a four-picture collage of the video-game character CJ from GTA San Andreas (game renders, not TV or film footage) with shopping bags, pizzas, a grocery cart and a TV/console, under the caption quoted above. No real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 9 ~1:20 AM PT light rerank: r/memes #11 by score among posts since Dec 7 4 PM PT, same basis (3432 upvotes per arctic-shift, read ~1:20 AM PT). Dec 9 ~4:15 AM PT light rerank: r/memes #6 by score among posts since Dec 7 4 PM PT, same basis (8239 upvotes per arctic-shift, read ~4:15 AM PT).",
+      "name": "That One Unemployed Friend With Mysterious Source of Income"
+    },
+    {
+      "rank": 5,
       "id": "my-2026-achievements-didnt-increase-or-decrease-the-population",
       "title": "'MY 2026 ACHIEVEMENTS: I DIDN'T INCREASE THE POPULATION, I DIDN'T DECREASE THE POPULATION': THE MOUNTAINTOP POSE",
       "image": "images/my-2026-achievements-didnt-increase-or-decrease-the-population.jpg",
@@ -78,7 +97,7 @@
       "name": "My 2026 Achievements: Didn't Increase or Decrease the Population"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "me-after-dying-and-losing-all-my-cash-gta-vi-autosave-completed",
       "title": "'ME AFTER DYING AND LOSING ALL MY CASH' / GTA VI: 'AUTOSAVE COMPLETED': THE PANIC SPRINT",
       "image": "images/me-after-dying-and-losing-all-my-cash-gta-vi-autosave-completed.jpg",
@@ -97,7 +116,7 @@
       "name": "Me After Dying and Losing All My Cash, GTA VI: Autosave Completed"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "the-poor-billionaires-vs-the-evil-working-class",
       "title": "'THE POOR BILLIONAIRES WITH ONLY 10 SPORTS CARS' VS 'THE EVIL WORKING CLASS THAT CAN BARELY AFFORD RENT': THE PIPE CARTOON",
       "image": "images/the-poor-billionaires-vs-the-evil-working-class.jpg",
@@ -116,45 +135,7 @@
       "name": "The Poor Billionaires vs. the Evil Working Class"
     },
     {
-      "rank": 7,
-      "id": "instant-data-stealer-3000-reddit-age-verification",
-      "title": "'INSTANT DATA STEALER 3000': A MOCK REDDIT AGE-VERIFICATION PROMPT",
-      "image": "images/instant-data-stealer-3000-reddit-age-verification.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1yfusgt/regarding_reddits_recent_age_verification_rollout/",
-      "source_name": "Reddit r/memes /u/Unlucky-Werewolf7058",
-      "credit": "posted by u/Unlucky-Werewolf7058 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-08",
-      "score": 44.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 9 ~12:20 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 8, 2026 (3:07 AM PT); not on the Dec 8 archive list): r/memes #9 by score among posts since Dec 7 4 PM PT, mod-removed and deleted not counted (3,711 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 9). Post title 'Regarding reddit's recent age verification rollout'. Image: a drawn parody of a social post and a verification dialog: an artist's harmless cat drawing hidden behind a 'WARNING: MATURE CONTENT' blur, then the 'Instant data stealer 3000' prompt and two buttons. No real people; the blurred drawing is a cat doodle; profanity but nothing sexual shown. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 9 ~1:20 AM PT light rerank: r/memes #10 by score among posts since Dec 7 4 PM PT, same basis (3711 upvotes per arctic-shift, read ~1:20 AM PT).",
-      "name": "Instant Data Stealer 3000 (Reddit Age Verification)"
-    },
-    {
       "rank": 8,
-      "id": "that-one-unemployed-friend-with-mysterious-source-of-income",
-      "title": "'THAT ONE UNEMPLOYED FRIEND WITH MYSTERIOUS SOURCE OF INCOME': CJ'S SHOPPING SPREE",
-      "image": "images/that-one-unemployed-friend-with-mysterious-source-of-income.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1ygigmj/like_where_the_hell_they_got_their_money_from/",
-      "source_name": "Reddit r/memes /u/Dona_Shirogane",
-      "credit": "posted by u/Dona_Shirogane on r/memes",
-      "also": [],
-      "first_seen": "2026-12-08",
-      "score": 42.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 9 ~12:20 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 8, 2026 (9:31 PM PT); not on the Dec 8 archive list): r/memes #10 by score among posts since Dec 7 4 PM PT, mod-removed and deleted not counted (3,432 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 9). Post title 'Like where the hell they got their money from!?'. Image: a four-picture collage of the video-game character CJ from GTA San Andreas (game renders, not TV or film footage) with shopping bags, pizzas, a grocery cart and a TV/console, under the caption quoted above. No real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 9 ~1:20 AM PT light rerank: r/memes #11 by score among posts since Dec 7 4 PM PT, same basis (3432 upvotes per arctic-shift, read ~1:20 AM PT).",
-      "name": "That One Unemployed Friend With Mysterious Source of Income"
-    },
-    {
-      "rank": 9,
       "id": "nobodys-going-to-pay-you-to-stare-at-a-computer-screen-all-day",
       "title": "'NOBODY'S GOING TO PAY YOU TO STARE AT A COMPUTER SCREEN ALL DAY' / 'ME NOW': THE OFFICE WOJAK",
       "image": "images/nobodys-going-to-pay-you-to-stare-at-a-computer-screen-all-day.jpg",
@@ -171,6 +152,25 @@
       ],
       "notes": "Dec 9 ~12:20 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 8, 2026 (5:29 PM PT); not on the Dec 8 archive list): r/me_irl #9 by score among posts since Dec 7 4 PM PT, mod-removed and deleted not counted (1,896 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 9). Post title 'Me_irl'. Image: a drawn two-panel comic (a parent and a young gamer at a 90s computer; then a tired Wojak office worker at two monitors) with the captions quoted above. No real people. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 9 ~3:20 AM PT light rerank: r/me_irl #10 by score among posts since Dec 7 4 PM PT, same basis (1896 upvotes per arctic-shift, read ~3:20 AM PT).",
       "name": "Nobody's Going to Pay You to Stare at a Computer Screen All Day"
+    },
+    {
+      "rank": 9,
+      "id": "instant-data-stealer-3000-reddit-age-verification",
+      "title": "'INSTANT DATA STEALER 3000': A MOCK REDDIT AGE-VERIFICATION PROMPT",
+      "image": "images/instant-data-stealer-3000-reddit-age-verification.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1yfusgt/regarding_reddits_recent_age_verification_rollout/",
+      "source_name": "Reddit r/memes /u/Unlucky-Werewolf7058",
+      "credit": "posted by u/Unlucky-Werewolf7058 on r/memes",
+      "also": [],
+      "first_seen": "2026-12-08",
+      "score": 40.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 9 ~12:20 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 8, 2026 (3:07 AM PT); not on the Dec 8 archive list): r/memes #9 by score among posts since Dec 7 4 PM PT, mod-removed and deleted not counted (3,711 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 9). Post title 'Regarding reddit's recent age verification rollout'. Image: a drawn parody of a social post and a verification dialog: an artist's harmless cat drawing hidden behind a 'WARNING: MATURE CONTENT' blur, then the 'Instant data stealer 3000' prompt and two buttons. No real people; the blurred drawing is a cat doodle; profanity but nothing sexual shown. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (image viewed). Dec 9 ~1:20 AM PT light rerank: r/memes #10 by score among posts since Dec 7 4 PM PT, same basis (3711 upvotes per arctic-shift, read ~1:20 AM PT). Dec 9 ~4:15 AM PT light rerank: r/memes #12 by score among posts since Dec 7 4 PM PT, same basis (3968 upvotes per arctic-shift, read ~4:15 AM PT).",
+      "name": "Instant Data Stealer 3000 (Reddit Age Verification)"
     },
     {
       "rank": 10,
