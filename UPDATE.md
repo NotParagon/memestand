@@ -143,7 +143,7 @@ The noon and 6 PM countdown clips are not part of this routine. Leaving the no-j
    - Set `periods` to the lists each meme qualifies for:
      - `daily`: trending on evidence from the last ~24-36h, ranked by that window's momentum (not leftover multi-day totals). A meme first posted yesterday that exploded today qualifies. Older hits without a new wave inside the window come off `daily` and stay `weekly`/`monthly`. If fewer than 10 qualify, publish the shorter list; never pad (Roger, Nov 9 2026).
      - `weekly`: active in the last 7 days
-     - `monthly`: active in the last 30 days
+     - `monthly`: from the current calendar month, Pacific time (Roger, Dec 9 2026). `build.py` recomputes it on every build via `tools/monthly_window.py`: a meme qualifies if its `first_seen` or a day it was on a daily top 10 falls between the 1st of the month and today, and it was not taken off every list on purpose. Being on the weekly list alone does not qualify it. Top 10 by the unchanged score; shorter if fewer qualify, never padded.
    - Remove memes that have aged out of every window.
    - Every candidate must have a real, opened source URL. Never invent memes, numbers, or links.
    - Per-source evidence lives in `ev` (all optional; only what you actually read):

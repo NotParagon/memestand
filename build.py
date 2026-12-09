@@ -122,12 +122,12 @@ def scrub(d):
         d[p] = rows
     return d
 data = scrub(data)
-# Monthly list = memes active in the last 30 Pacific days, recomputed from recorded data on every
+# Monthly list = memes from the current Pacific calendar month, recomputed from recorded data on every
 # build (including light stamp-only hours), so it can't freeze on old tags. See tools/monthly_window.py.
 import monthly_window
 if monthly_window.apply():
     data = scrub(json.loads((ROOT / "data" / "memes.json").read_text()))
-    print("monthly list recomputed for the last 30 days")
+    print("monthly list recomputed for the current calendar month")
 
 def contact_html(kind="legal"):
     em = LEGAL["dmca_email"] if kind == "dmca" and LEGAL["dmca_email"] else LEGAL["contact_email"]
@@ -2265,7 +2265,7 @@ def build_home():
 def build_period(p):
     d, info, base = data, PERIODS[p], "../"
     url = f"{SITE}/{info['slug']}/"
-    t = tc(d[p][0]["title"])
+    t = tc(d[p][0]["title"]) if d[p] else ""
     if p == "daily":
         title = f"Top 10 Memes Today ({fmt_short(NOW)}) — Trending Memes Right Now | MemeStand"
         h1 = f"TOP 10 MEMES TODAY -- {fmt_long(NOW).upper()}"
@@ -2277,11 +2277,12 @@ def build_period(p):
         desc = f"The top 10 trending memes this week ({start.strftime('%b %-d')}–{fmt_short(NOW)}): #1 is \"{t}\". Ranked by cross-platform virality, updated through the day."
     else:
         title = f"Best Memes of {NOW.strftime('%B %Y')} — Top 10 Memes This Month | MemeStand"
-        h1 = f"BEST MEMES OF THE MONTH -- TOP 10, LAST 30 DAYS"
-        desc = f"The best memes of the month (last 30 days, updated {fmt_short(NOW)}): #1 is \"{t}\". The 10 biggest memes ranked by reach and cross-platform spread."
+        h1 = f"BEST MEMES OF {NOW.strftime('%B %Y').upper()} -- TOP 10 OF THE CALENDAR MONTH"
+        lead = f"#1 is \"{t}\". " if d[p] else ""  # a new month can start with no qualifying meme yet
+        desc = f"The best memes of {NOW.strftime('%B %Y')} (calendar month, updated {fmt_short(NOW)}): {lead}The biggest memes of the month ranked by reach and cross-platform spread."
     lst = itemlist(d, p, url, fmt_short(NOW))
     crumbs = [("MemeStand", f"{SITE}/"), (info["h2"].title(), url)]
-    m1 = d[p][0]
+    m1 = d[p][0] if d[p] else {}
     og = abs_img(m1) if (OG_USE_MEME_THUMB and m1.get("image") and not m1.get("removed")) else None
     ld = graph(ORG, WEBSITE, webpage(url, title, desc, ISO, crumbs=crumbs, about_lists=[lst["@id"]]), lst)
     others = period_switch(p, "../")
@@ -2409,7 +2410,7 @@ def build_about():
     desc = "MemeStand ranks the top 10 memes today, this week and this month using a virality evidence score built from X, TikTok, Instagram, Reddit, YouTube and Know Your Meme data."
     body = f"""<h2>What is MemeStand?</h2>
 <p>MemeStand (memestand.com) is an independent, headline-style daily meme report. The lists, updated hourly from 6 AM to 9 PM Pacific, are
-the <a href="top-memes-today/">top 10 memes today</a>, <a href="trending-memes-this-week/">trending memes this week</a>, and the <a href="best-memes-this-month/">best memes of the month</a> (last 30 days).
+the <a href="top-memes-today/">top 10 memes today</a>, <a href="trending-memes-this-week/">trending memes this week</a>, and the <a href="best-memes-this-month/">best memes of the month</a> (the current calendar month).
 Each day's rankings are saved in the
 <a href="archive/">daily meme report archive</a> and published in an <a href="feed.xml">Atom feed</a>.
 The <a href="meme-index/">meme index</a> shows which tracked memes are rising, peaking, or fading. Other sites can embed the
@@ -2431,7 +2432,7 @@ The <a href="meme-index/">meme index</a> shows which tracked memes are rising, p
 that shows up on several platforms beats one that is big in a single place. TikTok and Instagram have no open trending lists, so
 their numbers come from public post pages we open (usually posts that Know Your Meme cites for the meme) or from counts Know Your
 Meme reports; we don't see the whole platform, so their coverage is partial.</p>
-<p>Windows: <b>today</b> = took off in the last ~36 hours; <b>this week</b> = active in the last 7 days; <b>this month</b> = active in the last 30 days.
+<p>Windows: <b>today</b> = took off in the last ~36 hours; <b>this week</b> = active in the last 7 days; <b>this month</b> = from the current calendar month (Pacific time).
 Engagement numbers come from the platforms' public pages and APIs and from Know Your Meme as they stood when we checked them; they can change or be wrong.
 The live lists show a rank, the picture, the title, and one credit line. The description, the other source links, and those checked figures (with the date of each check) are on each meme's explainer, under Sources &amp; details. That date is not the page's Updated time. A dated archive page keeps the counts recorded that day.</p>
 <p>Each dated daily meme report shows a short note under the headline, computed from earlier daily archive files and the meme's stable page: <b>New today</b> means it is on that day's list and was not on the day before; <b>First time</b> is added only when no earlier daily archive contains it and the archive has no missing day; <b>Up</b>, <b>Down</b>, or <b>Unchanged since yesterday</b> is the rank change; <b>N days at #1</b> counts a consecutive run of at least two Pacific days. An hourly refresh does not add a day. If a day's archive is missing, that note is left off. The live ranking pages leave the note off. The weekly and monthly lists do not show these notes.</p>
@@ -2716,7 +2717,7 @@ def build_llms():
                          for m in data[p])
     write("llms.txt", f"""# MemeStand
 
-> MemeStand (https://memestand.com) is an independent, headline-style daily meme report. The lists are the top 10 memes today, trending memes this week, and the best memes of the month (last 30 days). Ranked by a cross-platform virality score built from X (Twitter) engagement and trending stories, TikTok post views, Instagram post likes, Reddit top feeds (r/memes, r/dankmemes), YouTube video views and Know Your Meme. Updated hourly, 6 AM to 9 PM Pacific Time. On the live lists the credit line links to the original post. The explainer page keeps the description and the other sources.
+> MemeStand (https://memestand.com) is an independent, headline-style daily meme report. The lists are the top 10 memes today, trending memes this week, and the best memes of the month (the current calendar month). Ranked by a cross-platform virality score built from X (Twitter) engagement and trending stories, TikTok post views, Instagram post likes, Reddit top feeds (r/memes, r/dankmemes), YouTube video views and Know Your Meme. Updated hourly, 6 AM to 9 PM Pacific Time. On the live lists the credit line links to the original post. The explainer page keeps the description and the other sources.
 
 Last updated: {NOW.strftime("%Y-%m-%d %H:%M")} PT ({ISO})
 
@@ -2724,7 +2725,7 @@ Last updated: {NOW.strftime("%Y-%m-%d %H:%M")} PT ({ISO})
 
 - [Homepage — top 10 memes today and this month]({SITE}/): the live report
 - [Top 10 memes today]({SITE}/top-memes-today/): the most viral memes of the last 24-36 hours, with evidence
-- [Best memes of the month]({SITE}/best-memes-this-month/): top 10 memes of the last 30 days
+- [Best memes of the month]({SITE}/best-memes-this-month/): top 10 memes of the current calendar month
 - [Trending memes this week]({SITE}/trending-memes-this-week/): the top 10 memes of the last 7 days
 - [Daily meme report archive]({SITE}/archive/): one dated page per day, e.g. {SITE}/archive/{TODAY}.html
 - [All memes A–Z]({SITE}/memes/): index of MemeStand's per-meme explainer pages
@@ -2743,7 +2744,7 @@ Last updated: {NOW.strftime("%Y-%m-%d %H:%M")} PT ({ISO})
 
 {lst("weekly")}
 
-## Top 10 memes this month (last 30 days)
+## Top 10 memes this month ({NOW.strftime('%B %Y')})
 
 {lst("monthly")}
 

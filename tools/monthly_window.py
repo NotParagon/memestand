@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
-"""Keep the monthly list to memes active in the last 30 Pacific days.
+"""Keep the monthly list to memes from the current calendar month (Pacific time).
 
-The monthly page says "TOP 10, LAST 30 DAYS" (UPDATE.md: `monthly`: active in the last 30 days).
-The `monthly` tag in data/candidates.json was kept by hand, and nothing aged it out: by Dec 8 2026
-the monthly top 10 still held October memes, and it had barely changed since Nov 14. Meanwhile the
-Dec 8 6 AM PT "honesty pass" removed the `weekly` tag from memes with no activity in 7 days, and
-memes whose only tag was `weekly` were left with no tag at all, so they dropped off monthly too.
+Roger, Dec 9 2026: the monthly page shows the calendar month only (December = Dec 1 to today),
+not a rolling last 30 days. It resets on the 1st of each month.
+
+History: the monthly list was built from a hand-kept `monthly` tag in data/candidates.json and
+nothing aged it out, so by Dec 8 2026 it still held October memes. On Dec 8 a 30-day window was
+added (commit ef161a5); on Dec 9 Roger chose the calendar month instead.
 
 apply() recomputes the monthly list from recorded data only:
-  active  = the candidate's first_seen, or a day it was on a daily top 10 (data/archive/*.json,
-            plus today's live daily list), falls in the last 30 Pacific days (today + 29 before),
-            or it is on today's live weekly list
-  listed  = it has at least one period tag, or it lost its last tag only to a logged age-out note
-            ("'weekly'/'monthly' removed (no evidence of activity ...)")
+  in month = the candidate's first_seen, or a day it was on a daily top 10 (data/archive/*.json,
+             plus today's live daily list), falls between the 1st of the current Pacific month
+             and today (inclusive)
+  listed   = it has at least one period tag, or it lost its last tag only to a logged age-out note
+             ("'weekly'/'monthly' removed (no evidence of activity ...)")
   a candidate with no period tag and no age-out note was taken off every list on purpose
   (mod-removed post, broadcast footage, safety) and stays off.
-Eligible = active and listed and not excluded by tools/legal.py. The top 10 by the unchanged
-score (ties keep candidate order, as in rank.py) becomes data/memes.json "monthly".
+Being on today's weekly list does not qualify a meme by itself.
+Eligible = in month and listed and not excluded by tools/legal.py. The top 10 by the unchanged
+score (ties keep candidate order, as in rank.py) becomes data/memes.json "monthly". If fewer than
+10 qualify, the list is shorter; it is never padded with older memes.
 Rows are copied from the candidate the same way rank.py builds them. Existing rows keep their
 stored image. Scores, titles and credits are never changed.
 """
@@ -29,7 +32,6 @@ from legal import load_blocklist, blocked_by, exclusion_reason  # noqa: E402
 from stamp import pacific_now  # noqa: E402
 
 DATA = ROOT / "data"
-MONTHLY_DAYS = 30
 AGE_OUT_NOTE = re.compile(r"'(weekly|monthly)' removed \(no evidence of activity")
 
 
@@ -56,24 +58,27 @@ def daily_days_by_id(live=None):
     return days
 
 
+def month_start(today):
+    """First day of today's Pacific calendar month."""
+    return today.replace(day=1).isoformat()
+
+
 def monthly_pool(today=None, live=None):
-    """Ranked eligible candidates for the monthly list (best first)."""
+    """Ranked eligible candidates for the monthly list (best first), current calendar month only."""
     today = today or pacific_now().date()
-    cutoff = (today - datetime.timedelta(days=MONTHLY_DAYS - 1)).isoformat()
+    start, end = month_start(today), today.isoformat()
     doc = _load(DATA / "candidates.json") or {"candidates": []}
     blocks = load_blocklist()
     daily_days = daily_days_by_id(live)
-    live_weekly = {m.get("id") for m in (live or {}).get("weekly", [])}
     pool = []
     for pos, c in enumerate(doc.get("candidates", [])):
         if blocked_by(c, blocks) or exclusion_reason(c):
             continue
         periods = set(c.get("periods") or [])
         fs = str(c.get("first_seen") or "")[:10]
-        last_daily = max(daily_days.get(c["id"], set()), default="")
-        active = fs >= cutoff or last_daily >= cutoff or c["id"] in live_weekly or bool(periods & {"daily", "weekly"})
+        in_month = (start <= fs <= end) or any(start <= d <= end for d in daily_days.get(c["id"], set()))
         listed = bool(periods) or bool(AGE_OUT_NOTE.search(c.get("notes") or ""))
-        if active and listed:
+        if in_month and listed:
             pool.append((pos, c))
     pool.sort(key=lambda pc: (-rank.score(pc[1].get("ev", {})), pc[0]))
     return [c for _, c in pool[:10]]
@@ -135,7 +140,8 @@ def apply(path=None, today=None, write=True):
     raw = path.read_text()
     live = json.loads(raw)
     rows = compute(live, today=today)
-    if not rows or [r.get("id") for r in rows] == [m.get("id") for m in live.get("monthly", [])] and \
+    # An empty result is written too (a new month can start with no qualifying meme yet).
+    if [r.get("id") for r in rows] == [m.get("id") for m in live.get("monthly", [])] and \
             [r.get("score") for r in rows] == [m.get("score") for m in live.get("monthly", [])]:
         return False
     live["monthly"] = rows
