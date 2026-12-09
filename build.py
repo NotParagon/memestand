@@ -122,6 +122,12 @@ def scrub(d):
         d[p] = rows
     return d
 data = scrub(data)
+# Monthly list = memes active in the last 30 Pacific days, recomputed from recorded data on every
+# build (including light stamp-only hours), so it can't freeze on old tags. See tools/monthly_window.py.
+import monthly_window
+if monthly_window.apply():
+    data = scrub(json.loads((ROOT / "data" / "memes.json").read_text()))
+    print("monthly list recomputed for the last 30 days")
 
 def contact_html(kind="legal"):
     em = LEGAL["dmca_email"] if kind == "dmca" and LEGAL["dmca_email"] else LEGAL["contact_email"]

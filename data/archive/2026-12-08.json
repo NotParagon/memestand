@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:23-08:00",
+  "updated": "2026-12-08T23:50-08:00",
   "daily": [
     {
       "rank": 1,
@@ -505,74 +505,6 @@
   "monthly": [
     {
       "rank": 1,
-      "id": "black-cat-clapping",
-      "title": "AI BLACK CAT SLOWLY CLAPS WITH HUMAN HANDS",
-      "image": "images/black-cat-clapping.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://knowyourmeme.com/memes/black-cat-clapping",
-      "source_name": "Know Your Meme",
-      "credit": "posted by @merkurianin on Instagram",
-      "also": [
-        {
-          "name": "TikTok / @asian5767 (6.5M views)",
-          "url": "https://www.tiktok.com/@asian5767/video/7690722850595982606"
-        },
-        {
-          "name": "Instagram / @merkurianin (3M likes)",
-          "url": "https://www.instagram.com/p/DdtWc0qIbdH/"
-        },
-        {
-          "name": "YouTube (30K views)",
-          "url": "https://www.youtube.com/watch?v=nyNM4pGOjtc"
-        }
-      ],
-      "first_seen": "2026-10-05",
-      "score": 90.6,
-      "sources": [
-        "TikTok",
-        "Instagram",
-        "YouTube",
-        "Know Your Meme"
-      ],
-      "notes": "KYM cites 3.8M views; finished 4th in October 2026 Meme of the Month (7% of votes). Nov 4 reads (10am PT): TikTok @asian5767 6.5M views; Instagram @merkurianin 3M likes; YouTube 'Black cat clapping (VR)' 30K views."
-    },
-    {
-      "rank": 2,
-      "id": "out-partying",
-      "title": "'WHILE THEY ARE OUT PARTYING...' -- 35M VIEWS",
-      "image": "images/out-partying.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://knowyourmeme.com/memes/while-they-are-out-partying",
-      "source_name": "Know Your Meme",
-      "credit": "posted by @bellaa.1e on TikTok",
-      "also": [
-        {
-          "name": "TikTok / @ryu_da_sigma (51.3M views)",
-          "url": "https://www.tiktok.com/@ryu_da_sigma/video/7698167502018333965"
-        },
-        {
-          "name": "Instagram / @wallys_smash_burgers (203K likes)",
-          "url": "https://www.instagram.com/reel/DesmfACJdA4/"
-        },
-        {
-          "name": "YouTube / Lessons in Meme Culture (477K views)",
-          "url": "https://www.youtube.com/watch?v=vR172MLtnnE"
-        }
-      ],
-      "first_seen": "2026-10-21",
-      "score": 90.4,
-      "sources": [
-        "TikTok",
-        "Instagram",
-        "YouTube",
-        "Know Your Meme"
-      ],
-      "notes": "KYM cites 35M views / 160K likes. Nov 4 reads (10am PT): TikTok @ryu_da_sigma 51.3M views; Instagram @wallys_smash_burgers 203K likes; YouTube 'Watch This While They Are Out Partying BTW' 477K views."
-    },
-    {
-      "rank": 3,
       "id": "microsoft-364",
       "title": "'MICROSOFT 364': OUTAGE JOKERS DOCK A DAY FROM MICROSOFT 365 AS OUTLOOK AND TEAMS GO DARK",
       "image": "images/microsoft-364.jpg",
@@ -628,50 +560,7 @@
       "kym_url": "https://knowyourmeme.com/memes/microsoft-364"
     },
     {
-      "rank": 4,
-      "id": "ethan-klein",
-      "title": "H3'S ETHAN KLEIN CHEATING ALLEGATIONS SPAWN A MEME FACTORY, PER KYM",
-      "image": "images/ethan-klein.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://knowyourmeme.com/memes/events/ethan-klein-cheating-controversy-h3-affair-scandal",
-      "source_name": "Know Your Meme",
-      "credit": "posted by @kleinhila on Instagram",
-      "also": [
-        {
-          "name": "X / @PopBase (2.2M views)",
-          "url": "https://x.com/PopBase/status/2114415796890038370"
-        },
-        {
-          "name": "KYM: Kleinification",
-          "url": "https://knowyourmeme.com/memes/ethan-klein-ai-edits-kleinification"
-        },
-        {
-          "name": "TikTok / @gmcnews (592K views)",
-          "url": "https://www.tiktok.com/@gmcnews/video/7701593523144936718"
-        },
-        {
-          "name": "Instagram / @kleinhila (319K likes)",
-          "url": "https://www.instagram.com/p/De00ijxjhPR/"
-        },
-        {
-          "name": "YouTube / Scroll Deep (359K views)",
-          "url": "https://www.youtube.com/watch?v=YhHhcVsWg0g"
-        }
-      ],
-      "first_seen": "2026-10-23",
-      "score": 87.5,
-      "sources": [
-        "X",
-        "TikTok",
-        "Instagram",
-        "YouTube",
-        "Know Your Meme"
-      ],
-      "notes": "H3 cheating-allegation meme factory still on KYM Top Entries This Month (Nov 4); event page ~17,341 views. Keep attribution framing. Nov 4 reads (10am PT): TikTok @gmcnews 592K views; Instagram @kleinhila 319K likes; YouTube 'Victim card De-Klein'd' 359K views. Nov 15 6AM PT: X recent counts for 'ethan klein'/h3h3 about 250-460 posts a day Nov 8-14 UTC (299 on Nov 14); still active this week. Dec 8 6 AM PT main refresh: 'weekly' removed (no evidence of activity in the last 7 days; latest first-seen/checked date 2026-11-10)."
-    },
-    {
-      "rank": 5,
+      "rank": 2,
       "id": "jensen-huang-spy",
       "title": "'ENJOYING A SUCCULENT CHINESE SPY?': MEMES ABOUT NVIDIA CEO JENSEN HUANG'S REPORTED SPY-AFFAIR STORY REMIX THE 'SUCCULENT CHINESE MEAL' CLIP",
       "image": "images/jensen-huang-spy.jpg",
@@ -735,81 +624,7 @@
       "kym_url": "https://knowyourmeme.com/memes/events/nvidia-ceo-jensen-huang-chinese-spy-cheating-controversy"
     },
     {
-      "rank": 6,
-      "id": "anakin-genz",
-      "title": "ANAKIN SKYWALKER BECOMES THE FACE OF GEN Z MALE RAGE",
-      "image": "images/anakin-genz.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://knowyourmeme.com/memes/anakin-skywalker-gen-z-male-rage-memes",
-      "source_name": "Know Your Meme",
-      "credit": "posted by @ArchitectOracle on X",
-      "also": [
-        {
-          "name": "X News (Malfoid and Anakin)",
-          "url": "https://x.com/i/trending/2117748883115962624"
-        },
-        {
-          "name": "YouTube / Akkad Daily (589K views)",
-          "url": "https://www.youtube.com/watch?v=xJb6VuMWbRE"
-        }
-      ],
-      "first_seen": "2026-10-30",
-      "score": 85.7,
-      "sources": [
-        "X",
-        "TikTok",
-        "YouTube",
-        "Know Your Meme"
-      ],
-      "notes": "KYM Anakin Gen Z Male Rage still Popular Right Now / Top Entry This Month (Nov 6 6AM); 22,140 KYM views. YouTube Akkad Daily 'They're Not Happy About Zoomer Anakin' 589K views; 'The Zoomer Anakin Meme' 468K. X News still covering Malfoid+Anakin pairings. Dec 8 6 AM PT main refresh: 'weekly' removed (no evidence of activity in the last 7 days; latest first-seen/checked date 2026-11-08)."
-    },
-    {
-      "rank": 7,
-      "id": "bicep-heart-trend",
-      "title": "THE 'BICEP HEART' FLEX TREND SPREADS FROM TIKTOK TO INSTAGRAM AND X",
-      "image": "images/bicep-heart-trend.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.tiktok.com/@kavithageorge/video/7703044626931895583",
-      "source_name": "TikTok / @kavithageorge",
-      "credit": "posted by @kavithageorge on TikTok",
-      "also": [
-        {
-          "name": "TikTok / @kavithageorge (7.5M views)",
-          "url": "https://www.tiktok.com/@kavithageorge/video/7703044626931895583"
-        },
-        {
-          "name": "Instagram / @jennifer_jinn (446K likes)",
-          "url": "https://www.instagram.com/p/DfVPTdPhp14/"
-        },
-        {
-          "name": "Instagram / @baldbangbaddie (42K likes)",
-          "url": "https://www.instagram.com/reel/DfRcxJwylw6/"
-        },
-        {
-          "name": "X News (Bicep Heart Trend Flexes Hearts Across Social Media)",
-          "url": "https://x.com/i/trending/2120465521590300677"
-        },
-        {
-          "name": "Know Your Meme: Bicep Heart Trend",
-          "url": "https://knowyourmeme.com/memes/bicep-heart-trend"
-        }
-      ],
-      "first_seen": "2026-10-31",
-      "score": 83.9,
-      "sources": [
-        "X",
-        "TikTok",
-        "Instagram",
-        "Know Your Meme"
-      ],
-      "notes": "Pose trend: flex one bicep, rest the fingertips on the forearm, and close the gap with the other hand curved into a C so the arm forms a heart. Per KYM, TikToker @kavithageorge started it Oct 31 2026 ('Have you ever heard of a bicep heart?'; TikTok page read Nov 13: 7.5M views / 1.3M likes); tutorials and copies followed on TikTok and Instagram Reels (@jennifer_jinn Instagram post 446K likes; @baldbangbaddie couple version 42K likes). On X the phrase ran at 13,798-16,323 posts a day Nov 7-12 UTC, mostly fan edits of K-pop idols, actors and drawn characters plus a 'waist heart' spin-off; X News story Nov 13. KYM describes it as a fitness / thirst-trap trend; only the creator's non-explicit cover image is shown. Biggest posts are from Nov 1-4, so it ranks on the weekly and monthly lists, not the daily list. Dec 8 6 AM PT main refresh: 'weekly' removed (no evidence of activity in the last 7 days; latest first-seen/checked date 2026-11-13).",
-      "name": "Bicep Heart Trend",
-      "kym_url": "https://knowyourmeme.com/memes/bicep-heart-trend"
-    },
-    {
-      "rank": 8,
+      "rank": 3,
       "id": "huss-huss-huss-in-this-town",
       "title": "'IN THIS TOWN, EVERYBODY GOES OUT PARTYING EXCEPT ME': THE ROBLOX 'HUSS HUSS HUSS' BASKETBALL CLIP TURNED LIP-DUB SOUND",
       "image": "images/huss-huss-huss-in-this-town.jpg",
@@ -854,35 +669,7 @@
       "name": "Huss Huss Huss / In This Town"
     },
     {
-      "rank": 9,
-      "id": "culkin-thousand-yard",
-      "title": "MACAULAY CULKIN GOES AS THE 'THOUSAND-YARD STARE' MEME FOR HALLOWEEN",
-      "image": "images/culkin-thousand-yard.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/DiscussingFilm/status/2116776966141415441",
-      "source_name": "X / @DiscussingFilm",
-      "credit": "posted by @DiscussingFilm on X",
-      "also": [
-        {
-          "name": "Know Your Meme",
-          "url": "https://knowyourmeme.com/memes/thousand-yard-stare"
-        },
-        {
-          "name": "X / @DiscussingFilm (17.1M views)",
-          "url": "https://x.com/DiscussingFilm/status/2116776966141415441"
-        }
-      ],
-      "first_seen": "2026-11-01",
-      "score": 80.3,
-      "sources": [
-        "X",
-        "Know Your Meme"
-      ],
-      "notes": "17.01M views / 351.3K likes on @DiscussingFilm (X API, Nov 6 6AM PT). Aged out of daily; still weekly/monthly. Nov 15 6AM PT: X recent counts for Culkin with 'thousand yard' 6 posts in the 7 days to Nov 15; inactive this week, so it leaves the weekly list (stays monthly)."
-    },
-    {
-      "rank": 10,
+      "rank": 4,
       "id": "kangaroo-dad-jacked",
       "title": "'THE DAD???': A KANGAROO MOM AND WOBBLY JOEY, THEN THE CAMERA PANS TO A DAD BUILT LIKE A BODYBUILDER",
       "image": "images/kangaroo-dad-jacked.jpg",
@@ -912,6 +699,220 @@
       ],
       "notes": "Nov 19 7 AM-slot main discovery: 82s wildlife clip posted by @Axaxia88 Nov 18 12:30 PM PT; 28.9M views / 131K likes per X's public counts at ~7:05 AM PT Nov 19. X News 2123215151604158868 covers the reveal; big quote reactions ('THE DAD????', @JuggsMathis, @ryrytoofye2, @Genovuh). The original filmer is not documented; @Axaxia88 is credited as the poster, not the creator. Wildlife only, no people, nothing graphic. Dec 8 6 AM PT main refresh: 'weekly' removed (no evidence of activity in the last 7 days; latest first-seen/checked date 2026-11-28).",
       "name": "Kangaroo Dad Jacked"
+    },
+    {
+      "rank": 5,
+      "id": "copy-gif-orange-cat",
+      "title": "ORANGE 'KARATE CAT' GIF FLOODS X AS USERS DISCOVER THEY CAN COPY GIFS",
+      "image": "images/copy-gif-orange-cat.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/miensha00/status/2119869530327732250",
+      "source_name": "X / @miensha00",
+      "credit": "posted by @miensha00 on X",
+      "also": [
+        {
+          "name": "X / @miensha00 (36.3M views)",
+          "url": "https://x.com/miensha00/status/2119869530327732250"
+        },
+        {
+          "name": "X / @srdelaSandia (same GIF, 1.4M views)",
+          "url": "https://x.com/srdelaSandia/status/2119899138670096659"
+        },
+        {
+          "name": "X News (orange cat GIF WhatsApp stickers)",
+          "url": "https://x.com/i/trending/2119854312042234276"
+        },
+        {
+          "name": "X News (Simple Trick Turns X GIFs into WhatsApp Stickers, Nov 12)",
+          "url": "https://x.com/i/trending/2120764094709928148"
+        }
+      ],
+      "first_seen": "2026-11-09",
+      "score": 80.0,
+      "sources": [
+        "X"
+      ],
+      "notes": "Short looping GIF of an orange-and-white cat standing on its hind legs on a wet night-time street, swinging its front paws like it is boxing. @miensha00 posted it Nov 9 19:07 UTC with a Spanish caption saying they had learned to make GIF stickers from a TikTok tutorial (X API Nov 10 3PM PT: 36,288,453 views / 550,644 likes / 1,187 quotes). On Nov 10 the same GIF spread across X in many languages as people realized they could copy a GIF from a post and reuse it (@srdelaSandia reposted it, 1,390,342 views), with separate accounts posting their own 'I didn't know you could copy GIFs' captions, how-to replies, complaint posts and an 'anti copy gif cat' parody. X News story 'Orange Cat GIF Becomes WhatsApp Sticker Favorite' (Nov 10). Where the clip was first filmed or posted is not confirmed. Nov 13 6AM PT: X recent counts for 'copy the gif' / 'copy gif(s)' were 11,570 posts (Nov 10 UTC), 75,739 (Nov 11), 9,645 (Nov 12) and 569 on Nov 13 through about 14:20 UTC, so the wave is fading; @miensha00 44,183,537 views / 558,925 likes (X API Nov 13). Nov 14 6AM PT: X recent counts 75,739 (Nov 11 UTC), 9,634 (Nov 12), 760 (Nov 13), 127 Nov 14 through 14:15 UTC; kept on the daily list only because fewer than 10 memes qualify within 36 hours. Nov 15 6AM PT: X recent counts for 'copy the gif'/'copy gif(s)' 325 (Nov 12 UTC), 74 (Nov 13), 42 (Nov 14), 27 Nov 15 through 14:00 UTC; @miensha00 44,346,592 views (X API Nov 15). | Nov 17 8:30 AM PT: off daily under the no-repeat rule (was on the Nov 16 daily top 10); stays weekly/monthly.",
+      "name": "Copy GIF Orange Cat"
+    },
+    {
+      "rank": 6,
+      "id": "sleepy-office-monkey",
+      "title": "'LIFE LATELY': SLEEPY MONKEY IN A SHIRT AND TIE BECOMES X'S 9-TO-5 EXHAUSTION GIF",
+      "image": "images/sleepy-office-monkey.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/AyoShinobi/status/2120194548659810454",
+      "source_name": "X / @AyoShinobi",
+      "credit": "posted by @AyoShinobi on X",
+      "also": [
+        {
+          "name": "X / @AyoShinobi (22.8M views)",
+          "url": "https://x.com/AyoShinobi/status/2120194548659810454"
+        },
+        {
+          "name": "X / @2froshtoo (same GIF, 'Me right now at office!!')",
+          "url": "https://x.com/2froshtoo/status/2120452664618082401"
+        },
+        {
+          "name": "X / @Boy_lloner01 (same GIF, 'How i feel this morning')",
+          "url": "https://x.com/Boy_lloner01/status/2120386106621313285"
+        },
+        {
+          "name": "X News (Sleepy Monkey Memes Capture Morning Fatigue and Office Grind)",
+          "url": "https://x.com/i/trending/2120454237406822526"
+        }
+      ],
+      "first_seen": "2026-11-10",
+      "score": 78.7,
+      "sources": [
+        "X"
+      ],
+      "notes": "Looping GIF of a drowsy young monkey in a jacket, shirt and tie slumped in a cafe chair behind a cup of black coffee. @AyoShinobi posted it Nov 10 16:39 UTC captioned 'life lately' (X API Nov 11 6AM PT: 14,352,359 views / 96,278 likes / 963 quotes). Others reposted the same GIF with their own captions about work-morning tiredness (@2froshtoo 'Me right now at office!!', @Boy_lloner01 'How i feel this morning', @adheblush coffee caption), alongside similar tired-monkey commute clips. X News stories 'Sleepy Monkey Memes Capture Morning Fatigue and Office Grind' and 'Daylight Saving Time Shift Leaves Many Exhausted and Posting Memes' (Nov 11) describe the clips as AI-generated. Original clip source not confirmed. | Nov 17 8:30 AM PT: off daily under the no-repeat rule (was on the Nov 16 daily top 10); stays weekly/monthly.",
+      "name": "Sleepy Office Monkey"
+    },
+    {
+      "rank": 7,
+      "id": "orange-kitchen-cat-flip-flop",
+      "title": "'I FOUND A PERFECT GIF TO SEND TO ANYONE WHO PISSES ME OFF': AN ORANGE KITCHEN CAT ON ITS HIND LEGS WAVING A BLUE FLIP-FLOP BECOMES X'S GO-TO ANGER REPLY",
+      "image": "images/orange-kitchen-cat-flip-flop.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/JudithTheHR/status/2125994363826389125",
+      "source_name": "X @JudithTheHR",
+      "credit": "posted by @JudithTheHR on X",
+      "also": [
+        {
+          "name": "X / @luca_varan (same GIF, asking how to make it a WhatsApp sticker, 11.0M views)",
+          "url": "https://x.com/luca_varan/status/2126421258988605784"
+        },
+        {
+          "name": "X / @Olamide0fficial (quote, 3.2M views)",
+          "url": "https://x.com/Olamide0fficial/status/2126361082734191099"
+        },
+        {
+          "name": "X News: Feisty Kitten with Flip-Flop Becomes Go-To Anger GIF",
+          "url": "https://x.com/i/trending/2125917248040612262"
+        }
+      ],
+      "first_seen": "2026-11-26",
+      "score": 78.6,
+      "sources": [
+        "X"
+      ],
+      "notes": "Nov 28 ~12:20 AM PT new-day rebuild: @JudithTheHR posted the GIF Nov 26 8:45 AM PT with the caption 'I found a perfect GIF to send to anyone who pisses me off' (18,052,093 views / 140,959 likes per X's public counts, read ~12:20 AM PT Nov 28). Reposted Nov 27 by other accounts asking how to turn it into a WhatsApp sticker: @luca_varan 6,364,863 views / 63,460 likes; @Olamide0fficial quote 3,175,031 views / 24,529 likes. X News story 2125917248040612262 (updated Nov 27 10:30 PM PT). An orange cat in a kitchen stands on its hind legs and swings a blue flip-flop at the camera; a small mouse or toy is on the floor. She says she found the GIF; who filmed it is not documented, so MemeStand credits her post. Distinct from the older 'copy GIF' karate cat and the tabby slap-cat clip. Nothing unsafe (viewed). | Nov 28 ~6:20 AM PT main refresh: X API re-read: @JudithTheHR 23,084,737 views / 143,498 likes (18.05M at 12:20 AM); @luca_varan repost 11,013,923 views / 99,310 likes (6.36M at 12:20 AM). Still growing fastest of today's list.",
+      "name": "Orange Cat With a Flip-Flop GIF"
+    },
+    {
+      "rank": 8,
+      "id": "get-a-load-netero",
+      "title": "'GET A LOAD OF THIS GUY': NETERO'S HUNTER X HUNTER POINT REVIVES THE HAND-GESTURE MEME",
+      "image": "images/get-a-load-netero.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/RogeeRoger/status/2119830538651414964",
+      "source_name": "X / @RogeeRoger",
+      "credit": "Netero clip posted by @RogeeRoger on X",
+      "also": [
+        {
+          "name": "X / @buhlesrevenge (2.8M views)",
+          "url": "https://x.com/buhlesrevenge/status/2119508047769010598"
+        },
+        {
+          "name": "X / @RogeeRoger Netero clip (864K views)",
+          "url": "https://x.com/RogeeRoger/status/2119830538651414964"
+        },
+        {
+          "name": "X News (Netero 'get a load of this guy')",
+          "url": "https://x.com/i/trending/2119951929249853566"
+        },
+        {
+          "name": "Know Your Meme: Get a Load of This Guy",
+          "url": "https://knowyourmeme.com/memes/get-a-load-of-this-guy"
+        }
+      ],
+      "first_seen": "2026-11-08",
+      "score": 78.3,
+      "sources": [
+        "X",
+        "Know Your Meme"
+      ],
+      "notes": "Nov 8 2026 @buhlesrevenge: 'that “get a load of this guy” hand gesture is easily one of the top 2 hand gestures of all time' (X API Nov 10 6AM PT: 2,778,504 views / 118,399 likes, 279 quotes). Quote replies post their own pointing examples; the biggest is @RogeeRoger's Hunter x Hunter clip of Chairman Netero pointing Gon toward the enemy, 'Greatest \"get a load of this guy\" of all time' (864,237 views / 46,313 likes); other quotes post wrestling and sports examples. Two X News stories Nov 9-10. KYM entry 'Get a Load of This Guy' (164,111 views) documents the older phrase and pointing-reaction format. X recent counts for the phrase: 78 posts Nov 8 UTC, 99 Nov 9, 50 Nov 10 through 6 AM PT.",
+      "name": "Get a Load of This Guy",
+      "kym_url": "https://knowyourmeme.com/memes/get-a-load-of-this-guy"
+    },
+    {
+      "rank": 9,
+      "id": "after-work-time-to-relax",
+      "title": "'AFTER WORK, TIME TO RELAX': A POLISH KITCHEN-TABLE PHOTO SPAWNS 'MY COUNTRY'S VERSION' REMAKES ACROSS X",
+      "image": "images/after-work-time-to-relax.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/KuraginAnatol/status/2121284442056798569",
+      "source_name": "X / @KuraginAnatol",
+      "credit": "posted by @KuraginAnatol on X",
+      "also": [
+        {
+          "name": "X / Argentine version (1.8M views)",
+          "url": "https://x.com/i/status/2121737937876373990"
+        },
+        {
+          "name": "X / @kasen728 (Chinese version, 629K views)",
+          "url": "https://x.com/kasen728/status/2121913869904093552"
+        },
+        {
+          "name": "X / @eakinsovaltine (Philadelphia edition, 354K views)",
+          "url": "https://x.com/eakinsovaltine/status/2122042291930214844"
+        },
+        {
+          "name": "X / @ezgicodes (Canadian version, 204K views)",
+          "url": "https://x.com/ezgicodes/status/2121990626501890374"
+        },
+        {
+          "name": "X / @BoraBoraBaye (Singapore version)",
+          "url": "https://x.com/BoraBoraBaye/status/2122217794649690168"
+        },
+        {
+          "name": "X News (Polish Kitchen Table Photo Sparks Global After-Work Relaxation Shares)",
+          "url": "https://x.com/i/trending/2121751100214624297"
+        }
+      ],
+      "first_seen": "2026-11-13",
+      "score": 77.2,
+      "sources": [
+        "X"
+      ],
+      "notes": "@KuraginAnatol posted a photo of a worn kitchen table with bread, butter, cold cuts, a mug and an old TV on Nov 13 2026 16:49 UTC captioned 'Po robocie, czas na relaks' (Polish: 'After work, time to relax') (X API Nov 16 6AM PT: 15,834,064 views / 245,847 likes). From Nov 14-15 users began posting their own country or city 'version' with the same caption: an Argentine version (1,805,556 views), a Chinese version by @kasen728 (629,003), a Philadelphia edition by @eakinsovaltine (354,398), a Canadian version by @ezgicodes (204,311) and a Singapore version by @BoraBoraBaye (48,858), plus French, Dutch, Dubai, Moroccan, Greek and US-state versions (X API, Nov 16). X recent counts for \"time to relax\" with version/edition: 10 (Nov 14 UTC), 213 (Nov 15), 202 Nov 16 through 13:54 UTC. X News story 'Polish Kitchen Table Photo Sparks Global After-Work Relaxation Shares' (Nov 15). Some remakes are AI-generated images.",
+      "name": "After Work, Time to Relax"
+    },
+    {
+      "rank": 10,
+      "id": "dancing-rats-gif",
+      "title": "THE DANCING RATS GIF: THREE RATS GRABBING AT EACH OTHER IN A STOREROOM BECOME THE NEW GO-TO CHAT REACTION",
+      "image": "images/dancing-rats-gif.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Zla_thyno/status/2122966627129909757",
+      "source_name": "X @Zla_thyno",
+      "credit": "posted by @Zla_thyno on X",
+      "also": [
+        {
+          "name": "X News: Hilarious Animal GIFs Become WhatsApp Sticker Favorites",
+          "url": "https://x.com/i/trending/2122725445946777873"
+        },
+        {
+          "name": "X / @Pelumii100x (reply-GIF copy)",
+          "url": "https://x.com/Pelumii100x/status/2123000776981197177"
+        }
+      ],
+      "first_seen": "2026-11-18",
+      "score": 77.1,
+      "sources": [
+        "X"
+      ],
+      "notes": "Nov 19 7 AM-slot main discovery: GIF posted by @Zla_thyno Nov 18 12:14 AM PT ('This has to be one of the funniest gif'); 11.4M views / 143K likes per X's public counts at ~7:05 AM PT Nov 19. Part of the X News 2122725445946777873 animal-GIF reaction wave; reused as a reply GIF (@Pelumii100x). Who made the GIF is not documented; @Zla_thyno is credited as the poster. Different clip from upright-alley-rats.",
+      "name": "Dancing Rats GIF"
     }
   ]
 }
