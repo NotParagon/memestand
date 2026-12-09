@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:31:16-08:00",
+  "updated": "2026-12-08T16:27:05-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1701,6 +1701,13 @@
         "url": "https://x.com/MemeStandHQ/status/2129055681374228577",
         "buffer_post_id": "6b13853c791eaf0af249b657",
         "sent_at": "2026-12-05T03:30:00Z"
+      }
+    },
+    "when-its-your-turn-to-order-next-but-the-waiter-isnt-ready-yet": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130446884317593828",
+        "buffer_post_id": "6b1894e0a02a31f15acf69bc",
+        "sent_at": "2026-12-08T23:38:14Z"
       }
     },
     "when-you-download-an-image-but-the-format-isnt-jpeg": {
