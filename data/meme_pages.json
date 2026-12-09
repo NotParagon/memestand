@@ -8154,6 +8154,48 @@
       "written": "2026-12-03",
       "checked": "2026-12-03T15:32:49-08:00"
     },
+    "said-the-worm": {
+      "name": "'Said the Worm' (Lion vs Chickens and Ducks)",
+      "seo_title": "'Said the Worm' Meme Explained: 'If You Ever See a Lion, Go Near It' | MemeStand",
+      "meta_description": "'If you ever see a lion, go near it. It's perfectly safe. But chickens and ducks? Run.' Said the worm. The line about advice depending on who gives it is being copied all over X.",
+      "ids": [
+        "said-the-worm"
+      ],
+      "status": "short",
+      "explainer": "A short piece of text people are copying word for word: \"if you ever see a lion, go near it. It’s perfectly safe. but chickens and ducks? run. They will eat you alive. said the worm. people advise based on their reality\". The twist is that the advice makes perfect sense for a worm (lions ignore worms, chickens and ducks eat them) and would be terrible for you, so the point is to think about who is giving you advice. People repost it, add GIFs of birds and worms, and start writing their own \"... said the worm\" lines.",
+      "origin": "Who first wrote it is not confirmed, so this page does not name a creator. The earliest copy MemeStand found on X was posted by @dave__emma on December 8, 2026 (8:19 AM PT); that account is credited as the poster, not the author. A copy by @edgaralandough that evening and one by @TerungwaAdo early on December 9 (about 631,000 views and 36,000 likes when checked) spread it widely, and X News listed it as a trending story on December 9.\n\nX posts containing \"said the worm\" jumped from 5 in the 24 hours before 3 PM PT December 8 to 51 in the following 24 hours (X's own counts, read December 9 around 3:20 PM PT), from more than 30 different accounts.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "original_url": null,
+      "source_url": "https://x.com/dave__emma/status/2130336545290977502",
+      "credit": "Posted by @dave__emma on X",
+      "image": "images/said-the-worm.jpg",
+      "sources": [
+        {
+          "name": "Posted by @dave__emma on X (Dec 8, 2026)",
+          "url": "https://x.com/dave__emma/status/2130336545290977502"
+        },
+        {
+          "name": "@edgaralandough on X ('I'm going to leave you with this tonight')",
+          "url": "https://x.com/edgaralandough/status/2130494589454922214"
+        },
+        {
+          "name": "@TerungwaAdo on X (most-viewed copy)",
+          "url": "https://x.com/TerungwaAdo/status/2130534663584199096"
+        },
+        {
+          "name": "@_ayandamay on X",
+          "url": "https://x.com/_ayandamay/status/2130366031470141733"
+        },
+        {
+          "name": "X News: Worm's Lion Advice",
+          "url": "https://x.com/i/trending/2130680942368813531"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-09",
+      "checked": "2026-12-09T15:25:00-08:00"
+    },
     "sam-altman-ram": {
       "name": "Sam Altman RAM",
       "ids": [
@@ -8345,6 +8387,49 @@
       "related": [],
       "written": "2026-11-10",
       "checked": "2026-11-10T06:14:46-08:00"
+    },
+    "sicnorp": {
+      "name": "Sicnorp",
+      "seo_title": "Sicnorp Meme Explained: The Made-Up Third Button for Phone Calls | MemeStand",
+      "meta_description": "Sicnorp is a made-up third option for incoming calls, next to Accept and Decline, posted by @6M0TI on X in November 2026. People now 'sicnorp' calls in jokes and new versions.",
+      "ids": [
+        "sicnorp"
+      ],
+      "status": "short",
+      "explainer": "An incoming-call screen with three buttons instead of two: a red Decline, a green Accept and a new purple button labeled \"Sicnorp\". Nobody agrees on what pressing it does, which is the joke. People use it as a verb (\"I'm gonna sicnorp the call\"), invent rules for it, and pair it with the other made-up words from the same wave, like Pord (the third temperature) and Pleccative Numbers.",
+      "origin": "Posted by @6M0TI on X on November 27, 2026 (2:56 PM PT) with the caption \"been seeing people invent things recently / behold the third option for calls: sicnorp\". The post had about 529,000 views and 32,000 likes when MemeStand checked on December 9. Know Your Meme documents it as part of the late-November 'invent a third thing' trend on X.\n\nUse kept growing into December: X posts mentioning sicnorp went from 22 on December 7 (UTC) to 37 on December 8 and 45 on December 9 (X's own counts, read December 9 around 3:15 PM PT), with jokes in English, Portuguese, Hindi-English and Finnish.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://x.com/6M0TI/status/2126450014717173821",
+      "source_url": "https://x.com/6M0TI/status/2126450014717173821",
+      "kym_url": "https://knowyourmeme.com/memes/sicnorp",
+      "credit": "Original image by @6M0TI on X",
+      "image": "images/sicnorp.jpg",
+      "sources": [
+        {
+          "name": "@6M0TI on X (original, Nov 27, 2026)",
+          "url": "https://x.com/6M0TI/status/2126450014717173821"
+        },
+        {
+          "name": "@k4rn31ro on X ('explain the concept of sicnorp')",
+          "url": "https://x.com/k4rn31ro/status/2127937493811245271"
+        },
+        {
+          "name": "@catgirlashy on X ('u genuinely sicnorp')",
+          "url": "https://x.com/catgirlashy/status/2129546951649824918"
+        },
+        {
+          "name": "@Waltsnip on X ('I will just sicnorp the call')",
+          "url": "https://x.com/Waltsnip/status/2128892090943758592"
+        },
+        {
+          "name": "Know Your Meme: Sicnorp",
+          "url": "https://knowyourmeme.com/memes/sicnorp"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-09",
+      "checked": "2026-12-09T15:25:00-08:00"
     },
     "singing-birthday-cat": {
       "name": "Singing Birthday Cat",
