@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:32:37-08:00",
+  "updated": "2026-12-09T07:19:48-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -972,6 +972,18 @@
         "url": "https://x.com/MemeStandHQ/status/2123939329487597809",
         "buffer_post_id": "6b00e842d9cbb430a10a78d0",
         "sent_at": "2026-11-20T16:39:32-08:00"
+      }
+    },
+    "madden-giferator": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130672911832711216",
+        "buffer_post_id": "6b196763ccf7978651fde9c2",
+        "sent_at": "2026-12-09T14:36:23Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7717313209862032654",
+        "buffer_post_id": "6b196781ccf7978651fdf6e9",
+        "sent_at": "2026-12-09T14:37:30Z"
       }
     },
     "marcus-freeman-side-eye": {
