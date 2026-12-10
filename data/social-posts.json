@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:28:54-08:00",
+  "updated": "2026-12-10T07:29:19-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -317,6 +317,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7709939263613324558",
         "buffer_post_id": "6aff34f195650eb4b8b9a3a3",
         "sent_at": "2026-11-19T09:42:10-08:00"
+      }
+    },
+    "clavicular-confirms-satoshi-nakamoto": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2131039247452803397",
+        "buffer_post_id": "6b1abc922164b5a3660a2d2d",
+        "sent_at": "2026-12-10T14:52:48Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7717688237250170142",
+        "buffer_post_id": "6b1abc96a548a61b920bfca0",
+        "sent_at": "2026-12-10T14:52:48Z"
       }
     },
     "clock-in-do-enough-work-to-not-get-fired-clock-out": {
