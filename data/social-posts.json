@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:20:38-08:00",
+  "updated": "2026-12-10T09:24:20-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -599,6 +599,13 @@
         "url": "https://x.com/MemeStandHQ/status/2123245082404851879",
         "buffer_post_id": "6afe61af59eff0b616d4c130",
         "sent_at": "2026-11-19T02:40:50.506Z"
+      }
+    },
+    "flagged-as-teen-by-reddit-vs-flagged-as-adult-handshake": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2131065610612199787",
+        "buffer_post_id": "6b1ad520800fdb40647f94a3",
+        "sent_at": "2026-12-10T16:36:49Z"
       }
     },
     "fortnite-pirate-token-hunt": {
