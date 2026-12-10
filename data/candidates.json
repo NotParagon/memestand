@@ -13106,7 +13106,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 11,
+          "rank": 12,
           "url": "https://www.reddit.com/r/dankmemes/comments/1yhb65u/age_really_can_make_a_difference_on_how_you_view/",
           "checked": "2026-12-10"
         },
@@ -13147,6 +13147,37 @@
       },
       "notes": "Dec 10 ~12:20 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 9, 2026 (1:32 AM PT); not on the Dec 9 archive list or any Dec 9 daily list): r/me_irl #13 by score among posts since Dec 8 4 PM PT, mod-removed and deleted not counted (997 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 10). Post title 'Me_irl'. Video (6 s, frames viewed this run): a self-filmed clip of a young man with curly hair standing outside at dusk, staring at the camera, with the caption 'the closer the exam, the stronger the urge to watch a movie, read a book, write a novel, play sports, run a marathon, clean your room, fix your life, and become a new person'. Creator clip, not TV or film footage; nothing sexual. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (media viewed).",
       "credit": "posted by u/whocaresbruh3 on r/me_irl",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
+    {
+      "id": "me-and-the-girls-about-to-watch-a-movie-big-worm-popcorn",
+      "name": "Me and the Girls About to Watch a Movie (Big Worm Popcorn)",
+      "title": "'ME AND THE GIRLS ABOUT TO WATCH A MOVIE'",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1yh7i5b/yes_that_big_worm_hole_popcorn/",
+      "source_name": "Reddit r/dankmemes /u/KidOcelot",
+      "image_url": "https://i.redd.it/cmbwk8936n6i1.png",
+      "first_seen": "2026-12-09",
+      "first_seen_basis": "Reddit post by u/KidOcelot on r/dankmemes, 2026-12-10T02:18:35+00:00",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "dankmemes",
+          "rank": 9,
+          "url": "https://www.reddit.com/r/dankmemes/comments/1yh7i5b/yes_that_big_worm_hole_popcorn/",
+          "checked": "2026-12-10"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Dec 10 ~1:25 AM PT light re-rank (posted December 9, 2026 (6:18 PM PT); not on the Dec 9 archive list or any Dec 9 daily list): r/dankmemes #9 by score among posts since Dec 8 4 PM PT, mod-removed and deleted not counted (134 upvotes per the arctic-shift Reddit archive API, read ~1:25 AM PT Dec 10). Post title 'YES THAT BIG WORM HOLE POPCORN!'. Image: a red-carpet premiere photo of four people in sparkly gowns in front of a backdrop with large 'DU' lettering, each face covered by a pasted cartoon face, captioned 'ME AND THE GIRLS ABOUT TO WATCH A MOVIE'. A still event photo, not TV or film footage; the faces are hidden and the joke is the group outing, not anyone's looks. Post flair 'Big PP OC'. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (media viewed).",
+      "credit": "posted by u/KidOcelot on r/dankmemes",
       "periods": [
         "daily",
         "weekly",
