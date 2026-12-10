@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:29:19-08:00",
+  "updated": "2026-12-10T08:20:38-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -29,6 +29,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7716572223389125902",
         "buffer_post_id": "6b16c5b561e966098b0127d6",
         "sent_at": "2026-12-07T14:42:40Z"
+      }
+    },
+    "airports-0-0063-seconds-after-opening-boarding-final-call": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2131053189831037046",
+        "buffer_post_id": "6b1ac98f09500076f033e9aa",
+        "sent_at": "2026-12-10T15:55:00Z"
       }
     },
     "altman-ram": {
