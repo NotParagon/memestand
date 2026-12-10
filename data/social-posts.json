@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:28:36-08:00",
+  "updated": "2026-12-09T16:33:08-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1439,6 +1439,18 @@
         "url": "https://x.com/MemeStandHQ/status/2128649759283986796",
         "buffer_post_id": "6b120b302171fcbd6bf4b37d",
         "sent_at": "2026-12-03T16:37:00-08:00"
+      }
+    },
+    "said-the-worm": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2130808524019994760",
+        "buffer_post_id": "6b19e5b2ffb6fd582ec3e5c8",
+        "sent_at": "2026-12-09T23:35:15Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7717451995925187854",
+        "buffer_post_id": "6b19e5b8c48a849739644772",
+        "sent_at": "2026-12-09T23:36:01Z"
       }
     },
     "seatbelt-dog": {
