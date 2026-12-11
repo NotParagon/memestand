@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:20:54-08:00",
+  "updated": "2026-12-10T19:28:33-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -606,6 +606,11 @@
         "url": "https://x.com/MemeStandHQ/status/2131065610612199787",
         "buffer_post_id": "6b1ad520800fdb40647f94a3",
         "sent_at": "2026-12-10T16:36:49Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7717878748745452814",
+        "buffer_post_id": "6b1b69eb8c76380bdda8a89a",
+        "sent_at": "2026-12-11T03:12:20.727Z"
       }
     },
     "fortnite-pirate-token-hunt": {
