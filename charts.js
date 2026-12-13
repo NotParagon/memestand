@@ -183,7 +183,11 @@
         });
       }
     }
-    if (n === 0 && list[0]?.rank === 1) document.querySelector('.top')?.remove();
+    // The lead story follows its own no-repeat rule (build.py pick_lead) and is not always the daily #1.
+    // Fold it into the #1 feature only when both point to the same meme; otherwise keep the lead.
+    const lead = n === 0 ? document.querySelector('.top') : null;
+    const leadLink = lead && lead.querySelector('a[href]');
+    if (lead && list[0]?.rank === 1 && leadLink && leadLink.pathname === list[0].link.pathname) lead.remove();
     if (!n || section.getBoundingClientRect().top < window.innerHeight) compare(section, list);
   });
   document.querySelectorAll('.periods a').forEach((a, i) => {

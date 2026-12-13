@@ -128,4 +128,4 @@ body:has(.viewer[open]) {overflow:hidden}
 .charts .col li.feature .credit a {color:#eee}
 .charts .viewer .credit a {color:white}
 .charts .viewer .slide a.full {color:white}
-.charts .viewer .slide h2 {position:static;background:none;border:0}
+.charts .viewer .slide h2 {position:static;background:none;border:0;text-decoration:none}
