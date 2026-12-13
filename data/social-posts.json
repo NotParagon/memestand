@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:21:25-08:00",
+  "updated": "2026-12-13T07:24:17-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1403,6 +1403,18 @@
         "url": "https://x.com/MemeStandHQ/status/2130114092614430966",
         "buffer_post_id": "6b175ef5fefd84487b2d0fba",
         "sent_at": "2026-12-08T01:35:50Z"
+      }
+    },
+    "people-who-write-instead-of": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2132122173649096894",
+        "buffer_post_id": "6b1ead1e4e5641fbccca57af",
+        "sent_at": "2026-12-13T14:35:14Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7718797072723381518",
+        "buffer_post_id": "6b1ead27cc218f1d97ae59d9",
+        "sent_at": "2026-12-13T14:35:14Z"
       }
     },
     "people-with-their-spotify-wrapped-vs-me-downloading-yt-mp3-songs": {
