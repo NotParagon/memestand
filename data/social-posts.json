@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:25:57-08:00",
+  "updated": "2026-12-13T12:22:40-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1069,6 +1069,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7716022130131045663",
         "buffer_post_id": "6b14d1461c202fc1dc4aae7d",
         "sent_at": "2026-12-06T03:06:56.309Z"
+      }
+    },
+    "low-commitment-pseudo-situationship": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2132199902163722477",
+        "buffer_post_id": "6b1ef584bee0e9daaefdf42f",
+        "sent_at": "2026-12-13T11:44:05-08:00"
       }
     },
     "lucia-will-appreciate-this": {
