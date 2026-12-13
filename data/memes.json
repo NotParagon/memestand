@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:20-08:00",
+  "updated": "2026-12-13T02:20-08:00",
   "daily": [
     {
       "rank": 1,
@@ -79,6 +79,25 @@
     },
     {
       "rank": 5,
+      "id": "close-call-wallet-balance-6-32-order-total-6-31",
+      "title": "'CLOSE CALL'",
+      "image": "images/close-call-wallet-balance-6-32-order-total-6-31.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1yjolng/quite_relatable/",
+      "source_name": "Reddit r/memes /u/Ranbeer_Ranjan1827",
+      "credit": "posted by u/Ranbeer_Ranjan1827 on r/memes",
+      "also": [],
+      "first_seen": "2026-12-12",
+      "score": 44.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 13 ~2:25 AM PT light re-rank (new mover since the 1 AM run; posted December 12, 2026 (10:48 PM PT), after the Dec 12 archive; not on the Dec 12 archive list or any Dec 12 daily list): r/memes #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (1,939 upvotes per the arctic-shift Reddit archive API, read ~2:25 AM PT Dec 13). Post title 'Quite Relatable...'. Image (viewed this run): a phone photo of a self-order kiosk screen showing an order total of $6.31, with a phone held in front of it showing a wallet balance of $6.32, under the caption 'close call' and a relieved-face emoji. No people; nothing unsafe; no broadcast footage. The Reddit poster is credited; the photo's original maker isn't documented (likely a repost).",
+      "name": "'Close Call': $6.32 Balance for a $6.31 Order"
+    },
+    {
+      "rank": 6,
       "id": "pov-you-get-a-notification-from-an-app-you-never-use",
       "title": "'POV: YOU GET A NOTIFICATION FROM AN APP YOU NEVER USE'",
       "image": "images/pov-you-get-a-notification-from-an-app-you-never-use.jpg",
@@ -97,7 +116,7 @@
       "name": "POV: You Get a Notification From an App You Never Use"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "december-lonely-old-man-at-the-table-christmas-tree-comic",
       "title": "'DECEMBER'",
       "image": "images/december-lonely-old-man-at-the-table-christmas-tree-comic.jpg",
@@ -116,7 +135,7 @@
       "name": "December: The Lonely Man at the Table, Now With a Christmas Tree"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "disassociating-from-a-conversation-i-dont-like",
       "title": "'DISASSOCIATING FROM A CONVERSATION I DON'T LIKE'",
       "image": "images/disassociating-from-a-conversation-i-dont-like.jpg",
@@ -135,7 +154,7 @@
       "name": "Disassociating From a Conversation I Don't Like"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "reaction-youtubers-starting-the-video-with-a-really-funny-clip-from-later-in-the-video",
       "title": "'I LOVE HONEY!' 'BUT YOU KNOW WHAT I DON'T LOVE?' 'REACTION YOUTUBERS STARTING THE VIDEO WITH A REALLY FUNNY CLIP FROM LATER IN THE VIDEO'",
       "image": "images/reaction-youtubers-starting-the-video-with-a-really-funny-clip-from-later-in-the-video.jpg",
@@ -146,31 +165,12 @@
       "credit": "posted by u/Minute-Pomelo9302 on r/memes",
       "also": [],
       "first_seen": "2026-12-12",
-      "score": 34.0,
+      "score": 32.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (12:58 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #15 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (747 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'I can't be the only one who gets mildly annoyed by this every time right?'. Image (viewed this run): an imgflip-made four-panel drawn 'I love honey! But you know what I don't love?' template with a cartoon bear and piglet; the bear says 'I love honey!' and 'But you know what I don't love?', then glares over the caption 'Reaction Youtubers starting the video with a really funny clip from later in the video'. A drawn template, not broadcast footage; nothing unsafe. The Reddit poster is credited.",
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (12:58 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #15 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (747 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'I can't be the only one who gets mildly annoyed by this every time right?'. Image (viewed this run): an imgflip-made four-panel drawn 'I love honey! But you know what I don't love?' template with a cartoon bear and piglet; the bear says 'I love honey!' and 'But you know what I don't love?', then glares over the caption 'Reaction Youtubers starting the video with a really funny clip from later in the video'. A drawn template, not broadcast footage; nothing unsafe. The Reddit poster is credited. Dec 13 ~2:25 AM PT light re-rank: r/memes #16 (was #15) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (747 upvotes per the arctic-shift Reddit archive API, read ~2:25 AM PT Dec 13).",
       "name": "Reaction YouTubers Starting the Video With a Funny Clip From Later"
-    },
-    {
-      "rank": 9,
-      "id": "hungarians-mom-can-we-have-some-macarons-we-have-macarons-at-home",
-      "title": "'HUNGARIANS: MOM, CAN WE HAVE SOME MACARONS?' 'NO, WE HAVE MACARONS AT HOME' 'THE MACARONS AT HOME:'",
-      "image": "images/hungarians-mom-can-we-have-some-macarons-we-have-macarons-at-home.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1yizsib/ah_those_hungarians/",
-      "source_name": "Reddit r/memes /u/Karius69H",
-      "credit": "posted by u/Karius69H on r/memes",
-      "also": [],
-      "first_seen": "2026-12-12",
-      "score": 30.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (1:13 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #16 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'Ah, those hungarians...'. Image (viewed this run): the 'we have it at home' text format, 'Hungarians: Mom, can we have some macarons? No, we have macarons at home. The macarons at home:', over a photo of a plate of round orange-red sugar-coated sandwich cookies with a dark filling. A food photo; nothing unsafe. The Reddit poster is credited. Dec 13 ~1:20 AM PT light re-rank: r/memes #17 (was #16) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 13).",
-      "name": "Hungarians: 'We Have Macarons at Home'"
     },
     {
       "rank": 10,

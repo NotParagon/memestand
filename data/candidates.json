@@ -14352,7 +14352,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 15,
+          "rank": 16,
           "url": "https://www.reddit.com/r/memes/comments/1yjdmhd/i_cant_be_the_only_one_who_gets_mildly_annoyed_by/",
           "checked": "2026-12-13"
         },
@@ -14360,7 +14360,7 @@
           "Reddit"
         ]
       },
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (12:58 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #15 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (747 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'I can't be the only one who gets mildly annoyed by this every time right?'. Image (viewed this run): an imgflip-made four-panel drawn 'I love honey! But you know what I don't love?' template with a cartoon bear and piglet; the bear says 'I love honey!' and 'But you know what I don't love?', then glares over the caption 'Reaction Youtubers starting the video with a really funny clip from later in the video'. A drawn template, not broadcast footage; nothing unsafe. The Reddit poster is credited.",
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (12:58 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #15 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (747 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'I can't be the only one who gets mildly annoyed by this every time right?'. Image (viewed this run): an imgflip-made four-panel drawn 'I love honey! But you know what I don't love?' template with a cartoon bear and piglet; the bear says 'I love honey!' and 'But you know what I don't love?', then glares over the caption 'Reaction Youtubers starting the video with a really funny clip from later in the video'. A drawn template, not broadcast footage; nothing unsafe. The Reddit poster is credited. Dec 13 ~2:25 AM PT light re-rank: r/memes #16 (was #15) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (747 upvotes per the arctic-shift Reddit archive API, read ~2:25 AM PT Dec 13).",
       "credit": "posted by u/Minute-Pomelo9302 on r/memes",
       "periods": [
         "daily",
@@ -14383,7 +14383,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 17,
+          "rank": 18,
           "url": "https://www.reddit.com/r/memes/comments/1yizsib/ah_those_hungarians/",
           "checked": "2026-12-13"
         },
@@ -14391,10 +14391,9 @@
           "Reddit"
         ]
       },
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (1:13 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #16 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'Ah, those hungarians...'. Image (viewed this run): the 'we have it at home' text format, 'Hungarians: Mom, can we have some macarons? No, we have macarons at home. The macarons at home:', over a photo of a plate of round orange-red sugar-coated sandwich cookies with a dark filling. A food photo; nothing unsafe. The Reddit poster is credited. Dec 13 ~1:20 AM PT light re-rank: r/memes #17 (was #16) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 13).",
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (1:13 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #16 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'Ah, those hungarians...'. Image (viewed this run): the 'we have it at home' text format, 'Hungarians: Mom, can we have some macarons? No, we have macarons at home. The macarons at home:', over a photo of a plate of round orange-red sugar-coated sandwich cookies with a dark filling. A food photo; nothing unsafe. The Reddit poster is credited. Dec 13 ~1:20 AM PT light re-rank: r/memes #17 (was #16) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~1:20 AM PT Dec 13). Dec 13 ~2:25 AM PT light re-rank: r/memes #18 (was #17) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (673 upvotes per the arctic-shift Reddit archive API, read ~2:25 AM PT Dec 13). Off the daily top 10 at this run (score below the new #10); stays weekly/monthly.",
       "credit": "posted by u/Karius69H on r/memes",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
@@ -14424,6 +14423,37 @@
       },
       "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (8:16 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/me_irl #16 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (670 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'Me_irl'. Image (viewed this run): two cat photos under the caption '*Introvert getting ready to go to social event that can't be avoided anymore'; a cream-colored cat holding a toothbrush in its mouth, and a gray cat looking miserable as it is rinsed under a shower head. Cats only; nothing unsafe. The Reddit poster is credited; the photos' original sources aren't documented.",
       "credit": "posted by u/highnrgy on r/me_irl",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
+    {
+      "id": "close-call-wallet-balance-6-32-order-total-6-31",
+      "name": "'Close Call': $6.32 Balance for a $6.31 Order",
+      "title": "'CLOSE CALL'",
+      "source_url": "https://www.reddit.com/r/memes/comments/1yjolng/quite_relatable/",
+      "source_name": "Reddit r/memes /u/Ranbeer_Ranjan1827",
+      "image_url": "https://i.redd.it/cr4ypvpbx97i1.jpeg",
+      "first_seen": "2026-12-12",
+      "first_seen_basis": "Reddit post by u/Ranbeer_Ranjan1827 on r/memes, 2026-12-13T06:48:36+00:00 (10:48 PM PT Dec 12)",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "memes",
+          "rank": 10,
+          "url": "https://www.reddit.com/r/memes/comments/1yjolng/quite_relatable/",
+          "checked": "2026-12-13"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Dec 13 ~2:25 AM PT light re-rank (new mover since the 1 AM run; posted December 12, 2026 (10:48 PM PT), after the Dec 12 archive; not on the Dec 12 archive list or any Dec 12 daily list): r/memes #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (1,939 upvotes per the arctic-shift Reddit archive API, read ~2:25 AM PT Dec 13). Post title 'Quite Relatable...'. Image (viewed this run): a phone photo of a self-order kiosk screen showing an order total of $6.31, with a phone held in front of it showing a wallet balance of $6.32, under the caption 'close call' and a relieved-face emoji. No people; nothing unsafe; no broadcast footage. The Reddit poster is credited; the photo's original maker isn't documented (likely a repost).",
+      "credit": "posted by u/Ranbeer_Ranjan1827 on r/memes",
       "periods": [
         "daily",
         "weekly",
