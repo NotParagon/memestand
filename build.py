@@ -2240,6 +2240,16 @@ def period_switch(current, base):
     keys = [k for k in PERIODS if k != current]
     return " | ".join(f'<a href="{base}{PERIODS[k]["slug"]}/">{PERIODS[k]["h2"].title()}</a>' for k in keys)
 
+def chart_page(page, base, periods):
+    """Enhance the live charts only. Keep the full static list as a fallback."""
+    titles = {p: {str(m["rank"]): m["name"] for m in data[p]
+                  if m.get("name") and m.get("rank") and not m.get("removed")}
+              for p in periods}
+    assets = (f'<link rel="stylesheet" href="{base}charts.css">'
+              f'<script defer src="{base}charts.js" data-titles="{e(json.dumps(titles))}"></script>')
+    return page.replace("</head>", assets + "</head>", 1)
+
+
 def build_home():
     d, url = data, f"{SITE}/"
     t1 = tc(d["daily"][0]["title"])
@@ -2260,7 +2270,7 @@ def build_home():
 </main>
 <p class="more"><a href="archive/{TODAY}.html">Today's daily meme report ({fmt_long(NOW)})</a> | <a href="archive/">Past daily meme reports</a></p>
 ''' + footer("")
-    write("index.html", page)
+    write("index.html", chart_page(page, "", MAIN_PERIODS))
 
 def build_period(p):
     d, info, base = data, PERIODS[p], "../"
@@ -2293,7 +2303,7 @@ def build_period(p):
 <main class="one">{column(d, p, base, link=False, notes=True, day=TODAY if p == "daily" else None, live=True, live_evidence=True, plain=True)}</main>
 <p class="pager">{others} | <a href="../archive/">Daily Meme Report Archive</a></p>
 ''' + footer(base)
-    write(f"{info['slug']}/index.html", page)
+    write(f"{info['slug']}/index.html", chart_page(page, base, [p]))
 
 def snapshot_replaces(existing, incoming, now=None):
     """True only when incoming memes.json is a newer evidence refresh.
