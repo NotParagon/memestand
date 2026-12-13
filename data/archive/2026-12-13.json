@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T08:24-08:00",
+  "updated": "2026-12-13T09:16-08:00",
   "daily": [
     {
       "rank": 1,
@@ -22,6 +22,25 @@
     },
     {
       "rank": 2,
+      "id": "getting-violently-pulled-from-13-8-billion-years-of-nothingness",
+      "title": "'GETTING VIOLENTLY PULLED FROM 13.8 BILLION YEARS OF NOTHINGNESS TO BE A WAGE SLAVE FOR 70 YEARS AND THEN BACK TO AN ETERNITY IN THE VOID IS QUITE FUNNY WHEN YOU THINK ABOUT IT'",
+      "image": "images/getting-violently-pulled-from-13-8-billion-years-of-nothingness.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yjvnx7/me_irl/",
+      "source_name": "Reddit r/me_irl /u/HamedAliKhan",
+      "credit": "posted by u/HamedAliKhan on r/me_irl",
+      "also": [],
+      "first_seen": "2026-12-13",
+      "score": 56.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 13 ~9:15 AM PT light re-rank (new today; not on the Dec 12 archive list): r/me_irl #3 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (14,641 upvotes per the arctic-shift Reddit archive API, read ~9:15 AM PT Dec 13; was #77 at ~8:25 AM PT). Post title 'me_irl'. Image (viewed this run): a young man with wet hair stands in the rain in Times Square, eyes closed, under the caption 'Getting violently pulled from 13.8 billion years of nothingness to be a wage slave for 70 years and then back to an eternity in the void is quite funny when you think about it'. Adult in a staged photo, not mocked; no broadcast footage; nothing unsafe. The Reddit poster is credited; the photo and the caption's original author aren't documented (likely a re-upload).",
+      "name": "Getting Violently Pulled From 13.8 Billion Years of Nothingness"
+    },
+    {
+      "rank": 3,
       "id": "man-you-suck-at-this-game-sorry-bro-we-have-moved-on-to-a-new-game",
       "title": "'MAN YOU SUCK AT THIS GAME' ... 'SORRY BRO. WE HAVE MOVED ON TO A NEW GAME.'",
       "image": "images/man-you-suck-at-this-game-sorry-bro-we-have-moved-on-to-a-new-game.jpg",
@@ -40,7 +59,7 @@
       "name": "'Sorry Bro, We Have Moved On to a New Game'"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "pov-you-get-a-notification-from-an-app-you-never-use",
       "title": "'POV: YOU GET A NOTIFICATION FROM AN APP YOU NEVER USE'",
       "image": "images/pov-you-get-a-notification-from-an-app-you-never-use.jpg",
@@ -51,15 +70,15 @@
       "credit": "posted by u/Warm_Cup925 on r/me_irl",
       "also": [],
       "first_seen": "2026-12-12",
-      "score": 48.0,
+      "score": 46.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (2:41 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/me_irl #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (1,522 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'me_irl'. 6-second video (preview frame and the video itself viewed, frames sampled through the end): a man lying on a couch looks at his phone under the caption 'POV: you get a notification from an app you never use'; a notification reads 'You have outstanding missions to complete! Finish them for rewards!', and the clip cuts to a phone home screen where he long-presses the app and the 'Remove' menu with 'Delete App' appears. Adult creator in his own skit; no broadcast footage; nothing unsafe. The Reddit poster is credited; the original video maker isn't documented (likely a re-upload). Dec 13 ~5:20 AM PT light re-rank: r/me_irl #7 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (4,045 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13).",
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (2:41 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/me_irl #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (1,522 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'me_irl'. 6-second video (preview frame and the video itself viewed, frames sampled through the end): a man lying on a couch looks at his phone under the caption 'POV: you get a notification from an app you never use'; a notification reads 'You have outstanding missions to complete! Finish them for rewards!', and the clip cuts to a phone home screen where he long-presses the app and the 'Remove' menu with 'Delete App' appears. Adult creator in his own skit; no broadcast footage; nothing unsafe. The Reddit poster is credited; the original video maker isn't documented (likely a re-upload). Dec 13 ~5:20 AM PT light re-rank: r/me_irl #7 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (4,045 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~9:15 AM PT light re-rank: r/me_irl #8 (was #7) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (4,045 upvotes per the arctic-shift Reddit archive API, read ~9:15 AM PT Dec 13).",
       "name": "POV: You Get a Notification From an App You Never Use"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "me-attaching-my-system-specs-to-the-steam-review-32gb-ddr5-ram-16gb-vram-kitten",
       "title": "'ME ATTACHING MY SYSTEM SPECS TO THE STEAM REVIEW SO PEOPLE SEE THAT I HAVE 32GB OF DDR5 RAM AND 16GB OF VRAM'",
       "image": "images/me-attaching-my-system-specs-to-the-steam-review-32gb-ddr5-ram-16gb-vram-kitten.jpg",
@@ -76,25 +95,6 @@
       ],
       "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 11, 2026 (10:44 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #7 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,641 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'Yes I'm petty'. Image (viewed this run): an imgflip-made meme, the caption over a photo of a small gray-and-white kitten with a smug little grin. A cat photo and a caption; nothing unsafe; no broadcast footage. The Reddit poster is credited; the kitten photo's original source isn't documented. Dec 13 ~4:25 AM PT light re-rank: r/memes #8 (was #7) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,641 upvotes per the arctic-shift Reddit archive API, read ~4:25 AM PT Dec 13). Dec 13 ~5:20 AM PT light re-rank: r/memes #9 (was #8) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,641 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/memes #10 (was #9) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,641 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13).",
       "name": "Attaching My System Specs to the Steam Review"
-    },
-    {
-      "rank": 5,
-      "id": "its-almost-christmas-and-ive-never-felt-less-christmassy-in-my-life",
-      "title": "'IT'S ALMOST CHRISTMAS, AND I'VE NEVER FELT LESS CHRISTMASSY IN MY LIFE.'",
-      "image": "images/its-almost-christmas-and-ive-never-felt-less-christmassy-in-my-life.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1yjjie4/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Silver_Eggplant_1062",
-      "credit": "posted by u/Silver_Eggplant_1062 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-12",
-      "score": 44.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (5:55 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/me_irl #7 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (3,611 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'me_irl'. Image (viewed this run): a simple drawn comic on a dark background, a glum stick figure slumped in an armchair beside a small Christmas tree, with the text 'It's almost Christmas, and I've never felt less Christmassy in my life.' Drawn, nothing unsafe. The Reddit poster is credited; the artist isn't confirmed (no signature). Dec 13 ~5:20 AM PT light re-rank: r/me_irl #9 (was #7) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (3,611 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13).",
-      "name": "It's Almost Christmas, and I've Never Felt Less Christmassy"
     },
     {
       "rank": 6,
@@ -117,6 +117,25 @@
     },
     {
       "rank": 7,
+      "id": "its-almost-christmas-and-ive-never-felt-less-christmassy-in-my-life",
+      "title": "'IT'S ALMOST CHRISTMAS, AND I'VE NEVER FELT LESS CHRISTMASSY IN MY LIFE.'",
+      "image": "images/its-almost-christmas-and-ive-never-felt-less-christmassy-in-my-life.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1yjjie4/me_irl/",
+      "source_name": "Reddit r/me_irl /u/Silver_Eggplant_1062",
+      "credit": "posted by u/Silver_Eggplant_1062 on r/me_irl",
+      "also": [],
+      "first_seen": "2026-12-12",
+      "score": 42.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (5:55 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/me_irl #7 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (3,611 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'me_irl'. Image (viewed this run): a simple drawn comic on a dark background, a glum stick figure slumped in an armchair beside a small Christmas tree, with the text 'It's almost Christmas, and I've never felt less Christmassy in my life.' Drawn, nothing unsafe. The Reddit poster is credited; the artist isn't confirmed (no signature). Dec 13 ~5:20 AM PT light re-rank: r/me_irl #9 (was #7) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (3,611 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~9:15 AM PT light re-rank: r/me_irl #10 (was #9) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (3,611 upvotes per the arctic-shift Reddit archive API, read ~9:15 AM PT Dec 13).",
+      "name": "It's Almost Christmas, and I've Never Felt Less Christmassy"
+    },
+    {
+      "rank": 8,
       "id": "december-lonely-old-man-at-the-table-christmas-tree-comic",
       "title": "'DECEMBER'",
       "image": "images/december-lonely-old-man-at-the-table-christmas-tree-comic.jpg",
@@ -127,15 +146,15 @@
       "credit": "posted by u/Twinky_winky_deepsea on r/dankmemes",
       "also": [],
       "first_seen": "2026-12-12",
-      "score": 38.0,
+      "score": 36.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (4:18 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/dankmemes #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (105 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'tile'. Image (viewed this run): a two-panel drawn comic. A tired, gaunt old man smokes alone at a table with a wine glass, bottles, an ashtray, a book and a red spill by the glass; the second panel, labeled 'December', is identical except a cheerful pasted-in Christmas tree stands beside him. Drawn, adult, nothing unsafe. The Reddit poster is credited; the artist isn't confirmed. Dec 13 ~3:25 AM PT light re-rank: r/dankmemes #11 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (105 upvotes per the arctic-shift Reddit archive API, read ~3:25 AM PT Dec 13). Dec 13 ~5:20 AM PT light re-rank: r/dankmemes #9 (was #11) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/dankmemes #10 (was #9) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13). Dec 13 ~8:25 AM PT light re-rank: r/dankmemes #12 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~8:25 AM PT Dec 13).",
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (4:18 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/dankmemes #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (105 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'tile'. Image (viewed this run): a two-panel drawn comic. A tired, gaunt old man smokes alone at a table with a wine glass, bottles, an ashtray, a book and a red spill by the glass; the second panel, labeled 'December', is identical except a cheerful pasted-in Christmas tree stands beside him. Drawn, adult, nothing unsafe. The Reddit poster is credited; the artist isn't confirmed. Dec 13 ~3:25 AM PT light re-rank: r/dankmemes #11 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (105 upvotes per the arctic-shift Reddit archive API, read ~3:25 AM PT Dec 13). Dec 13 ~5:20 AM PT light re-rank: r/dankmemes #9 (was #11) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/dankmemes #10 (was #9) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13). Dec 13 ~8:25 AM PT light re-rank: r/dankmemes #12 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~8:25 AM PT Dec 13). Dec 13 ~9:15 AM PT light re-rank: r/dankmemes #13 (was #12) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (167 upvotes per the arctic-shift Reddit archive API, read ~9:15 AM PT Dec 13).",
       "name": "December: The Lonely Man at the Table, Now With a Christmas Tree"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "this-weekend-will-fix-me-i-said-for-the-50th-weekend-in-a-row",
       "title": "'“THIS WEEKEND WILL FIX ME” I SAID FOR THE 50TH WEEKEND IN A ROW'",
       "image": "images/this-weekend-will-fix-me-i-said-for-the-50th-weekend-in-a-row.jpg",
@@ -146,15 +165,15 @@
       "credit": "posted by u/Memesandmoodz on r/memes",
       "also": [],
       "first_seen": "2026-12-11",
-      "score": 38.0,
+      "score": 36.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 13 ~4:25 AM PT light re-rank (new mover since the 3 AM run: arctic-shift showed 1 upvote at 3 AM; posted December 11, 2026 (4:03 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~4:25 AM PT Dec 13). Post title '50th time’s the charm!'. Image (viewed this run): the caption over the well-known photo of a Kermit the Frog plush tucked under a white blanket in bed, with an @memesandmoodz watermark. A puppet-toy photo and a caption, not broadcast footage; no people; nothing unsafe. The Reddit poster is credited; the watermark matches the poster's name, but the photo's original source isn't documented. Dec 13 ~5:20 AM PT light re-rank: r/memes #12 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/memes #13 (was #12) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13).",
+      "notes": "Dec 13 ~4:25 AM PT light re-rank (new mover since the 3 AM run: arctic-shift showed 1 upvote at 3 AM; posted December 11, 2026 (4:03 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/memes #10 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~4:25 AM PT Dec 13). Post title '50th time’s the charm!'. Image (viewed this run): the caption over the well-known photo of a Kermit the Frog plush tucked under a white blanket in bed, with an @memesandmoodz watermark. A puppet-toy photo and a caption, not broadcast footage; no people; nothing unsafe. The Reddit poster is credited; the watermark matches the poster's name, but the photo's original source isn't documented. Dec 13 ~5:20 AM PT light re-rank: r/memes #12 (was #10) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/memes #13 (was #12) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13). Dec 13 ~9:15 AM PT light re-rank: r/memes #14 (was #13) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (2,038 upvotes per the arctic-shift Reddit archive API, read ~9:15 AM PT Dec 13).",
       "name": "'This Weekend Will Fix Me' for the 50th Weekend in a Row"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "disassociating-from-a-conversation-i-dont-like",
       "title": "'DISASSOCIATING FROM A CONVERSATION I DON'T LIKE'",
       "image": "images/disassociating-from-a-conversation-i-dont-like.jpg",
@@ -165,31 +184,12 @@
       "credit": "posted by u/Terrible_Artist_ on r/dankmemes",
       "also": [],
       "first_seen": "2026-12-11",
-      "score": 34.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 11, 2026 (6:50 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/dankmemes #11 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'When the conversation isn't Ben 10 lore'. Image (viewed this run; flaired OC by the poster): a work-in-progress 3D model of an anime-style head, semi-transparent with a sketch overlaid on it, guide lines and a checkerboard background, under the caption 'Disassociating from a conversation I don't like'. A drawn/3D character; nothing unsafe. The Reddit poster is credited (flaired as original content). Dec 13 ~3:25 AM PT light re-rank: r/dankmemes #12 (was #11) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~3:25 AM PT Dec 13). Dec 13 ~5:20 AM PT light re-rank: r/dankmemes #11 (was #12) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/dankmemes #13 (was #11) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13). Dec 13 ~8:25 AM PT light re-rank: r/dankmemes #14 (was #13) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (92 upvotes per the arctic-shift Reddit archive API, read ~8:25 AM PT Dec 13).",
-      "name": "Disassociating From a Conversation I Don't Like"
-    },
-    {
-      "rank": 10,
-      "id": "introvert-getting-ready-to-go-to-social-event-that-cant-be-avoided-anymore",
-      "title": "'*INTROVERT GETTING READY TO GO TO SOCIAL EVENT THAT CAN'T BE AVOIDED ANYMORE'",
-      "image": "images/introvert-getting-ready-to-go-to-social-event-that-cant-be-avoided-anymore.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1yj7e0l/me_irl/",
-      "source_name": "Reddit r/me_irl /u/highnrgy",
-      "credit": "posted by u/highnrgy on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-12",
       "score": 30.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 12, 2026 (8:16 AM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/me_irl #16 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (670 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'Me_irl'. Image (viewed this run): two cat photos under the caption '*Introvert getting ready to go to social event that can't be avoided anymore'; a cream-colored cat holding a toothbrush in its mouth, and a gray cat looking miserable as it is rinsed under a shower head. Cats only; nothing unsafe. The Reddit poster is credited; the photos' original sources aren't documented. Dec 13 ~5:20 AM PT light re-rank: r/me_irl #15 (was #16) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (670 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/me_irl #16 (was #15) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (670 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13).",
-      "name": "Introvert Getting Ready for the Social Event That Can't Be Avoided"
+      "notes": "Dec 13 ~12:15 AM PT first-run-after-midnight re-rank (picked in the 12 AM rebuild; posted December 11, 2026 (6:50 PM PT); not on the Dec 12 archive list or any Dec 12 daily list): r/dankmemes #11 by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~12:15 AM PT Dec 13). Post title 'When the conversation isn't Ben 10 lore'. Image (viewed this run; flaired OC by the poster): a work-in-progress 3D model of an anime-style head, semi-transparent with a sketch overlaid on it, guide lines and a checkerboard background, under the caption 'Disassociating from a conversation I don't like'. A drawn/3D character; nothing unsafe. The Reddit poster is credited (flaired as original content). Dec 13 ~3:25 AM PT light re-rank: r/dankmemes #12 (was #11) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~3:25 AM PT Dec 13). Dec 13 ~5:20 AM PT light re-rank: r/dankmemes #11 (was #12) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~5:20 AM PT Dec 13). Dec 13 ~6:20 AM PT main re-rank: r/dankmemes #13 (was #11) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (77 upvotes per the arctic-shift Reddit archive API, read ~6:20 AM PT Dec 13). Dec 13 ~8:25 AM PT light re-rank: r/dankmemes #14 (was #13) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (92 upvotes per the arctic-shift Reddit archive API, read ~8:25 AM PT Dec 13). Dec 13 ~9:15 AM PT light re-rank: r/dankmemes #16 (was #14) by score among posts since Dec 11 4 PM PT, mod-removed and deleted not counted (92 upvotes per the arctic-shift Reddit archive API, read ~9:15 AM PT Dec 13).",
+      "name": "Disassociating From a Conversation I Don't Like"
     }
   ],
   "weekly": [
