@@ -50,8 +50,8 @@ body.charts {
 .charts .chart-row .zone-lead>a.shot img {width:100%;height:100%;max-height:none;object-fit:contain;position:relative;display:block}
 .charts .chart-row.no-media .copy {grid-template-columns:60px 0 minmax(0,1fr) auto}
 .charts .col li.feature {padding:0;background:#101114;color:white;position:relative;border:0}
-.charts .feature .copy {display:block;color:white;padding:0 0 20px}
-.charts .feature .zone-lead>a.shot {display:block;height:clamp(310px,46vw,420px);background:#090a0c}
+.charts .feature .copy {display:flex;flex-direction:column;align-items:stretch;color:white;padding:0 0 20px}
+.charts .feature .zone-lead>a.shot {display:block;order:-1;height:clamp(310px,46vw,420px);background:#090a0c}
 .charts .feature .rk {
   position:absolute;z-index:1;left:14px;top:14px;background:var(--accent);color:white;
   border-radius:6px;font:900 italic 38px/1 var(--ui);padding:9px 16px;pointer-events:none;
@@ -103,8 +103,6 @@ body:has(.viewer[open]) {overflow:hidden}
   .charts .chart-row .zone-lead>a.shot {height:90px}
   .charts .feature .zone-lead>a.shot {height:min(100vw,48vh)}
   .charts .feature .rk {position:static;display:inline-block;margin:12px 14px 0;font-size:20px;padding:5px 9px}
-  .charts .feature .copy {display:flex;flex-direction:column;align-items:stretch}
-  .charts .feature .shot {order:-1}
   .charts .feature .rk {align-self:flex-start}
   .charts .feature .lead-copy,.charts .feature.no-media .lead-copy {padding:0}
   .charts .feature .copy .hl {font-size:23px;padding:9px 14px 0}
