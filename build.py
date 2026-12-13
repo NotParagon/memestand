@@ -76,7 +76,7 @@ X_PROFILE = "https://x.com/MemeStandHQ"
 TIKTOK_PROFILE = "https://www.tiktok.com/@memestandhq"
 # Cloudflare Web Analytics beacon (cookieless; public site token). Goes just before </body> on EVERY page via footer(). Keep it.
 CF_ANALYTICS = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7fe3f90e5dc444b9a67ecfce9aed6c1e"}'></script><!-- End Cloudflare Web Analytics -->'''
-PRIVACY_UPDATED = "November 4, 2026"   # bump when the privacy policy text changes
+PRIVACY_UPDATED = "December 12, 2026"   # bump when the privacy policy text changes
 
 BLOCKS = load_blocklist()
 REMOVED = "[REMOVED IN RESPONSE TO A TAKEDOWN REQUEST]"
@@ -2240,6 +2240,18 @@ def period_switch(current, base):
     keys = [k for k in PERIODS if k != current]
     return " | ".join(f'<a href="{base}{PERIODS[k]["slug"]}/">{PERIODS[k]["h2"].title()}</a>' for k in keys)
 
+def chart_page(page, base, periods):
+    """Enhance the live charts only. Keep the full static list as a fallback."""
+    titles = {p: {str(m["rank"]): m["name"] for m in data[p]
+                  if m.get("name") and m.get("rank") and not m.get("removed")}
+              for p in periods}
+    # Content-hash query strings so a changed stylesheet or script is never served stale from a browser or CDN cache.
+    v = {n: hashlib.sha256((ROOT / n).read_bytes()).hexdigest()[:10] for n in ("charts.css", "charts.js")}
+    assets = (f'<link rel="stylesheet" href="{base}charts.css?v={v["charts.css"]}">'
+              f'<script defer src="{base}charts.js?v={v["charts.js"]}" data-titles="{e(json.dumps(titles))}"></script>')
+    return page.replace("</head>", assets + "</head>", 1)
+
+
 def build_home():
     d, url = data, f"{SITE}/"
     t1 = tc(d["daily"][0]["title"])
@@ -2260,7 +2272,7 @@ def build_home():
 </main>
 <p class="more"><a href="archive/{TODAY}.html">Today's daily meme report ({fmt_long(NOW)})</a> | <a href="archive/">Past daily meme reports</a></p>
 ''' + footer("")
-    write("index.html", page)
+    write("index.html", chart_page(page, "", MAIN_PERIODS))
 
 def build_period(p):
     d, info, base = data, PERIODS[p], "../"
@@ -2293,7 +2305,7 @@ def build_period(p):
 <main class="one">{column(d, p, base, link=False, notes=True, day=TODAY if p == "daily" else None, live=True, live_evidence=True, plain=True)}</main>
 <p class="pager">{others} | <a href="../archive/">Daily Meme Report Archive</a></p>
 ''' + footer(base)
-    write(f"{info['slug']}/index.html", page)
+    write(f"{info['slug']}/index.html", chart_page(page, base, [p]))
 
 def snapshot_replaces(existing, incoming, now=None):
     """True only when incoming memes.json is a newer evidence refresh.
@@ -2588,7 +2600,10 @@ content blocker without affecting the site.</p>
 beacon described above, and (2) a tiny first-party inline script on ranking pages that rewrites the "Updated" stamp into a relative
 "X min/hours ago" label in your browser from the build timestamp already in the page (no cookies, no network calls, no fingerprinting),
 and (3) a tiny first-party inline script for the light/dark theme button, which saves your choice (just "light" or "dark") in your
-browser's localStorage; it is never sent to us.
+browser's localStorage; it is never sent to us, and (4) a first-party script (charts.js, served from memestand.com) on the
+homepage and the live Today, Week and Month charts that opens the swipeable meme viewer. If you tap Save, or when it shows rank
+changes since your last visit, it keeps those page addresses and ranks only in your browser's localStorage; nothing is sent to us
+or anyone else, and you can clear it with your browser's site data.
 The other script tags are structured data (JSON-LD) that search engines read and browsers don't execute.</p>
 
 <h2>Third-party content and links</h2>

@@ -240,7 +240,10 @@ def _assert_page_scripts(text, path=""):
         if re.search(r"\bsrc\s*=", attrs, re.I):
             src = re.search(r"""\bsrc\s*=\s*['"]([^'"]+)""", attrs, re.I)
             assert src, path
-            assert src.group(1).startswith("https://static.cloudflareinsights.com/"), (path, src.group(1))
+            ok = src.group(1).startswith("https://static.cloudflareinsights.com/")
+            # The live chart pages also load the first-party, same-origin viewer (build.py chart_page).
+            ok = ok or re.fullmatch(r"(\.\./)?charts\.js\?v=[0-9a-f]{10}", src.group(1)) is not None
+            assert ok, (path, src.group(1))
             continue
         kind = re.search(r"""\btype\s*=\s*['"]?([^'"\s>]+)""", attrs, re.I)
         if kind and "ld+json" in kind.group(1).lower():
