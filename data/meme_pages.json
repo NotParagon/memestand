@@ -1,6 +1,28 @@
 {
   "_doc": "Persistent per-meme explainer store for the /meme/<slug>/ pages, keyed by slug. build.py reads it and never regenerates written text. ids = candidate ids that map to this page (keep the slug forever). status: 'full' (real explanation + origin with sources) or 'short' (only what is known). Text must follow UPDATE.md 'Legal rules' and 'Meme pages': neutral, factual, attributed, no invented origins. Fields: explainer = 2-4 sentence plain-English meaning; origin = who/where/when if verified and how it spread, in our own words ('\\n\\n' between paragraphs); origin_confirmed = true only if the first post/creator is documented, false if unknown (the page then says so), null = not yet researched and must not be labeled the original; how_to_use = 0-2 captions that exactly equal a source card_text or post-card quote tied to a direct post URL (explainer and origin prose are not evidence; [] if none); original_url = verified creator post when one is documented (View original uses it only when origin_confirmed is true; never drop it on a refresh); sources = [{name,url}] links that back the text (must return 200); checked = ISO datetime (PT) the text was last written or reviewed (feeds dateModified + sitemap lastmod). build.py adds a stub (explainer null) for any new ranked meme; the daily routine fills it in (UPDATE.md step 5). Optional seo_title is the full public title (do not append another brand suffix). Optional meta_description replaces the generated meta description. A written explainer or origin stays on /meme/<slug>/ after the meme leaves the ranked lists. An entry with a written date stays too, so a meme that has ranked keeps its page after it drops, even before the explainer is filled in. An entry with no text and no written date does not get a page. Sitemap lastmod and dateModified use checked when it is set. datePublished is the start of the first-seen Pacific day (the written date, or the earliest archive day) and is never later than dateModified. Know Your Meme is an explainer, not the original post. Optional credit and image are used when the meme is not in a ranking snapshot (a posted pool item). For credit_kind posted_by, credit is 'Posted by @handle on X' and never claims they created it. build.py also writes a small alias page at /meme/<id>/ for every ids[] value (and any other mapped alias) that differs from the canonical slug, so social captions that used the candidate id do not 404. Alias pages point at the canonical URL and are not listed in the A-Z index or the sitemap. Existing canonical URLs are never renamed or deleted.",
   "memes": {
+    "1-year-wrapped-vs-10-and-a-half-month-wrapped-drake-spotify": {
+      "name": "1 Year Wrapped vs 10 1/2 Month Wrapped",
+      "ids": [
+        "1-year-wrapped-vs-10-and-a-half-month-wrapped-drake-spotify"
+      ],
+      "status": "short",
+      "explainer": "The Drake approve/disapprove template with Spotify's logo on the approving face: it rejects '1 Year Wrapped' and prefers '10 ½ Month Wrapped'. The joke is that Spotify Wrapped, released in early December, only counts listening up to around then, so the 'year in review' really covers about ten and a half months.",
+      "origin": "Posted by u/Itsuki55 on r/memes on December 14, 2026 (3:30 AM PT) with the title 'I hate that'. It was #6 on r/memes by score among the posts since December 12 at 4 PM PT that MemeStand checked, with about 2,962 upvotes per the arctic-shift Reddit archive at about 6:25 AM PT on December 14, 2026. MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1ykkrc3/i_hate_that/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/Itsuki55 on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1ykkrc3/i_hate_that/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-14",
+      "checked": "2026-12-14T06:35:00-08:00"
+    },
     "10th-floor-elevator-shakey-todays-the-day-starfish": {
       "name": "When You Live on the 10th Floor and the Elevator Gets Shakey",
       "ids": [
@@ -625,6 +647,28 @@
       "checked": "2026-11-07T22:51:54-08:00",
       "seo_title": "Anakin Gen Z Memes: The Anakin Skywalker Male Rage Trend Explained | MemeStand",
       "meta_description": "Anakin Gen Z memes caption Star Wars prequel scenes of Anakin Skywalker with Gen Z complaints about debt, dating, jobs and AI. Meaning and origin of the October 2026 trend."
+    },
+    "anything-you-do-after-getting-drunk-alcohol-intelligence-pooh": {
+      "name": "Anything You Do After Getting Drunk Is Not You, It's AI (Alcohol Intelligence)",
+      "ids": [
+        "anything-you-do-after-getting-drunk-alcohol-intelligence-pooh"
+      ],
+      "status": "short",
+      "explainer": "The Tuxedo Winnie the Pooh template: plain Pooh says 'Anything you do after getting drunk is not you its Ai', and the fancy tuxedo Pooh explains the classier reading, 'Alcohol intelligence'. The joke is a pun that blames embarrassing drunk decisions on 'AI'.",
+      "origin": "Posted by u/akrdot on r/memes on December 13, 2026 (10:41 PM PT) with the title 'AI is getting out of hand'. It was #25 on r/memes by score among the posts since December 12 at 4 PM PT that MemeStand checked, with about 348 upvotes per the arctic-shift Reddit archive at about 6:25 AM PT on December 14, 2026. MemeStand credits the Reddit poster. Who first made this meme hasn't been confirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.reddit.com/r/memes/comments/1ykgbpc/ai_is_getting_out_of_hand/",
+      "kym_url": null,
+      "sources": [
+        {
+          "name": "u/akrdot on r/memes",
+          "url": "https://www.reddit.com/r/memes/comments/1ykgbpc/ai_is_getting_out_of_hand/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-14",
+      "checked": "2026-12-14T06:35:00-08:00"
     },
     "app-rate-us-me-never-ask-again-crying-cat-thumbs-up": {
       "name": "App: Rate Us! Me: Never Ask Again (Crying Cat Thumbs Up)",
