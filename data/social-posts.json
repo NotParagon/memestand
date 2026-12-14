@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:20:09-08:00",
+  "updated": "2026-12-14T15:23:27-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -2042,6 +2042,13 @@
         "url": "https://x.com/MemeStandHQ/status/2130446884317593828",
         "buffer_post_id": "6b1894e0a02a31f15acf69bc",
         "sent_at": "2026-12-08T23:38:14Z"
+      }
+    },
+    "when-someone-calls-instead-of-messaging-bird-attack": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2132605422892642470",
+        "buffer_post_id": "6b206f30ac21d036a8c1975c",
+        "sent_at": "2026-12-14T14:35:00-08:00"
       }
     },
     "when-you-download-an-image-but-the-format-isnt-jpeg": {
