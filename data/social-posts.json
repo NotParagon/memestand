@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:23:32-08:00",
+  "updated": "2026-12-14T19:17:42-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -10,6 +10,11 @@
         "url": "https://x.com/MemeStandHQ/status/2132515670671626568",
         "buffer_post_id": "6b201b99b8cec1aefa9fa18d",
         "sent_at": "2026-12-14T08:38:51-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7719364030657252622",
+        "buffer_post_id": "6b20b0bfde170f7913c74c24",
+        "sent_at": "2026-12-15T03:15:54.047Z"
       }
     },
     "1999-spent-10-on-an-album": {
