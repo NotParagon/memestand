@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://memestand.com/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://memestand.com/top-memes-today/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://memestand.com/trending-memes-this-week/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://memestand.com/best-memes-this-month/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://memestand.com/archive/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://memestand.com/top-memes-today/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://memestand.com/trending-memes-this-week/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://memestand.com/best-memes-this-month/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://memestand.com/archive/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/about.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://memestand.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.1</priority></url>
 <url><loc>https://memestand.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.1</priority></url>
 <url><loc>https://memestand.com/dmca.html</loc><changefreq>yearly</changefreq><priority>0.1</priority></url>
-<url><loc>https://memestand.com/archive/2026-12-15.html</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
+<url><loc>https://memestand.com/archive/2026-12-15.html</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-12-14.html</loc><lastmod>2026-12-14T23:21:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-12-13.html</loc><lastmod>2026-12-13T23:14:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-12-12.html</loc><lastmod>2026-12-12T23:22:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
@@ -54,10 +54,10 @@
 <url><loc>https://memestand.com/archive/2026-11-03.html</loc><lastmod>2026-11-03T06:21:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-11-02.html</loc><lastmod>2026-11-02T06:09:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-11-01.html</loc><lastmod>2026-11-01T15:56:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
-<url><loc>https://memestand.com/memes/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://memestand.com/meme-index/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://memestand.com/embed/</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-<url><loc>https://memestand.com/embed/top5.html</loc><lastmod>2026-12-15T05:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+<url><loc>https://memestand.com/memes/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://memestand.com/meme-index/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+<url><loc>https://memestand.com/embed/</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+<url><loc>https://memestand.com/embed/top5.html</loc><lastmod>2026-12-15T06:19:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
 <url><loc>https://memestand.com/meme/1-year-wrapped-vs-10-and-a-half-month-wrapped-drake-spotify/</loc><lastmod>2026-12-14T06:35:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/2016-this-is-literally-the-worst-year-ever-clown-makeup-2026/</loc><lastmod>2026-12-15T00:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/2019-will-be-my-year-2026-will-be-my-year-i-dont-give-a-shit-anymore/</loc><lastmod>2026-12-14T00:25:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -345,6 +345,7 @@
 <url><loc>https://memestand.com/meme/my-bank-account-back-then-0-now-0-gta-v-to-gta-vi/</loc><lastmod>2026-12-06T00:40:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-body-is-a-machine-that-turns-minor-pimples-into-open-wounds/</loc><lastmod>2026-12-07T01:35:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-brains-memory-resolution/</loc><lastmod>2026-12-12T00:40:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/my-cardiologist-vs-me-after-a-family-sized-lasagna-at-2-am-cat-kitten/</loc><lastmod>2026-12-15T06:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-devoted-but-dangerously-unstable-knight/</loc><lastmod>2026-11-22T01:00:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-great-grandparents-did-this-so-i-can-do-this/</loc><lastmod>2026-12-03T11:20:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-job-shakes-hands-with-ai-not-what-i-studied-in-college/</loc><lastmod>2026-12-04T07:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -524,6 +525,7 @@
 <url><loc>https://memestand.com/meme/when-there-was-a-huge-fight-in-the-group-chat-but-you-were-asleep-scroll/</loc><lastmod>2026-12-12T00:40:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/when-u-late-for-work-in-the-winter-crying-jordan/</loc><lastmod>2026-12-06T21:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/when-you-accidentally-wake-up-early-and-the-light-looks-like-this/</loc><lastmod>2026-12-05T21:15:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/when-you-come-to-a-trendy-cafe-with-niche-furniture-me-irl/</loc><lastmod>2026-12-15T06:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/when-you-download-an-image-but-the-format-isnt-jpeg/</loc><lastmod>2026-12-07T01:35:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/when-you-drink-water-after-chewing-mint-gum/</loc><lastmod>2026-12-06T07:19:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/when-you-forgot-you-was-washing-the-sheets-bare-mattress/</loc><lastmod>2026-12-05T18:15:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
