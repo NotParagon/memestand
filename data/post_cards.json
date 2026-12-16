@@ -106,6 +106,18 @@
       "source_asset": "memestand-video/pool-media/2026-11-28/character-development-against-my-will-months-list/henry404gd-postcard.jpg",
       "prepared": "Self-rendered attributed post card made Nov 28 2026 (~3:29 PM PT pool build) with memestand-video/make_postcard.py from the public post (display name Henry, handle @Henry404gd, full displayed text, the author's own X avatar). Not a screenshot; text unaltered. The source post also attached a SpongeBob still; that still is broadcast/TV footage and is not on the card."
     },
+    "chicken-change-to-person-o": {
+      "ids": [
+        "chicken-change-to-person-o"
+      ],
+      "file": "images/post-cards/chicken-change-to-person-o.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "and this 100k wey i dey find na chicken change to person o💔",
+      "source_url": "https://x.com/BoujieeNxrah/status/2132214449759015256",
+      "source_asset": "memestand-video/pool-media/2026-12-16/chicken-change-to-person-o/BoujieeNxrah-2132214449759015256-postcard.jpg",
+      "prepared": "Self-rendered attributed post card made Dec 16 2026 (11 AM PT top-up) in the make_postcard.py layout from the public post read via the X API: full post text unaltered (the 💔 drawn with Noto Color Emoji), handle, display name without its emoji ('serwaalicious'), plain 'S' initial avatar instead of the profile photo. No MemeStand header. Not a screenshot of X."
+    },
     "coffin-lid-every-day-a-fresh-start": {
       "ids": [
         "coffin-lid-every-day-a-fresh-start"
