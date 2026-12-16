@@ -45,7 +45,7 @@
       "ev": {
         "reddit": {
           "sub": "me_irl",
-          "rank": 8,
+          "rank": 10,
           "url": "https://www.reddit.com/r/me_irl/comments/1ylhqid/me_irl/",
           "checked": "2026-12-16"
         },
@@ -138,7 +138,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 3,
+          "rank": 4,
           "url": "https://www.reddit.com/r/dankmemes/comments/1yl5q4u/well_done_47/",
           "checked": "2026-12-16"
         },
@@ -200,7 +200,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 15,
+          "rank": 16,
           "url": "https://www.reddit.com/r/memes/comments/1ylp5nv/absolute_clown_fest/",
           "checked": "2026-12-16"
         },
@@ -231,7 +231,7 @@
       "ev": {
         "reddit": {
           "sub": "me_irl",
-          "rank": 21,
+          "rank": 19,
           "url": "https://www.reddit.com/r/me_irl/comments/1yllri0/me_irl/",
           "checked": "2026-12-16"
         },
@@ -262,7 +262,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 17,
+          "rank": 18,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ylbesb/was_there_more_testosterone_back_then/",
           "checked": "2026-12-16"
         },
@@ -15523,7 +15523,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 12,
+          "rank": 13,
           "url": "https://www.reddit.com/r/memes/comments/1yl3bdv/welp/",
           "checked": "2026-12-16"
         },
@@ -16064,7 +16064,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 10,
+          "rank": 11,
           "url": "https://www.reddit.com/r/memes/comments/1ym2jhu/when_the_nostalgia_bait_didnt_work/",
           "checked": "2026-12-16"
         },
@@ -16095,7 +16095,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 13,
+          "rank": 14,
           "url": "https://www.reddit.com/r/memes/comments/1ym2w6g/its_our_fault_of_course/",
           "checked": "2026-12-16"
         },
@@ -16126,7 +16126,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 5,
+          "rank": 6,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ym5w6e/its_true/",
           "checked": "2026-12-16"
         },
@@ -16184,7 +16184,12 @@
       "image_url": "https://i.redd.it/nv7auysn9x7i1.png",
       "first_seen": "2026-12-16",
       "first_seen_basis": "Reddit post by u/avamich11 on r/me_irl, 2026-12-16T13:18:00+00:00 (5:18 AM PT Dec 16)",
-      "also": [],
+      "also": [
+        {
+          "name": "The Square Comics (@thesquarecomics) on Instagram",
+          "url": "https://www.instagram.com/thesquarecomics/"
+        }
+      ],
       "ev": {
         "reddit": {
           "sub": "me_irl",
@@ -16196,8 +16201,8 @@
           "Reddit"
         ]
       },
-      "notes": "Dec 16 8 AM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/me_irl #3 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (12,490 upvotes per the arctic-shift Reddit archive API, read ~8:15 AM PT Dec 16). Post title 'me_irl'. Image viewed: a four-panel cartoon signed @THESQUARECOMICS. A yellow fish grows legs ('FINALLY, I'VE EVOLVED LEGS'), walks onto land ('LEAVING SEA IS WORTH IT!'), passes sea creatures labeled 'EVOLVED REGENERATION', 'IMMORTAL' and 'SELF CLONING', then meets a green blob labeled 'BILLS'. Nothing unsafe; no broadcast footage. The Reddit poster is credited; the comic carries the @thesquarecomics signature.",
-      "credit": "posted by u/avamich11 on r/me_irl",
+      "notes": "Dec 16 8 AM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/me_irl #3 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (12,490 upvotes per the arctic-shift Reddit archive API, read ~8:15 AM PT Dec 16). Post title 'me_irl'. Image viewed: a four-panel cartoon signed @THESQUARECOMICS. A yellow fish grows legs ('FINALLY, I'VE EVOLVED LEGS'), walks onto land ('LEAVING SEA IS WORTH IT!'), passes sea creatures labeled 'EVOLVED REGENERATION', 'IMMORTAL' and 'SELF CLONING', then meets a green blob labeled 'BILLS'. Nothing unsafe; no broadcast footage. The Reddit poster is credited; the comic carries the @thesquarecomics signature. Dec 16 9 AM PT credit upgrade: the @THESQUARECOMICS signature matches the Instagram account @thesquarecomics ('The Square Comics', Instagram profile opened Dec 16), the webcomic by Alvin Juano (Facebook page 'Created by Alvin J.' links instagram.com/thesquarecomics; BoredComics Feb 2025 profile). The specific Instagram post of this comic was not located; Reddit post kept as the source link.",
+      "credit": "comic by The Square Comics (@thesquarecomics on Instagram); posted by u/avamich11 on r/me_irl",
       "periods": [
         "daily",
         "weekly",
