@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T06:30:52-08:00",
+  "updated": "2026-12-17T07:23:12-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1639,6 +1639,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7710063388570684702",
         "buffer_post_id": "6affa5d0d5f8acdd0d60e7ca",
         "sent_at": "2026-11-19T17:43:45-08:00"
+      }
+    },
+    "randy-dance-animation-meme": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7720281770725231885",
+        "buffer_post_id": "6b23f365df6b24cbe6478ec2",
+        "sent_at": "2026-12-17T06:37:02-08:00"
       }
     },
     "reggie-shh-how-im-moving-in-2027": {
