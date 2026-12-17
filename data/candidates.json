@@ -76,7 +76,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 23,
+          "rank": 24,
           "url": "https://www.reddit.com/r/memes/comments/1yl8618/i_hate_when_this_happens/",
           "checked": "2026-12-16"
         },
@@ -107,7 +107,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 13,
+          "rank": 14,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ylm704/i_bet_it_was_so_easy/",
           "checked": "2026-12-16"
         },
@@ -138,7 +138,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 5,
+          "rank": 6,
           "url": "https://www.reddit.com/r/dankmemes/comments/1yl5q4u/well_done_47/",
           "checked": "2026-12-16"
         },
@@ -169,7 +169,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 16,
+          "rank": 17,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ylpm0a/even_robin_williams_wouldnt_save_you_from_this_one/",
           "checked": "2026-12-16"
         },
@@ -200,7 +200,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 18,
+          "rank": 20,
           "url": "https://www.reddit.com/r/memes/comments/1ylp5nv/absolute_clown_fest/",
           "checked": "2026-12-16"
         },
@@ -262,7 +262,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 17,
+          "rank": 18,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ylbesb/was_there_more_testosterone_back_then/",
           "checked": "2026-12-16"
         },
@@ -15523,7 +15523,7 @@
       "ev": {
         "reddit": {
           "sub": "memes",
-          "rank": 19,
+          "rank": 21,
           "url": "https://www.reddit.com/r/memes/comments/1yl3bdv/welp/",
           "checked": "2026-12-16"
         },
@@ -16126,7 +16126,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 6,
+          "rank": 7,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ym5w6e/its_true/",
           "checked": "2026-12-16"
         },
@@ -16224,7 +16224,7 @@
       "ev": {
         "reddit": {
           "sub": "me_irl",
-          "rank": 17,
+          "rank": 18,
           "url": "https://www.reddit.com/r/me_irl/comments/1ym9893/me_irl/",
           "checked": "2026-12-16"
         },
@@ -16286,7 +16286,7 @@
       "ev": {
         "reddit": {
           "sub": "dankmemes",
-          "rank": 14,
+          "rank": 15,
           "url": "https://www.reddit.com/r/dankmemes/comments/1ymhhlr/highest_respect_youll_get/",
           "checked": "2026-12-16"
         },
@@ -16296,6 +16296,37 @@
       },
       "notes": "Dec 16 2 PM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/dankmemes #14 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (284 upvotes per the arctic-shift Reddit archive API, read ~2:20 PM PT Dec 16). Post title 'Highest respect you'll get'. Image viewed: 'No one:' / 'Dad's when the Tv show you're watching gets interesting:' over a photo of a man standing in a wood-paneled living room, hand on hip, watching a wall TV. Gentle relatable dad joke; nothing unsafe; the TV picture is a small incidental part of a home photo, not broadcast footage. The Reddit poster is credited; the original maker isn't documented.",
       "credit": "posted by u/Supersaiajinblue2 on r/dankmemes",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
+    {
+      "id": "when-you-realize-10-years-later-she-was-hitting-on-you-gorilla",
+      "name": "When You Realize 10 Years Later She Was Hitting on You (Gorilla)",
+      "title": "'WHEN YOU REALIZE 10 YEARS LATER SHE WAS HITTING ON YOU'",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ymk44f/so_many_missed_chances/",
+      "source_name": "Reddit r/dankmemes /u/walnutstampede",
+      "image_url": "https://i.redd.it/4rkj6hkygz7i1.jpeg",
+      "first_seen": "2026-12-16",
+      "first_seen_basis": "Reddit post by u/walnutstampede on r/dankmemes, 2026-12-16T20:43:11+00:00 (12:43 PM PT Dec 16)",
+      "also": [],
+      "ev": {
+        "reddit": {
+          "sub": "dankmemes",
+          "rank": 12,
+          "url": "https://www.reddit.com/r/dankmemes/comments/1ymk44f/so_many_missed_chances/",
+          "checked": "2026-12-16"
+        },
+        "platforms": [
+          "Reddit"
+        ]
+      },
+      "notes": "Dec 16 4 PM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/dankmemes #12 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (365 upvotes per the arctic-shift Reddit archive API, read ~4:20 PM PT Dec 16). Post title 'So many missed chances'. Image viewed: two photos of a gorilla sitting with a hand to its mouth, looking pensive then covering its face, captioned 'When you realize 10 years later she was hitting on you'. Gentle relatable joke about missing a flirt; nothing unsafe; no broadcast footage. The Reddit poster is credited; the original maker isn't documented.",
+      "credit": "posted by u/walnutstampede on r/dankmemes",
       "periods": [
         "daily",
         "weekly",
