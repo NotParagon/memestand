@@ -1,195 +1,219 @@
 {
-  "updated": "2026-12-17T23:21-08:00",
+  "updated": "2026-12-18T00:23-08:00",
   "daily": [
     {
       "rank": 1,
-      "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
-      "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
-      "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
+      "id": "evil-gotham-chess-bot",
+      "title": "EVIL GOTHAM CHESS: FRIENDLY CHESS.COM BOT TURNS DARK MID-GAME",
+      "image": "images/evil-gotham-chess-bot.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1ylxzo7/it_is_over/",
-      "source_name": "Reddit r/memes /u/moxedana02",
-      "credit": "posted by u/moxedana02 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-15",
-      "score": 62.0,
-      "sources": [
-        "Reddit"
+      "source_url": "https://www.tiktok.com/@lenny.de4/video/7714734784429247783",
+      "source_name": "TikTok @lenny.de4",
+      "credit": "Original video by @lenny.de4 on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/evil-gotham-chess"
+        },
+        {
+          "label": "TikTok 4.7M",
+          "url": "https://www.tiktok.com/@poopmaster333717/video/7716837296292613397"
+        }
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~10:20 AM PT; unchanged). Dec 17 9 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 3 AM PT light re-rank: r/memes #2 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~3:20 AM PT; unchanged count, was #1; an already-skipped post passed it). Dec 17 2 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 15 9 PM PT light re-rank (new on the daily list this run; posted December 15, 2026 (6:12 PM PT); not on the Dec 14 archive list or any Dec 14 daily list): r/memes #11 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per the arctic-shift Reddit archive API, read ~9:14 PM PT Dec 15; it was not in the top 100 at the 8 PM read). Post title 'It is over'. Image (viewed this run): the graveside peace-sign photo template. A screenshot of a review-site card for Avengers: Doomsday ('In Theaters Dec 18', 51% critic score, 99 reviews) covers the headstone, labeled 'Superhero films', and the smiling man crouching beside the grave flashing a peace sign is labeled 'Audiences'. Long-running set-photo template, not broadcast footage; nothing unsafe; no one mocked. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 15 10 PM PT light re-rank: r/memes #12 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per arctic-shift, read ~10:16 PM PT Dec 15). Dec 16 12 AM PT: off daily at the day rollover (was on the Dec 15 daily list or window; weekly/monthly kept). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/memes #1 by score (20,412 upvotes per arctic-shift) (it was on the Dec 15 daily list, not on Dec 16's). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/memes #1 by score (21,803 upvotes per arctic-shift; was #2).",
-      "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
+      "first_seen": "2026-12-02",
+      "score": 70.7,
+      "sources": [
+        "X",
+        "TikTok",
+        "Reddit",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): multi-creator format verified across TikTok (4.7M views @poopmaster333717, 1.2M @digginginit, 709K original @lenny.de4), 12 distinct X accounts posting own media Dec 15-17, r/Chesscom, and KYM. Visually audited clean Chess.com bot still (images/evil-gotham-chess-bot.jpg).",
+      "name": "Evil Gotham Chess (Evil Levy)"
     },
     {
       "rank": 2,
-      "id": "sorry-for-not-keeping-in-touch-i-have-literally-nothing-to-say-cillian-murphy",
-      "title": "'SORRY FOR NOT KEEPING IN TOUCH I HAVE LITERALLY NOTHING TO SAY'",
-      "image": "images/sorry-for-not-keeping-in-touch-i-have-literally-nothing-to-say-cillian-murphy.jpg",
+      "id": "randy-dance-animation-meme",
+      "title": "'RANDY DANCE' ANIMATION TREND: ARTISTS REDO THE DANCE WITH THEIR OWN CHARACTERS",
+      "image": "images/randy-dance-animation-meme.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1yn0hv7/me_irl/",
-      "source_name": "Reddit r/me_irl /u/ThemeCommercial4560",
-      "credit": "posted by u/ThemeCommercial4560 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-17",
-      "score": 56.0,
-      "sources": [
-        "Reddit"
+      "source_url": "https://x.com/Eben__flo/status/2132972877414834458",
+      "source_name": "X @Eben__flo",
+      "credit": "Animation by @Eben__flo on X (song by SumiiTheSomething on YouTube)",
+      "also": [
+        {
+          "label": "YouTube original",
+          "url": "https://www.youtube.com/watch?v=2mfDf195lq4"
+        }
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/me_irl #3 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (3,269 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/me_irl #3 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (3,269 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/me_irl #3 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (3,269 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/me_irl #3 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (3,269 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/me_irl #3 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (3,269 upvotes per arctic-shift, read ~10:20 AM PT; was #13). Dec 17 9 AM PT light re-rank: r/me_irl #13 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,121 upvotes per arctic-shift, read ~9:20 AM PT; was #12). Dec 17 7 AM PT light re-rank: r/me_irl #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,121 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted) (new on the daily list; not on the Dec 16 archive daily list): r/me_irl #12 by score (1,121 upvotes per the arctic-shift Reddit archive API). Caption over a press photo of actor Cillian Murphy crouching on a beach beside a mattress, smiling at the camera. Post title 'me_irl'. A self-deprecating apology joke; the actor isn't mocked; a photo, not a film or broadcast frame. Image viewed, safe. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool.",
-      "name": "Sorry for Not Keeping in Touch, I Have Literally Nothing to Say (Cillian Murphy)"
+      "first_seen": "2026-11-25",
+      "score": 68.4,
+      "sources": [
+        "X",
+        "YouTube"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): rising X animation format (1.83x, 11 distinct X animators Dec 15-17) + YouTube remixes (369K original, 383K extended). Visually audited clean hand-drawn animation still by @Eben__flo (images/randy-dance-animation-meme.jpg); no TV footage.",
+      "name": "Randy Dance (animation meme)"
     },
     {
       "rank": 3,
-      "id": "same-role-in-every-movie-statham-vs-the-rock-know-the-work-rules",
-      "title": "'I PLAY THE SAME ROLE IN EVERY MOVIE' / 'AWWW, YOU'RE SWEET.' / 'HELLO, HUMAN RESOURCES?!'",
-      "image": "images/same-role-in-every-movie-statham-vs-the-rock-know-the-work-rules.jpg",
+      "id": "jimmy-neutron-wassup-dance",
+      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
+      "image": "images/jimmy-neutron-wassup-dance.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1ymwp66/honestly_though/",
-      "source_name": "Reddit r/memes /u/Historical-War-1421",
-      "credit": "posted by u/Historical-War-1421 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-16",
-      "score": 52.0,
-      "sources": [
-        "Reddit"
+      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
+      "source_name": "TikTok @reqdeca",
+      "credit": "AI video by @reqdeca on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
+        }
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~10:20 AM PT; unchanged). Dec 17 9 AM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/memes #6 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (6,621 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted) (new on the daily list; not on the Dec 16 archive daily list): r/memes #6 by score (6,621 upvotes per the arctic-shift Reddit archive API). The two-panel 'Know the Work Rules' office comic (top 'Appropriate', bottom 'Inappropriate') with a woman at a desk labeled 'Audiences'. Top: a cut-out photo of Jason Statham says 'I play the same role in every movie' and she answers 'Awww, you're sweet.' Bottom: a cut-out photo of Dwayne Johnson says the same line and she calls 'Hello, Human Resources?!' Post title 'Honestly though'. Celebrity press photos on a drawn comic; no film or broadcast frames; light ribbing of typecasting. Image viewed, safe. It was below the daily cut at the 2 AM read (r/memes #16, 1,987). The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool.",
-      "name": "I Play the Same Role in Every Movie (Statham vs. The Rock, Know the Work Rules)"
+      "first_seen": "2026-12-07",
+      "score": 64.8,
+      "sources": [
+        "TikTok",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage.",
+      "name": "Jimmy Neutron \"Wassup\" Dance"
     },
     {
       "rank": 4,
-      "id": "dads-when-the-tv-show-youre-watching-gets-interesting-no-one",
-      "title": "'NO ONE:' / 'DAD'S WHEN THE TV SHOW YOU'RE WATCHING GETS INTERESTING:'",
-      "image": "images/dads-when-the-tv-show-youre-watching-gets-interesting-no-one.jpg",
+      "id": "doctor-doom-at-subway-his-movie-up-4-times",
+      "title": "'THEY FUCKED HIS MOVIE UP 4 TIMES'",
+      "image": "images/doctor-doom-at-subway-his-movie-up-4-times.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ymhhlr/highest_respect_youll_get/",
-      "source_name": "Reddit r/dankmemes /u/Supersaiajinblue2",
-      "credit": "posted by u/Supersaiajinblue2 on r/dankmemes",
+      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ymsvu7/maybe_next_time/",
+      "source_name": "Reddit r/dankmemes /u/Chainsaw_Cupacake",
+      "credit": "posted by u/Chainsaw_Cupacake on r/dankmemes",
       "also": [],
       "first_seen": "2026-12-16",
-      "score": 46.0,
+      "score": 60.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/dankmemes #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/dankmemes #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/dankmemes #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/dankmemes #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/dankmemes #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~10:20 AM PT; was #7). Dec 17 9 AM PT light re-rank: r/dankmemes #7 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/dankmemes #7 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 2 AM PT light re-rank: r/dankmemes #7 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (562 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 16 10 PM PT light re-rank: r/dankmemes #15 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (415 upvotes per arctic-shift, read ~10:20 PM PT; was #14). Dec 16 7 PM PT light re-rank: r/dankmemes #14 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (415 upvotes per arctic-shift, read ~7:20 PM PT; was #13). Dec 16 6 PM PT light re-rank: r/dankmemes #13 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (415 upvotes per arctic-shift, read ~6:20 PM PT; was #12; a Dec 15 post whose archived score was 1 in earlier reads moved above it). Dec 16 2 PM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/dankmemes #14 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (284 upvotes per the arctic-shift Reddit archive API, read ~2:20 PM PT Dec 16). Post title 'Highest respect you'll get'. Image viewed: 'No one:' / 'Dad's when the Tv show you're watching gets interesting:' over a photo of a man standing in a wood-paneled living room, hand on hip, watching a wall TV. Gentle relatable dad joke; nothing unsafe; the TV picture is a small incidental part of a home photo, not broadcast footage. The Reddit poster is credited; the original maker isn't documented. Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/dankmemes #7 by score (415 upvotes per arctic-shift). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/dankmemes #7 by score (562 upvotes per arctic-shift; unchanged).",
-      "name": "No One: Dad's When the TV Show You're Watching Gets Interesting"
+      "notes": "Dec 16 11 PM PT light re-rank: r/dankmemes #13 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (463 upvotes per arctic-shift, read ~11:20 PM PT; unchanged). Dec 16 10 PM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/dankmemes #13 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (463 upvotes per the arctic-shift Reddit archive API, read ~10:20 PM PT Dec 16; was #41 at 9 PM). Post title 'Maybe next time'. Image viewed: a person in a full Doctor Doom costume (green hooded cloak, metal mask and armor) stands at a Subway sandwich counter with a hand on his head, captioned 'they fucked his movie up 4 times'. Superhero-movie joke; profanity in the caption; nothing unsafe; no broadcast footage. The Reddit poster is credited; the original maker isn't documented. Dec 17 12 AM PT: off daily at the day rollover (was on the Dec 16 archive daily list; weekly/monthly kept). Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list; arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT, mod-removed/deleted not counted): r/dankmemes #1 by score (3,122 upvotes).",
+      "name": "Doctor Doom at Subway ('His Movie Up 4 Times')"
     },
     {
       "rank": 5,
-      "id": "i-am-not-a-toy-not-a-christmas-present-hippopotamus-liability",
-      "title": "'I AM NOT A TOY. I AM NOT A CHRISTMAS PRESENT. I AM A 3,000-POUND, SEMIAQUATIC LIABILITY.'",
-      "image": "images/i-am-not-a-toy-not-a-christmas-present-hippopotamus-liability.jpg",
+      "id": "ea-grim-reaper-was-i-a-good-company-weather",
+      "title": "EA TO THE GRIM REAPER: 'WAS I A GOOD COMPANY?' — 'GREAT WEATHER LATELY'",
+      "image": "images/ea-grim-reaper-was-i-a-good-company-weather.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ymtaqk/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Live-Scallion3060",
-      "credit": "posted by u/Live-Scallion3060 on r/me_irl",
+      "source_url": "https://www.reddit.com/r/memes/comments/1ymp8zs/what_the_hell_is_this_timeline/",
+      "source_name": "Reddit r/memes /u/SAMU0L0",
+      "credit": "posted by u/SAMU0L0 on r/memes",
       "also": [],
       "first_seen": "2026-12-16",
-      "score": 46.0,
+      "score": 54.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (2,286 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (2,286 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (2,286 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (2,286 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (2,286 upvotes per arctic-shift, read ~10:20 AM PT; was #14). Dec 17 9 AM PT light re-rank: r/me_irl #14 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,118 upvotes per arctic-shift, read ~9:20 AM PT; was #13). Dec 17 7 AM PT light re-rank: r/me_irl #13 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,118 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 5 AM PT light re-rank: r/me_irl #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,118 upvotes per arctic-shift, read ~5:15 AM PT; was #11). Dec 17 2 AM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,118 upvotes per arctic-shift, read ~2:20 AM PT; was #14). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/me_irl #14 by score (521 upvotes per the arctic-shift Reddit archive API). Text over a close-up photo of a hippo: 'I am not a toy. I am not a Christmas present. I am a 3,000-pound, semiaquatic liability. Please think hard before gifting a hippopotamus this Christmas.' Post title 'Me_irl'. A parody of 'a pet is not a Christmas present' PSAs. Image viewed, safe. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/me_irl #13 by score (1,118 upvotes per arctic-shift; was #12).",
-      "name": "I Am Not a Toy, I Am Not a Christmas Present (Hippo)"
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT, mod-removed/deleted not counted): r/memes #5 by score (2,546 upvotes). Post title 'What the hell is this timeline?'. Visually audited: Grim Reaper 'Was I a Good Boy?' webcomic template edited with the EA logo; Death avoids answering by saying 'We've had such great weather lately, don't you think?'. Clean webcomic template, no broadcast footage.",
+      "name": "EA & Grim Reaper ('Was I a Good Company?' / 'Great Weather Lately')"
     },
     {
       "rank": 6,
-      "id": "content-vs-content-screens-pun-me-irl",
-      "title": "'CONTENT' 'CONTENT'",
-      "image": "images/content-vs-content-screens-pun-me-irl.jpg",
+      "id": "poor-nicky-hilton-greedy-nanny-lobster-salad-pipe",
+      "title": "'POOR NICKY HILTON WITH ONLY $100M' VS. 'GREEDY NANNY WHO WANTS A LOBSTER SALAD'",
+      "image": "images/poor-nicky-hilton-greedy-nanny-lobster-salad-pipe.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ym401m/me_irl/",
-      "source_name": "Reddit r/me_irl /u/maowmao",
-      "credit": "posted by u/maowmao on r/me_irl",
+      "source_url": "https://www.reddit.com/r/memes/comments/1ymvfpc/greedy_nannies_are_whats_wrong_with_society/",
+      "source_name": "Reddit r/memes /u/Auhsoj753",
+      "credit": "posted by u/Auhsoj753 on r/memes",
       "also": [],
-      "first_seen": "2026-12-15",
+      "first_seen": "2026-12-16",
       "score": 44.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/me_irl #9 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/me_irl #9 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/me_irl #9 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/me_irl #9 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/me_irl #9 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~10:20 AM PT; was #7). Dec 17 9 AM PT light re-rank: r/me_irl #7 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/me_irl #7 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 2 AM PT light re-rank: r/me_irl #7 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,785 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 16 9 PM PT light re-rank: r/me_irl #16 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,560 upvotes per arctic-shift, read ~9:16 PM PT; was #15). Dec 16 2 PM PT light re-rank: r/me_irl #14 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,560 upvotes per arctic-shift, read ~2:20 PM PT; was #17). Dec 16 1 PM PT light re-rank: r/me_irl #17 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,019 upvotes per arctic-shift, read ~1:15 PM PT; was #16). Dec 16 7 AM PT light re-rank (new; not on the Dec 15 archive daily list): r/me_irl #12 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,019 upvotes per the arctic-shift Reddit archive API, read ~7:20 AM PT Dec 16). Post title 'me irl'. Image viewed: a two-panel black-and-white pen drawing. Top: a man staring at a TV, laptop and phone with dashed sight lines, labeled 'Content'. Bottom: the same man smiling calmly at nothing, labeled 'Content'. A pun on content (media) vs content (satisfied). Nothing unsafe; no broadcast footage. The Reddit poster is credited; the original artist isn't named in the post. Dec 16 8 AM PT light re-rank (arctic-shift read ~8:15 AM PT Dec 16, posts since Dec 14 4 PM PT, mod-removed and deleted not counted): r/me_irl #14 by score (1,019 upvotes; was #12). Dec 16 10 AM PT light re-rank (arctic-shift read ~10:20 AM PT Dec 16, posts since Dec 14 4 PM PT, mod-removed and deleted not counted): r/me_irl #15 by score (1,019 upvotes; was #14). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/me_irl #7 by score (1,785 upvotes per arctic-shift). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/me_irl #7 by score (1,785 upvotes per arctic-shift; unchanged).",
-      "name": "Content vs Content (Screens Pun)"
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/memes #10 by score (953 upvotes). Visually audited: Baysal 'Man Drinking From Pipe' editorial cartoon template sarcastically labeling the tiny drip figure 'Poor Nicky Hilton with a net worth of only $100 million' and the giant man guzzling the pipe 'The greedy nanny who wants a lobster salad'. Clean cartoon template, public figure, no broadcast footage.",
+      "name": "Poor Nicky Hilton vs. The Greedy Nanny (Man Drinking From Pipe)"
     },
     {
       "rank": 7,
-      "id": "walking-by-the-beer-aisle-after-two-days-without-a-brewski-werewolf",
-      "title": "'HOW IT LITERALLY FEELS WHEN I WALK BY THE BEER AISLE AFTER GOING TWO WHOLE DAYS WITHOUT AN ICE COLD BREWSKI'",
-      "image": "images/walking-by-the-beer-aisle-after-two-days-without-a-brewski-werewolf.jpg",
+      "id": "my-plans-for-the-next-year-wallet-bank-account-lenin",
+      "title": "'MY PLANS FOR THE NEXT YEAR' VS. 'MY WALLET AND THE BANK ACCOUNT'",
+      "image": "images/my-plans-for-the-next-year-wallet-bank-account-lenin.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ymsq7p/i_didnt_know_how_much_longer_i_can_take_fellas_i/",
-      "source_name": "Reddit r/dankmemes /u/Whodafisdatguy",
-      "credit": "posted by u/Whodafisdatguy on r/dankmemes",
+      "source_url": "https://www.reddit.com/r/me_irl/comments/1ymutuu/me_irl/",
+      "source_name": "Reddit r/me_irl /u/Proper-Suspect-",
+      "credit": "posted by u/Proper-Suspect- on r/me_irl",
       "also": [],
       "first_seen": "2026-12-16",
-      "score": 42.0,
+      "score": 44.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~10:20 AM PT; was #12). Dec 17 9 AM PT light re-rank: r/dankmemes #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/dankmemes #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 5 AM PT light re-rank: r/dankmemes #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~5:15 AM PT; was #10; a post not listed here passed it). Dec 17 2 AM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~2:20 AM PT; was #13). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/dankmemes #13 by score (127 upvotes per the arctic-shift Reddit archive API). Caption over a fantasy illustration of a man mid-transformation into a howling werewolf in a moonlit forest. Post title about almost buying non-alcoholic beer. A light joke about craving a beer; no one mocked; no broadcast footage. Image viewed, safe. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/dankmemes #12 by score (214 upvotes per arctic-shift; was #11).",
-      "name": "Walking by the Beer Aisle After Two Days Without a Brewski (Werewolf)"
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/me_irl #9 by score (61 upvotes). Visually audited: Vladimir Serov painting of Lenin addressing a crowd, labeled 'My plans for the next year' pointing down at the exhausted crowd labeled 'My wallet and the bank account'. Clean painting meme template, no broadcast footage.",
+      "name": "My Plans for the Next Year vs. My Wallet and Bank Account (Lenin Painting)"
     },
     {
       "rank": 8,
-      "id": "pov-when-you-show-up-on-time-to-the-family-function",
-      "title": "'POV: WHEN YOU SHOW UP ON TIME TO THE FAMILY FUNCTION': A SHORT CHORES SKIT",
-      "image": "images/pov-when-you-show-up-on-time-to-the-family-function.jpg",
+      "id": "crying-involves-17-muscles-fitness-is-a-lifestyle",
+      "title": "WHEN I HEAR CRYING INVOLVES 17 MUSCLES: 'FITNESS ISN'T JUST A HOBBY, IT'S A LIFESTYLE'",
+      "image": "images/crying-involves-17-muscles-fitness-is-a-lifestyle.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1yn553y/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Separate_Finance_183",
-      "credit": "posted by u/Separate_Finance_183 on r/me_irl",
+      "source_url": "https://www.reddit.com/r/memes/comments/1yn45qg/maybe_im_not_that_lazy/",
+      "source_name": "Reddit r/memes /u/MiguelSanchez90",
+      "credit": "posted by u/MiguelSanchez90 on r/memes",
       "also": [],
       "first_seen": "2026-12-17",
-      "score": 42.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,692 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,692 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,692 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,692 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank (new since the 9 AM run; posted 7:19 AM PT Dec 17; not on the Dec 16 archive list): r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,692 upvotes per the arctic-shift Reddit archive API, read ~10:20 AM PT Dec 17). Post title 'me_irl'. A 16-second video captioned 'POV: When you show up on time to the family function': a door opens, a woman at the stove turns, and a young man is put to work chopping peppers, sweeping, loading the dishwasher and using a leaf blower in the yard. A creator's own skit, not TV or film footage; nothing unsafe; no one mocked. The Reddit poster is credited; the original maker isn't documented. Safety-checked this run (frames viewed; the video was fetched). One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool.",
-      "name": "POV: When You Show Up on Time to the Family Function"
-    },
-    {
-      "rank": 9,
-      "id": "lining-up-10-minutes-before-supermarket-opens-frozen-eggo-waffles",
-      "title": "'HOW PEOPLE BE LINING UP A CRISP 10 MINUTES BEFORE A SUPERMARKET OPENS JUST TO BUY A BOX OF FROZEN EGGO WAFFLES THEN LEAVE.'",
-      "image": "images/lining-up-10-minutes-before-supermarket-opens-frozen-eggo-waffles.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ym8hx2/me_irl/",
-      "source_name": "Reddit r/me_irl /u/ALToices24",
-      "credit": "posted by u/ALToices24 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-16",
       "score": 40.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~10:20 AM PT; was #8). Dec 17 9 AM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 5 AM PT light re-rank: r/me_irl #8 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,608 upvotes per arctic-shift, read ~5:15 AM PT; was #12). Dec 17 2 AM PT light re-rank: r/me_irl #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (975 upvotes per arctic-shift, read ~2:20 AM PT; was #11). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/me_irl #11 by score (975 upvotes per the arctic-shift Reddit archive API). Caption over a photo of tents and a crowd-control barrier line outside a big-box electronics store, the kind of camp-out seen before launch sales. Post title 'Me_irl'. Exaggeration joke; no one identifiable is mocked. Image viewed, safe. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/me_irl #8 by score (1,608 upvotes per arctic-shift; unchanged).",
-      "name": "Lining Up Before the Supermarket Opens for Frozen Eggo Waffles"
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/memes #12 by score (551 upvotes). Post title 'Maybe I'm not that lazy'. Visually audited: classic Wii Fit Trainer 'fitness isn't just a hobby, it's a lifestyle' template captioned 'When I hear that crying involves 17 muscles:'. Clean, safe, no TV/movie broadcast footage.",
+      "name": "Crying Involves 17 Muscles ('Fitness Isn't Just a Hobby, It's a Lifestyle')"
     },
     {
-      "rank": 10,
-      "id": "mandatory-pocket-check-big-3-feel-something-missing-soldier-stare",
-      "title": "'WHEN YOU DO THE MANDATORY POCKET CHECK FOR THE BIG 3 AND FEEL SOMETHING MISSING'",
-      "image": "images/mandatory-pocket-check-big-3-feel-something-missing-soldier-stare.jpg",
+      "rank": 9,
+      "id": "epic-games-boardroom-use-ai-new-game",
+      "title": "GAME STUDIO BOARDROOM: 'LET'S USE AI' VS. 'MAKE A GAME EVERYONE LIKES'",
+      "image": "images/epic-games-boardroom-use-ai-new-game.jpg",
       "image_url": null,
       "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ym9893/me_irl/",
-      "source_name": "Reddit r/me_irl /u/K-Pixel",
-      "credit": "posted by u/K-Pixel on r/me_irl",
+      "source_url": "https://www.reddit.com/r/memes/comments/1yn1vrm/the_state_of_epic_games/",
+      "source_name": "Reddit r/memes /u/V4L1D_101",
+      "credit": "posted by u/V4L1D_101 on r/memes",
       "also": [],
-      "first_seen": "2026-12-16",
-      "score": 34.0,
+      "first_seen": "2026-12-17",
+      "score": 36.0,
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/me_irl #14 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/me_irl #14 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/me_irl #14 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/me_irl #14 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/me_irl #14 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~10:20 AM PT; was #11). Dec 17 9 AM PT light re-rank: r/me_irl #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~9:20 AM PT; was #10). Dec 17 7 AM PT light re-rank: r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 5 AM PT light re-rank: r/me_irl #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~5:15 AM PT; was #9). Dec 17 2 AM PT light re-rank: r/me_irl #9 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 16 2 PM PT light re-rank: r/me_irl #17 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~2:20 PM PT; was #16). Dec 16 1 PM PT light re-rank: r/me_irl #16 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per arctic-shift, read ~1:15 PM PT; was #15). Dec 16 11 AM PT light re-rank (new; not on the Dec 15 archive daily list or any earlier archive): r/me_irl #15 by score among posts since Dec 14 4 PM PT, mod-removed and deleted not counted (1,273 upvotes per the arctic-shift Reddit archive API, read ~11:20 AM PT Dec 16; was #21 with 523 at 10:20 AM PT). Post title 'me_irl'. Image viewed: a painting-style picture of a wide-eyed soldier in a helmet staring blankly, with smoke, ruins and a tank behind him, captioned 'When you do the mandatory pocket check for the big 3 and feel something missing'. Nothing unsafe; no broadcast footage. The Reddit poster is credited; the original maker isn't documented. Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/me_irl #9 by score (1,273 upvotes per arctic-shift). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/me_irl #10 by score (1,273 upvotes per arctic-shift; unchanged).",
-      "name": "Mandatory Pocket Check for the Big 3 (Soldier Stare)"
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/memes #14 by score (321 upvotes). Post title 'The state of Epic Games'. Visually audited: Hejibits 'Boardroom Meeting Suggestion' webcomic template where two employees suggest using AI and announcing AI support while the third suggests not using AI and making a game everyone likes before being thrown out the window. Clean webcomic template, no broadcast footage.",
+      "name": "The State of Epic Games ('Let's Use AI' Boardroom Meeting)"
+    },
+    {
+      "rank": 10,
+      "id": "an-aa-meeting-batteries-circle-pun",
+      "title": "AN 'AA' MEETING: SIXTEEN AA BATTERIES STANDING IN A CIRCLE",
+      "image": "images/an-aa-meeting-batteries-circle-pun.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.reddit.com/r/memes/comments/1yn3lc5/an_aa_meeting/",
+      "source_name": "Reddit r/memes /u/TSQUARE2018",
+      "credit": "posted by u/TSQUARE2018 on r/memes",
+      "also": [],
+      "first_seen": "2026-12-17",
+      "score": 18.0,
+      "sources": [
+        "Reddit"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/memes #23 by score (86 upvotes). Post title 'an \"AA\" Meeting!'. Visually audited: photo of 16 assorted AA batteries standing upright in a circle on a tiled floor. Clean visual pun, no broadcast footage.",
+      "name": "An 'AA' Meeting (AA Batteries in a Circle)"
     }
   ],
   "weekly": [
@@ -255,6 +279,62 @@
     },
     {
       "rank": 3,
+      "id": "evil-gotham-chess-bot",
+      "title": "EVIL GOTHAM CHESS: FRIENDLY CHESS.COM BOT TURNS DARK MID-GAME",
+      "image": "images/evil-gotham-chess-bot.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.tiktok.com/@lenny.de4/video/7714734784429247783",
+      "source_name": "TikTok @lenny.de4",
+      "credit": "Original video by @lenny.de4 on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/evil-gotham-chess"
+        },
+        {
+          "label": "TikTok 4.7M",
+          "url": "https://www.tiktok.com/@poopmaster333717/video/7716837296292613397"
+        }
+      ],
+      "first_seen": "2026-12-02",
+      "score": 70.7,
+      "sources": [
+        "X",
+        "TikTok",
+        "Reddit",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): multi-creator format verified across TikTok (4.7M views @poopmaster333717, 1.2M @digginginit, 709K original @lenny.de4), 12 distinct X accounts posting own media Dec 15-17, r/Chesscom, and KYM. Visually audited clean Chess.com bot still (images/evil-gotham-chess-bot.jpg).",
+      "name": "Evil Gotham Chess (Evil Levy)"
+    },
+    {
+      "rank": 4,
+      "id": "randy-dance-animation-meme",
+      "title": "'RANDY DANCE' ANIMATION TREND: ARTISTS REDO THE DANCE WITH THEIR OWN CHARACTERS",
+      "image": "images/randy-dance-animation-meme.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Eben__flo/status/2132972877414834458",
+      "source_name": "X @Eben__flo",
+      "credit": "Animation by @Eben__flo on X (song by SumiiTheSomething on YouTube)",
+      "also": [
+        {
+          "label": "YouTube original",
+          "url": "https://www.youtube.com/watch?v=2mfDf195lq4"
+        }
+      ],
+      "first_seen": "2026-11-25",
+      "score": 68.4,
+      "sources": [
+        "X",
+        "YouTube"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): rising X animation format (1.83x, 11 distinct X animators Dec 15-17) + YouTube remixes (369K original, 383K extended). Visually audited clean hand-drawn animation still by @Eben__flo (images/randy-dance-animation-meme.jpg); no TV footage.",
+      "name": "Randy Dance (animation meme)"
+    },
+    {
+      "rank": 5,
       "id": "everyone-knows-this-feeling-legs-gone-numb-after-the-toilet",
       "title": "'EVERYONE KNOWS THIS FEELING': CLIP OF A MAN WOBBLING ON LEGS THAT WENT NUMB ON THE TOILET",
       "image": "images/everyone-knows-this-feeling-legs-gone-numb-after-the-toilet.jpg",
@@ -286,7 +366,32 @@
       "name": "Everyone Knows This Feeling (Legs Gone Numb After the Toilet)"
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "id": "jimmy-neutron-wassup-dance",
+      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
+      "image": "images/jimmy-neutron-wassup-dance.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
+      "source_name": "TikTok @reqdeca",
+      "credit": "AI video by @reqdeca on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "score": 64.8,
+      "sources": [
+        "TikTok",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage.",
+      "name": "Jimmy Neutron \"Wassup\" Dance"
+    },
+    {
+      "rank": 7,
       "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
       "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
       "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
@@ -314,7 +419,7 @@
       "name": "Can We Stop Dueting Videos (TikTok Duet Chain)"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -329,11 +434,11 @@
       "sources": [
         "Reddit"
       ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~10:20 AM PT; unchanged). Dec 17 9 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 3 AM PT light re-rank: r/memes #2 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~3:20 AM PT; unchanged count, was #1; an already-skipped post passed it). Dec 17 2 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 15 9 PM PT light re-rank (new on the daily list this run; posted December 15, 2026 (6:12 PM PT); not on the Dec 14 archive list or any Dec 14 daily list): r/memes #11 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per the arctic-shift Reddit archive API, read ~9:14 PM PT Dec 15; it was not in the top 100 at the 8 PM read). Post title 'It is over'. Image (viewed this run): the graveside peace-sign photo template. A screenshot of a review-site card for Avengers: Doomsday ('In Theaters Dec 18', 51% critic score, 99 reviews) covers the headstone, labeled 'Superhero films', and the smiling man crouching beside the grave flashing a peace sign is labeled 'Audiences'. Long-running set-photo template, not broadcast footage; nothing unsafe; no one mocked. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 15 10 PM PT light re-rank: r/memes #12 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per arctic-shift, read ~10:16 PM PT Dec 15). Dec 16 12 AM PT: off daily at the day rollover (was on the Dec 15 daily list or window; weekly/monthly kept). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/memes #1 by score (20,412 upvotes per arctic-shift) (it was on the Dec 15 daily list, not on Dec 16's). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/memes #1 by score (21,803 upvotes per arctic-shift; was #2).",
+      "notes": "Dec 17 2 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~10:20 AM PT; unchanged). Dec 17 9 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 3 AM PT light re-rank: r/memes #2 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~3:20 AM PT; unchanged count, was #1; an already-skipped post passed it). Dec 17 2 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 15 9 PM PT light re-rank (new on the daily list this run; posted December 15, 2026 (6:12 PM PT); not on the Dec 14 archive list or any Dec 14 daily list): r/memes #11 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per the arctic-shift Reddit archive API, read ~9:14 PM PT Dec 15; it was not in the top 100 at the 8 PM read). Post title 'It is over'. Image (viewed this run): the graveside peace-sign photo template. A screenshot of a review-site card for Avengers: Doomsday ('In Theaters Dec 18', 51% critic score, 99 reviews) covers the headstone, labeled 'Superhero films', and the smiling man crouching beside the grave flashing a peace sign is labeled 'Audiences'. Long-running set-photo template, not broadcast footage; nothing unsafe; no one mocked. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 15 10 PM PT light re-rank: r/memes #12 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per arctic-shift, read ~10:16 PM PT Dec 15). Dec 16 12 AM PT: off daily at the day rollover (was on the Dec 15 daily list or window; weekly/monthly kept). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/memes #1 by score (20,412 upvotes per arctic-shift) (it was on the Dec 15 daily list, not on Dec 16's). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/memes #1 by score (21,803 upvotes per arctic-shift; was #2). Dec 18 12 AM PT: off daily at the day rollover (was on Dec 17 daily list/window; weekly/monthly kept).",
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "id": "villain-or-good-guy-ea-iron-man-no-microtransactions",
       "title": "'YOU EITHER DIE A VILLAIN, OR YOU LIVE LONG ENOUGH TO SEE YOURSELF BECOME THE GOOD GUY': A CARTOON DAD DOUBLE-TAKES AT EA'S IRON MAN GAME",
       "image": "images/villain-or-good-guy-ea-iron-man-no-microtransactions.jpg",
@@ -352,7 +457,7 @@
       "name": "You Either Die a Villain, or Live Long Enough to Become the Good Guy (EA Iron Man)"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "id": "me-at-work-for-the-rest-of-december",
       "title": "'ME AT WORK FOR THE REST OF DECEMBER': CLIP OF CONSTRUCTION WORKERS DANCING ON SITE",
       "image": "images/me-at-work-for-the-rest-of-december.jpg",
@@ -378,80 +483,6 @@
       ],
       "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 25-second clip of three construction workers in hats dancing and goofing around beside piles of bricks and rubble under a black tarp, posted by @_Bongekile_ (Bongekile Mthembu) on X Dec 7 7:32 PM PT captioned 'Me at work for the rest of December' (X API ~6:15 AM PT Dec 8: 437,639 views, 12,197 likes, 256 quotes). X News story 2130244547972075715 ties it to South Africa's relaxed 'Dezemba' holiday mood. Credited as the poster; who filmed it is not documented. Frames viewed: the workers dance for the camera, fully clothed, no injury, not footage from TV or film. X counts for '\"for the rest of december\"' with media were flat (26 vs 27 posts, last 24h vs previous 24h), so this is one popular post rather than a format. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
       "name": "Me at Work for the Rest of December"
-    },
-    {
-      "rank": 8,
-      "id": "unemployed-mfs-as-soon-as-they-wake-up",
-      "title": "'UNEMPLOYED MFS AS SOON AS THEY WAKE UP': A PICTURE OF GTA'S CJ SCROLLING X IN BED BECOMES A FILL-IN-THE-BLANK CAPTION",
-      "image": "images/unemployed-mfs-as-soon-as-they-wake-up.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/YashViratstan/status/2130135532915339369",
-      "source_name": "X / @YashViratstan",
-      "credit": "posted by @YashViratstan on X",
-      "also": [
-        {
-          "name": "X / @YashViratstan (411.6K views)",
-          "url": "https://x.com/YashViratstan/status/2130135532915339369"
-        },
-        {
-          "name": "X / @ayanaya77 ('Employed MFs' variant)",
-          "url": "https://x.com/ayanaya77/status/2130165070982533295"
-        },
-        {
-          "name": "X / @OGBentic1 ('Single MFs' variant)",
-          "url": "https://x.com/OGBentic1/status/2130209259119903132"
-        },
-        {
-          "name": "X News (Unemployed MFs Meme Captures Morning Scroll Routine)",
-          "url": "https://x.com/i/trending/2130227724849463761"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 61.1,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 8 6 AM PT main refresh: added to the daily list from the Dec 8 fresh pool (ready item, explainer page already live). Picture of CJ (Grand Theft Auto: San Andreas, a video-game render) lying in bed under a plaid blanket staring at a phone with the X logo, captioned 'Unemployed MFs as soon as they wake up'. @YashViratstan (Hazel) posted it Dec 7 7:01 PM PT; X API ~6:15 AM PT Dec 8: 411,621 views, 29,400 likes, 244 quotes. Others reused the picture and swapped the first word ('Employed', 'Single', 'Crypto'); X counts for the caption with media, last 24h vs previous 24h (14Z Dec 6-14Z Dec 8): 19 vs 0. X News story 2130227724849463761 (updated 4:38 AM PT Dec 8). Credited as the poster; the picture's maker is not confirmed. Image viewed, safe (no real people). Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
-      "name": "Unemployed MFs As Soon As They Wake Up"
-    },
-    {
-      "rank": 9,
-      "id": "forgot-to-pay-windshield-subscription-2050",
-      "title": "'POV: IT'S 2050 AND YOU FORGOT TO PAY THE WINDSHIELD SUBSCRIPTION': A SKIT ABOUT SUBSCRIPTION EVERYTHING",
-      "image": "images/forgot-to-pay-windshield-subscription-2050.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/",
-      "source_name": "Reddit r/me_irl /u/avamich11",
-      "credit": "posted by u/avamich11 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-11-30",
-      "score": 60.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (35,740 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a young man driving a car under the caption 'POV: it's 2050 and you forgot to pay the windshield subscription', a joke about car features sold as subscriptions. He is driving a car himself and appears in his own skit; he is not being mocked. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/me_irl #1 by the same method (35,740 upvotes per arctic-shift, read ~2:15 AM PT Dec 1). Dec 1 ~3:20 AM PT light recheck: same subreddit rank and upvotes per arctic-shift (read ~3:20 AM PT Dec 1). Dec 1 ~4:15 AM PT light recheck: same subreddit rank per arctic-shift (read ~4:15 AM PT Dec 1). Dec 1 ~6:25 AM PT main refresh: r/me_irl #1 by score among posts since Nov 29 4 PM PT, now also leaving out posts the arctic-shift archive marks as moderator-removed or deleted later (41,569 upvotes per arctic-shift, read ~6:25 AM PT Dec 1). Dec 1 ~8:25 AM PT light recheck: same subreddit rank (r/me_irl #1, 41,569 upvotes per arctic-shift, read ~8:23 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~9:25 AM PT light recheck: same subreddit rank (r/me_irl #1, 41,569 upvotes per arctic-shift, read ~9:21 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~10:20 AM PT light recheck: same subreddit rank (r/me_irl #1, 41,569 upvotes per arctic-shift, read ~10:16 AM PT Dec 1; not mod-removed or deleted). Dec 2 ~12:20 AM PT midnight rebuild: off the daily list (no repeats from the Dec 1 daily); stays weekly/monthly.",
-      "name": "POV: You Forgot to Pay the Windshield Subscription"
-    },
-    {
-      "rank": 10,
-      "id": "middle-of-an-argument-giant-boot-car",
-      "title": "MID-ARGUMENT IN THE CAR, A GIANT BOOT ON WHEELS DRIVES PAST: THE STUFF YOU SEE WHEN YOU'RE IN THE MIDDLE OF AN ARGUMENT",
-      "image": "images/middle-of-an-argument-giant-boot-car.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ya3tqc/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Separate_Finance_183",
-      "credit": "posted by u/Separate_Finance_183 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-01",
-      "score": 60.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 8 PM PT light recheck: r/me_irl #3 by score among posts since Nov 29 4 PM PT, mod-removed or deleted posts not counted (14,580 upvotes per the arctic-shift Reddit archive API after its second retrieval of the post, read ~8:15 PM PT Dec 1; not mod-removed, not marked over-18). Earlier runs did not see it near the top because the archive had not re-scored it yet (the 7 PM sweep's Reddit feed still showed 6,743). Posted 5:52 AM PT Dec 1 with the title 'me_irl'; not in the Nov 30 daily archive, so not a repeat. 12-second video (frames viewed; the video was fetched): a woman sits with arms crossed in the passenger seat while a man drives, both silent mid-argument, then the camera turns to a giant boot-shaped vehicle on the highway. The caption reads 'the type of [profanity] you see when you're in the middle of an arguement'; the caption has one profanity, so the headline describes it rather than quoting it. Two adults in their own video; nobody is mocked; nothing sexual; no TV or movie footage. Safety-checked this run. One-off Reddit post with no independent copies, so it is on the site daily on its Reddit rank but not in the social pool. The Reddit poster is credited; the original video maker isn't documented. Dec 2 ~12:20 AM PT midnight rebuild: off the daily list (no repeats from the Dec 1 daily); stays weekly/monthly. Dec 2 1 PM PT light recheck: r/me_irl #1, 17,550 upvotes per arctic-shift (read ~1:20 PM PT Dec 2; not mod-removed or deleted); r/me_irl #1; was on the Dec 1 daily, so weekly/monthly only.",
-      "name": "Middle of an Argument, a Giant Boot Car Drives By"
     }
   ],
   "monthly": [
@@ -493,6 +524,62 @@
     },
     {
       "rank": 2,
+      "id": "evil-gotham-chess-bot",
+      "title": "EVIL GOTHAM CHESS: FRIENDLY CHESS.COM BOT TURNS DARK MID-GAME",
+      "image": "images/evil-gotham-chess-bot.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.tiktok.com/@lenny.de4/video/7714734784429247783",
+      "source_name": "TikTok @lenny.de4",
+      "credit": "Original video by @lenny.de4 on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/evil-gotham-chess"
+        },
+        {
+          "label": "TikTok 4.7M",
+          "url": "https://www.tiktok.com/@poopmaster333717/video/7716837296292613397"
+        }
+      ],
+      "first_seen": "2026-12-02",
+      "score": 70.7,
+      "sources": [
+        "X",
+        "TikTok",
+        "Reddit",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): multi-creator format verified across TikTok (4.7M views @poopmaster333717, 1.2M @digginginit, 709K original @lenny.de4), 12 distinct X accounts posting own media Dec 15-17, r/Chesscom, and KYM. Visually audited clean Chess.com bot still (images/evil-gotham-chess-bot.jpg).",
+      "name": "Evil Gotham Chess (Evil Levy)"
+    },
+    {
+      "rank": 3,
+      "id": "randy-dance-animation-meme",
+      "title": "'RANDY DANCE' ANIMATION TREND: ARTISTS REDO THE DANCE WITH THEIR OWN CHARACTERS",
+      "image": "images/randy-dance-animation-meme.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Eben__flo/status/2132972877414834458",
+      "source_name": "X @Eben__flo",
+      "credit": "Animation by @Eben__flo on X (song by SumiiTheSomething on YouTube)",
+      "also": [
+        {
+          "label": "YouTube original",
+          "url": "https://www.youtube.com/watch?v=2mfDf195lq4"
+        }
+      ],
+      "first_seen": "2026-11-25",
+      "score": 68.4,
+      "sources": [
+        "X",
+        "YouTube"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): rising X animation format (1.83x, 11 distinct X animators Dec 15-17) + YouTube remixes (369K original, 383K extended). Visually audited clean hand-drawn animation still by @Eben__flo (images/randy-dance-animation-meme.jpg); no TV footage.",
+      "name": "Randy Dance (animation meme)"
+    },
+    {
+      "rank": 4,
       "id": "everyone-knows-this-feeling-legs-gone-numb-after-the-toilet",
       "title": "'EVERYONE KNOWS THIS FEELING': CLIP OF A MAN WOBBLING ON LEGS THAT WENT NUMB ON THE TOILET",
       "image": "images/everyone-knows-this-feeling-legs-gone-numb-after-the-toilet.jpg",
@@ -524,7 +611,32 @@
       "name": "Everyone Knows This Feeling (Legs Gone Numb After the Toilet)"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "id": "jimmy-neutron-wassup-dance",
+      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
+      "image": "images/jimmy-neutron-wassup-dance.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
+      "source_name": "TikTok @reqdeca",
+      "credit": "AI video by @reqdeca on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "score": 64.8,
+      "sources": [
+        "TikTok",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage.",
+      "name": "Jimmy Neutron \"Wassup\" Dance"
+    },
+    {
+      "rank": 6,
       "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
       "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
       "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
@@ -552,7 +664,7 @@
       "name": "Can We Stop Dueting Videos (TikTok Duet Chain)"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -571,7 +683,7 @@
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "id": "villain-or-good-guy-ea-iron-man-no-microtransactions",
       "title": "'YOU EITHER DIE A VILLAIN, OR YOU LIVE LONG ENOUGH TO SEE YOURSELF BECOME THE GOOD GUY': A CARTOON DAD DOUBLE-TAKES AT EA'S IRON MAN GAME",
       "image": "images/villain-or-good-guy-ea-iron-man-no-microtransactions.jpg",
@@ -590,7 +702,7 @@
       "name": "You Either Die a Villain, or Live Long Enough to Become the Good Guy (EA Iron Man)"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "id": "me-at-work-for-the-rest-of-december",
       "title": "'ME AT WORK FOR THE REST OF DECEMBER': CLIP OF CONSTRUCTION WORKERS DANCING ON SITE",
       "image": "images/me-at-work-for-the-rest-of-december.jpg",
@@ -618,7 +730,7 @@
       "name": "Me at Work for the Rest of December"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "id": "unemployed-mfs-as-soon-as-they-wake-up",
       "title": "'UNEMPLOYED MFS AS SOON AS THEY WAKE UP': A PICTURE OF GTA'S CJ SCROLLING X IN BED BECOMES A FILL-IN-THE-BLANK CAPTION",
       "image": "images/unemployed-mfs-as-soon-as-they-wake-up.jpg",
@@ -652,63 +764,6 @@
       ],
       "notes": "Dec 8 6 AM PT main refresh: added to the daily list from the Dec 8 fresh pool (ready item, explainer page already live). Picture of CJ (Grand Theft Auto: San Andreas, a video-game render) lying in bed under a plaid blanket staring at a phone with the X logo, captioned 'Unemployed MFs as soon as they wake up'. @YashViratstan (Hazel) posted it Dec 7 7:01 PM PT; X API ~6:15 AM PT Dec 8: 411,621 views, 29,400 likes, 244 quotes. Others reused the picture and swapped the first word ('Employed', 'Single', 'Crypto'); X counts for the caption with media, last 24h vs previous 24h (14Z Dec 6-14Z Dec 8): 19 vs 0. X News story 2130227724849463761 (updated 4:38 AM PT Dec 8). Credited as the poster; the picture's maker is not confirmed. Image viewed, safe (no real people). Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
       "name": "Unemployed MFs As Soon As They Wake Up"
-    },
-    {
-      "rank": 8,
-      "id": "forgot-to-pay-windshield-subscription-2050",
-      "title": "'POV: IT'S 2050 AND YOU FORGOT TO PAY THE WINDSHIELD SUBSCRIPTION': A SKIT ABOUT SUBSCRIPTION EVERYTHING",
-      "image": "images/forgot-to-pay-windshield-subscription-2050.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1y97fgp/me_irl/",
-      "source_name": "Reddit r/me_irl /u/avamich11",
-      "credit": "posted by u/avamich11 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-11-30",
-      "score": 60.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 ~12:20 AM PT midnight rebuild (no repeats from Nov 30 daily): r/me_irl #1 by score among posts since Nov 29 4 PM PT, mod-removed (Rule 6 flair) and deleted posts not counted (35,740 upvotes per the arctic-shift Reddit archive API, read ~12:20 AM PT Dec 1). Post title 'me_irl'. Video skit (Reddit's video preview frame viewed; the video itself could not be fetched from this box): a young man driving a car under the caption 'POV: it's 2050 and you forgot to pay the windshield subscription', a joke about car features sold as subscriptions. He is driving a car himself and appears in his own skit; he is not being mocked. The Reddit poster is credited; the original video maker isn't documented. Safety-checked this run (image viewed). Dec 1 ~2:20 AM PT light recheck: r/me_irl #1 by the same method (35,740 upvotes per arctic-shift, read ~2:15 AM PT Dec 1). Dec 1 ~3:20 AM PT light recheck: same subreddit rank and upvotes per arctic-shift (read ~3:20 AM PT Dec 1). Dec 1 ~4:15 AM PT light recheck: same subreddit rank per arctic-shift (read ~4:15 AM PT Dec 1). Dec 1 ~6:25 AM PT main refresh: r/me_irl #1 by score among posts since Nov 29 4 PM PT, now also leaving out posts the arctic-shift archive marks as moderator-removed or deleted later (41,569 upvotes per arctic-shift, read ~6:25 AM PT Dec 1). Dec 1 ~8:25 AM PT light recheck: same subreddit rank (r/me_irl #1, 41,569 upvotes per arctic-shift, read ~8:23 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~9:25 AM PT light recheck: same subreddit rank (r/me_irl #1, 41,569 upvotes per arctic-shift, read ~9:21 AM PT Dec 1; not mod-removed or deleted). Dec 1 ~10:20 AM PT light recheck: same subreddit rank (r/me_irl #1, 41,569 upvotes per arctic-shift, read ~10:16 AM PT Dec 1; not mod-removed or deleted). Dec 2 ~12:20 AM PT midnight rebuild: off the daily list (no repeats from the Dec 1 daily); stays weekly/monthly.",
-      "name": "POV: You Forgot to Pay the Windshield Subscription"
-    },
-    {
-      "rank": 9,
-      "id": "middle-of-an-argument-giant-boot-car",
-      "title": "MID-ARGUMENT IN THE CAR, A GIANT BOOT ON WHEELS DRIVES PAST: THE STUFF YOU SEE WHEN YOU'RE IN THE MIDDLE OF AN ARGUMENT",
-      "image": "images/middle-of-an-argument-giant-boot-car.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/me_irl/comments/1ya3tqc/me_irl/",
-      "source_name": "Reddit r/me_irl /u/Separate_Finance_183",
-      "credit": "posted by u/Separate_Finance_183 on r/me_irl",
-      "also": [],
-      "first_seen": "2026-12-01",
-      "score": 60.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 1 8 PM PT light recheck: r/me_irl #3 by score among posts since Nov 29 4 PM PT, mod-removed or deleted posts not counted (14,580 upvotes per the arctic-shift Reddit archive API after its second retrieval of the post, read ~8:15 PM PT Dec 1; not mod-removed, not marked over-18). Earlier runs did not see it near the top because the archive had not re-scored it yet (the 7 PM sweep's Reddit feed still showed 6,743). Posted 5:52 AM PT Dec 1 with the title 'me_irl'; not in the Nov 30 daily archive, so not a repeat. 12-second video (frames viewed; the video was fetched): a woman sits with arms crossed in the passenger seat while a man drives, both silent mid-argument, then the camera turns to a giant boot-shaped vehicle on the highway. The caption reads 'the type of [profanity] you see when you're in the middle of an arguement'; the caption has one profanity, so the headline describes it rather than quoting it. Two adults in their own video; nobody is mocked; nothing sexual; no TV or movie footage. Safety-checked this run. One-off Reddit post with no independent copies, so it is on the site daily on its Reddit rank but not in the social pool. The Reddit poster is credited; the original video maker isn't documented. Dec 2 ~12:20 AM PT midnight rebuild: off the daily list (no repeats from the Dec 1 daily); stays weekly/monthly. Dec 2 1 PM PT light recheck: r/me_irl #1, 17,550 upvotes per arctic-shift (read ~1:20 PM PT Dec 2; not mod-removed or deleted); r/me_irl #1; was on the Dec 1 daily, so weekly/monthly only.",
-      "name": "Middle of an Argument, a Giant Boot Car Drives By"
-    },
-    {
-      "rank": 10,
-      "id": "girl-gets-sleepy-bedtime-for-both-yall-spongebob-fish",
-      "title": "'WHEN YOUR GIRL GET SLEEPY AND SHE THINK IT'S BEDTIME FOR BOTH YALL': A SPONGEBOB FISH SLINKS OFF WITH A GAME CONTROLLER",
-      "image": "images/girl-gets-sleepy-bedtime-for-both-yall-spongebob-fish.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1ybad4w/ts_is_for_real/",
-      "source_name": "Reddit r/memes /u/Appropriate-Elk-3796",
-      "credit": "posted by u/Appropriate-Elk-3796 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-02",
-      "score": 60.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 2 7 PM PT light recheck (not in the Dec 1 daily): r/memes #2 by score among posts since Dec 1 UTC, mod-removed and deleted posts not counted (14,070 upvotes per the arctic-shift Reddit archive API, read ~7:15 PM PT Dec 2; not mod-removed or deleted; was 5,271 at the 4 PM PT read, #11). Post title 'ts is for real !!'. Still image (i.redd.it jpeg, viewed this run): caption 'when your girl get sleepy and she think it's bedtime for both yall' over a SpongeBob SquarePants background fish with a sly sideways look, holding a game controller down at his side. The joke: he plans to stay up gaming. Safety-checked this run (image viewed): no sexual content, no real person. Not broadcast footage (cartoon still). The Reddit poster is credited; the original maker isn't documented. Dec 2 8 PM PT light recheck: r/memes #2, 14,070 upvotes per arctic-shift (read ~8:25 PM PT Dec 2; not mod-removed or deleted); same subreddit rank (60 pts). Dec 2 9 PM PT light recheck: r/memes #2, 14,070 upvotes per arctic-shift (read ~9:20 PM PT Dec 2; not mod-removed or deleted); same subreddit rank. Dec 2 10 PM PT light recheck: r/memes #2, 14,070 upvotes per arctic-shift (read ~10:20 PM PT Dec 2; no newer post passed it); same subreddit rank. Dec 3 ~12:25 AM PT midnight rebuild: off the daily list (no repeats from the Dec 2 daily); stays weekly/monthly.",
-      "name": "When Your Girl Gets Sleepy and Thinks It's Bedtime for Both of Y'all"
     }
   ]
 }

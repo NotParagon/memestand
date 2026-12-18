@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://memestand.com/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://memestand.com/top-memes-today/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://memestand.com/trending-memes-this-week/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://memestand.com/best-memes-this-month/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-<url><loc>https://memestand.com/archive/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://memestand.com/top-memes-today/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://memestand.com/trending-memes-this-week/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://memestand.com/best-memes-this-month/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+<url><loc>https://memestand.com/archive/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/about.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 <url><loc>https://memestand.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.1</priority></url>
 <url><loc>https://memestand.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.1</priority></url>
 <url><loc>https://memestand.com/dmca.html</loc><changefreq>yearly</changefreq><priority>0.1</priority></url>
+<url><loc>https://memestand.com/archive/2026-12-18.html</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-12-17.html</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-12-16.html</loc><lastmod>2026-12-16T23:24:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-12-15.html</loc><lastmod>2026-12-15T23:15:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
@@ -56,10 +57,10 @@
 <url><loc>https://memestand.com/archive/2026-11-03.html</loc><lastmod>2026-11-03T06:21:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-11-02.html</loc><lastmod>2026-11-02T06:09:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
 <url><loc>https://memestand.com/archive/2026-11-01.html</loc><lastmod>2026-11-01T15:56:00-08:00</lastmod><changefreq>never</changefreq><priority>0.5</priority></url>
-<url><loc>https://memestand.com/memes/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://memestand.com/meme-index/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-<url><loc>https://memestand.com/embed/</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-<url><loc>https://memestand.com/embed/top5.html</loc><lastmod>2026-12-17T23:21:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
+<url><loc>https://memestand.com/memes/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://memestand.com/meme-index/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+<url><loc>https://memestand.com/embed/</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+<url><loc>https://memestand.com/embed/top5.html</loc><lastmod>2026-12-18T00:23:00-08:00</lastmod><changefreq>daily</changefreq><priority>0.3</priority></url>
 <url><loc>https://memestand.com/meme/1-year-wrapped-vs-10-and-a-half-month-wrapped-drake-spotify/</loc><lastmod>2026-12-14T06:35:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/2016-this-is-literally-the-worst-year-ever-clown-makeup-2026/</loc><lastmod>2026-12-15T00:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/2019-will-be-my-year-2026-will-be-my-year-i-dont-give-a-shit-anymore/</loc><lastmod>2026-12-14T00:25:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -85,6 +86,7 @@
 <url><loc>https://memestand.com/meme/amazon-only-3-left-in-stock-warehouse/</loc><lastmod>2026-12-04T00:18:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/election-squid-hope/</loc><lastmod>2026-11-07T22:51:54-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/amo-meu-curso-i-love-my-course/</loc><lastmod>2026-11-22T01:00:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/an-aa-meeting-batteries-circle-pun/</loc><lastmod>2026-12-18T00:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/unsupervised-toddler-pitbull-named-cupcake/</loc><lastmod>2026-12-02T00:24:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/anakin-skywalker-gen-z-male-rage/</loc><lastmod>2026-11-07T22:51:54-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/chicken-change-to-person-o/</loc><lastmod>2026-12-16T11:35:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -159,6 +161,7 @@
 <url><loc>https://memestand.com/meme/stop-spamming-it-fahhh-voiceline/</loc><lastmod>2026-11-30T00:40:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/criticize-rich-person-their-fans/</loc><lastmod>2026-12-01T00:40:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/critics-watching-doomsday-crying-manga-panel/</loc><lastmod>2026-12-16T02:20:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/crying-involves-17-muscles-fitness-is-a-lifestyle/</loc><lastmod>2026-12-18T00:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/dad-forced-to-watch-semis-pass-at-rest-stop-me-irl/</loc><lastmod>2026-12-15T09:25:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/dad-typing-thumbs-up/</loc><lastmod>2026-11-17T08:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/dad-im-an-avenger-why-cant-you-be-a-doctor-like-him/</loc><lastmod>2026-12-02T06:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -178,6 +181,7 @@
 <url><loc>https://memestand.com/meme/dont-flirt-with-me/</loc><lastmod>2026-11-12T06:25:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/driving-at-night-in-2010-vs-driving-at-night-in-2026/</loc><lastmod>2026-12-11T00:20:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/dropped-truck-in-gta-6/</loc><lastmod>2026-11-22T01:00:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/ea-grim-reaper-was-i-a-good-company-weather/</loc><lastmod>2026-12-18T00:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/ela-esperando-pra-me-beijar-talking-about-my-hyperfixation/</loc><lastmod>2026-11-29T00:35:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/election-text-spam/</loc><lastmod>2026-11-07T22:51:54-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/electricity-bill-divine-light/</loc><lastmod>2026-11-20T01:05:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -372,6 +376,7 @@
 <url><loc>https://memestand.com/meme/my-job-shakes-hands-with-ai-not-what-i-studied-in-college/</loc><lastmod>2026-12-04T07:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-moon-my-meow-cat/</loc><lastmod>2026-11-30T11:32:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/my-new-girlfriend-10-year-old-bag-of-computer-cables-dock-kick/</loc><lastmod>2026-12-15T00:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/my-plans-for-the-next-year-wallet-bank-account-lenin/</loc><lastmod>2026-12-18T00:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/needed-a-kiss-today/</loc><lastmod>2026-11-14T06:25:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/never-forget-who-was-there-for-you-at-your-lowest-nobody/</loc><lastmod>2026-12-12T00:40:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/never-opened-work-email-phishing/</loc><lastmod>2026-11-17T08:30:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -412,6 +417,7 @@
 <url><loc>https://memestand.com/meme/players-dressing-jason-vs-players-dressing-lucia-in-gta-vi/</loc><lastmod>2026-12-09T09:20:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/pleccative-numbers/</loc><lastmod>2026-12-07T11:32:32-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/poor-cat-innocent-me/</loc><lastmod>2026-11-23T00:08:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/poor-nicky-hilton-greedy-nanny-lobster-salad-pipe/</loc><lastmod>2026-12-18T00:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/pord-the-third-temperature/</loc><lastmod>2026-11-27T01:10:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/portal-dog-shiba-meets-caterpillar/</loc><lastmod>2026-11-21T07:10:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/potatoes-walrus/</loc><lastmod>2026-11-07T22:51:54-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -503,6 +509,7 @@
 <url><loc>https://memestand.com/meme/the-poor-billionaires-vs-the-evil-working-class/</loc><lastmod>2026-12-09T00:45:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/riemann-hypothesis-do-you-know-what-it-is/</loc><lastmod>2026-11-21T01:05:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/the-sentence-in-my-mind-vs-when-i-try-to-say-it-out-loud-cat-cake/</loc><lastmod>2026-12-15T11:25:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+<url><loc>https://memestand.com/meme/epic-games-boardroom-use-ai-new-game/</loc><lastmod>2026-12-18T00:22:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/them-show-me-how-to-fish-today/</loc><lastmod>2026-11-20T01:05:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/then-pray-alone/</loc><lastmod>2026-11-30T11:32:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
 <url><loc>https://memestand.com/meme/therapist-how-are-you-im-fine-and-you-so-im-not-fine/</loc><lastmod>2026-12-10T11:20:00-08:00</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
