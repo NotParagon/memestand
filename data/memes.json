@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:21-08:00",
+  "updated": "2026-12-18T06:24-08:00",
   "daily": [
     {
       "rank": 1,
@@ -84,6 +84,34 @@
     },
     {
       "rank": 4,
+      "id": "my-eyes-when-heart-eyes-cat",
+      "title": "'MY EYES WHEN I SEE ___' HEART-PUPIL CAT CLIP",
+      "image": "images/my-eyes-when-heart-eyes-cat.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Unavailablee404/status/2132552463869710398",
+      "source_name": "X @Unavailablee404",
+      "credit": "Clip by @Unavailablee404 on X",
+      "also": [
+        {
+          "label": "X @praiseyie",
+          "url": "https://x.com/praiseyie/status/2133892525681451315"
+        },
+        {
+          "label": "X @taegi_titinha",
+          "url": "https://x.com/taegi_titinha/status/2133290565844545666"
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "score": 62.3,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 18 6 AM PT main refresh: verified multi-author caption format on X (18 distinct authors in 48h, 1.69M views and 24K likes on @Unavailablee404's clip). Visually audited clean close-up of an orange cat with heart reflections in its eyes (images/my-eyes-when-heart-eyes-cat.jpg).",
+      "name": "'My Eyes When I See ___' Heart-Eyes Cat"
+    },
+    {
+      "rank": 5,
       "id": "doctor-doom-at-subway-his-movie-up-4-times",
       "title": "'THEY FUCKED HIS MOVIE UP 4 TIMES'",
       "image": "images/doctor-doom-at-subway-his-movie-up-4-times.jpg",
@@ -102,7 +130,7 @@
       "name": "Doctor Doom at Subway ('His Movie Up 4 Times')"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "ea-grim-reaper-was-i-a-good-company-weather",
       "title": "EA TO THE GRIM REAPER: 'WAS I A GOOD COMPANY?' — 'GREAT WEATHER LATELY'",
       "image": "images/ea-grim-reaper-was-i-a-good-company-weather.jpg",
@@ -121,7 +149,7 @@
       "name": "EA & Grim Reaper ('Was I a Good Company?' / 'Great Weather Lately')"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "poor-nicky-hilton-greedy-nanny-lobster-salad-pipe",
       "title": "'POOR NICKY HILTON WITH ONLY $100M' VS. 'GREEDY NANNY WHO WANTS A LOBSTER SALAD'",
       "image": "images/poor-nicky-hilton-greedy-nanny-lobster-salad-pipe.jpg",
@@ -140,7 +168,7 @@
       "name": "Poor Nicky Hilton vs. The Greedy Nanny (Man Drinking From Pipe)"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "my-plans-for-the-next-year-wallet-bank-account-lenin",
       "title": "'MY PLANS FOR THE NEXT YEAR' VS. 'MY WALLET AND THE BANK ACCOUNT'",
       "image": "images/my-plans-for-the-next-year-wallet-bank-account-lenin.jpg",
@@ -159,7 +187,7 @@
       "name": "My Plans for the Next Year vs. My Wallet and Bank Account (Lenin Painting)"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "crying-involves-17-muscles-fitness-is-a-lifestyle",
       "title": "WHEN I HEAR CRYING INVOLVES 17 MUSCLES: 'FITNESS ISN'T JUST A HOBBY, IT'S A LIFESTYLE'",
       "image": "images/crying-involves-17-muscles-fitness-is-a-lifestyle.jpg",
@@ -178,7 +206,7 @@
       "name": "Crying Involves 17 Muscles ('Fitness Isn't Just a Hobby, It's a Lifestyle')"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "epic-games-boardroom-use-ai-new-game",
       "title": "GAME STUDIO BOARDROOM: 'LET'S USE AI' VS. 'MAKE A GAME EVERYONE LIKES'",
       "image": "images/epic-games-boardroom-use-ai-new-game.jpg",
@@ -195,25 +223,6 @@
       ],
       "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/memes #14 by score (321 upvotes). Post title 'The state of Epic Games'. Visually audited: Hejibits 'Boardroom Meeting Suggestion' webcomic template where two employees suggest using AI and announcing AI support while the third suggests not using AI and making a game everyone likes before being thrown out the window. Clean webcomic template, no broadcast footage.",
       "name": "The State of Epic Games ('Let's Use AI' Boardroom Meeting)"
-    },
-    {
-      "rank": 10,
-      "id": "an-aa-meeting-batteries-circle-pun",
-      "title": "AN 'AA' MEETING: SIXTEEN AA BATTERIES STANDING IN A CIRCLE",
-      "image": "images/an-aa-meeting-batteries-circle-pun.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1yn3lc5/an_aa_meeting/",
-      "source_name": "Reddit r/memes /u/TSQUARE2018",
-      "credit": "posted by u/TSQUARE2018 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-17",
-      "score": 18.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 18 12 AM PT midnight daily rebuild (arctic-shift read ~12:18 AM PT Dec 18, posts since Dec 16 4 PM PT): r/memes #23 by score (86 upvotes). Post title 'an \"AA\" Meeting!'. Visually audited: photo of 16 assorted AA batteries standing upright in a circle on a tiled floor. Clean visual pun, no broadcast footage.",
-      "name": "An 'AA' Meeting (AA Batteries in a Circle)"
     }
   ],
   "weekly": [
@@ -420,6 +429,34 @@
     },
     {
       "rank": 8,
+      "id": "my-eyes-when-heart-eyes-cat",
+      "title": "'MY EYES WHEN I SEE ___' HEART-PUPIL CAT CLIP",
+      "image": "images/my-eyes-when-heart-eyes-cat.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Unavailablee404/status/2132552463869710398",
+      "source_name": "X @Unavailablee404",
+      "credit": "Clip by @Unavailablee404 on X",
+      "also": [
+        {
+          "label": "X @praiseyie",
+          "url": "https://x.com/praiseyie/status/2133892525681451315"
+        },
+        {
+          "label": "X @taegi_titinha",
+          "url": "https://x.com/taegi_titinha/status/2133290565844545666"
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "score": 62.3,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 18 6 AM PT main refresh: verified multi-author caption format on X (18 distinct authors in 48h, 1.69M views and 24K likes on @Unavailablee404's clip). Visually audited clean close-up of an orange cat with heart reflections in its eyes (images/my-eyes-when-heart-eyes-cat.jpg).",
+      "name": "'My Eyes When I See ___' Heart-Eyes Cat"
+    },
+    {
+      "rank": 9,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -438,7 +475,7 @@
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "villain-or-good-guy-ea-iron-man-no-microtransactions",
       "title": "'YOU EITHER DIE A VILLAIN, OR YOU LIVE LONG ENOUGH TO SEE YOURSELF BECOME THE GOOD GUY': A CARTOON DAD DOUBLE-TAKES AT EA'S IRON MAN GAME",
       "image": "images/villain-or-good-guy-ea-iron-man-no-microtransactions.jpg",
@@ -455,34 +492,6 @@
       ],
       "notes": "Dec 4 2 AM PT light rerank: r/memes #5 by score (2,263 upvotes per the arctic-shift Reddit archive API, read ~2:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); 54 points, ties antique store (5,271) and ranks after it on upvotes. Post title 'You either die a Villain, or you live long enough to see yourself become the Good Guy'. Two-panel reaction: top panel 'New Game' with the Marvel Iron Man logo 'by EA' next to an animated dad turning away; bottom panel a screenshot of a post reading 'EA confirms its IRON MAN game will be a story-driven experience with no microtransactions. The game will also get a physical disc release.' next to the same dad turning back in disbelief. Animated film still, listed under the same practice as the other animated stills (open question in daily-notes). The Reddit poster is credited; the original maker isn't documented. r/memes 1ychrz0 (#4, 2,422) counted in rank, not listed (C-SPAN broadcast footage, sexual innuendo; logged skip). Safety-checked this run (image viewed). Dec 4 3 AM PT light recheck: r/memes #5, 2,263 upvotes per arctic-shift (read ~3:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 4 AM PT light recheck: r/memes #5, 2,263 upvotes per arctic-shift (read ~4:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 5 AM PT light recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~5:15 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #5); 1ychrz0 (was r/memes #4) is now mod-removed and no longer counted, and this post passed 1ybr08m on upvotes. Dec 4 6 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~6:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 7 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~7:18 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 8 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~8:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 9 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~9:18 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 10 AM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~10:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #3). Dec 4 11 AM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~11:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 12 PM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~12:16 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 1 PM PT recheck: r/memes #1, 17,617 upvotes per arctic-shift (read ~1:17 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #4). Dec 4 2 PM PT recheck: r/memes #1, 17,617 upvotes per arctic-shift (read ~2:14 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 6 PM PT recheck: r/memes #2, 17,617 upvotes per arctic-shift (read ~6:14 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #1); 1ycmany passed it on upvotes. Dec 4 11 PM PT recheck: r/memes #1, 21,637 upvotes per arctic-shift (read ~11:20 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #2); passed 1ycmany on upvotes. Dec 5 ~12:30 AM PT midnight rebuild: off the daily list (no repeats from the Dec 4 daily); stays weekly/monthly.",
       "name": "You Either Die a Villain, or Live Long Enough to Become the Good Guy (EA Iron Man)"
-    },
-    {
-      "rank": 10,
-      "id": "me-at-work-for-the-rest-of-december",
-      "title": "'ME AT WORK FOR THE REST OF DECEMBER': CLIP OF CONSTRUCTION WORKERS DANCING ON SITE",
-      "image": "images/me-at-work-for-the-rest-of-december.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/_Bongekile_/status/2130143394135773343",
-      "source_name": "X / @_Bongekile_",
-      "credit": "posted by @_Bongekile_ on X",
-      "also": [
-        {
-          "name": "X / @_Bongekile_ (437.6K views)",
-          "url": "https://x.com/_Bongekile_/status/2130143394135773343"
-        },
-        {
-          "name": "X News (Construction Workers Dance Into South Africa's Dezember Vibe)",
-          "url": "https://x.com/i/trending/2130244547972075715"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 61.4,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 25-second clip of three construction workers in hats dancing and goofing around beside piles of bricks and rubble under a black tarp, posted by @_Bongekile_ (Bongekile Mthembu) on X Dec 7 7:32 PM PT captioned 'Me at work for the rest of December' (X API ~6:15 AM PT Dec 8: 437,639 views, 12,197 likes, 256 quotes). X News story 2130244547972075715 ties it to South Africa's relaxed 'Dezemba' holiday mood. Credited as the poster; who filmed it is not documented. Frames viewed: the workers dance for the camera, fully clothed, no injury, not footage from TV or film. X counts for '\"for the rest of december\"' with media were flat (26 vs 27 posts, last 24h vs previous 24h), so this is one popular post rather than a format. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
-      "name": "Me at Work for the Rest of December"
     }
   ],
   "monthly": [
@@ -665,6 +674,34 @@
     },
     {
       "rank": 7,
+      "id": "my-eyes-when-heart-eyes-cat",
+      "title": "'MY EYES WHEN I SEE ___' HEART-PUPIL CAT CLIP",
+      "image": "images/my-eyes-when-heart-eyes-cat.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Unavailablee404/status/2132552463869710398",
+      "source_name": "X @Unavailablee404",
+      "credit": "Clip by @Unavailablee404 on X",
+      "also": [
+        {
+          "label": "X @praiseyie",
+          "url": "https://x.com/praiseyie/status/2133892525681451315"
+        },
+        {
+          "label": "X @taegi_titinha",
+          "url": "https://x.com/taegi_titinha/status/2133290565844545666"
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "score": 62.3,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 18 6 AM PT main refresh: verified multi-author caption format on X (18 distinct authors in 48h, 1.69M views and 24K likes on @Unavailablee404's clip). Visually audited clean close-up of an orange cat with heart reflections in its eyes (images/my-eyes-when-heart-eyes-cat.jpg).",
+      "name": "'My Eyes When I See ___' Heart-Eyes Cat"
+    },
+    {
+      "rank": 8,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -683,7 +720,7 @@
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "villain-or-good-guy-ea-iron-man-no-microtransactions",
       "title": "'YOU EITHER DIE A VILLAIN, OR YOU LIVE LONG ENOUGH TO SEE YOURSELF BECOME THE GOOD GUY': A CARTOON DAD DOUBLE-TAKES AT EA'S IRON MAN GAME",
       "image": "images/villain-or-good-guy-ea-iron-man-no-microtransactions.jpg",
@@ -702,7 +739,7 @@
       "name": "You Either Die a Villain, or Live Long Enough to Become the Good Guy (EA Iron Man)"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "me-at-work-for-the-rest-of-december",
       "title": "'ME AT WORK FOR THE REST OF DECEMBER': CLIP OF CONSTRUCTION WORKERS DANCING ON SITE",
       "image": "images/me-at-work-for-the-rest-of-december.jpg",
@@ -728,42 +765,6 @@
       ],
       "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 25-second clip of three construction workers in hats dancing and goofing around beside piles of bricks and rubble under a black tarp, posted by @_Bongekile_ (Bongekile Mthembu) on X Dec 7 7:32 PM PT captioned 'Me at work for the rest of December' (X API ~6:15 AM PT Dec 8: 437,639 views, 12,197 likes, 256 quotes). X News story 2130244547972075715 ties it to South Africa's relaxed 'Dezemba' holiday mood. Credited as the poster; who filmed it is not documented. Frames viewed: the workers dance for the camera, fully clothed, no injury, not footage from TV or film. X counts for '\"for the rest of december\"' with media were flat (26 vs 27 posts, last 24h vs previous 24h), so this is one popular post rather than a format. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
       "name": "Me at Work for the Rest of December"
-    },
-    {
-      "rank": 10,
-      "id": "unemployed-mfs-as-soon-as-they-wake-up",
-      "title": "'UNEMPLOYED MFS AS SOON AS THEY WAKE UP': A PICTURE OF GTA'S CJ SCROLLING X IN BED BECOMES A FILL-IN-THE-BLANK CAPTION",
-      "image": "images/unemployed-mfs-as-soon-as-they-wake-up.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/YashViratstan/status/2130135532915339369",
-      "source_name": "X / @YashViratstan",
-      "credit": "posted by @YashViratstan on X",
-      "also": [
-        {
-          "name": "X / @YashViratstan (411.6K views)",
-          "url": "https://x.com/YashViratstan/status/2130135532915339369"
-        },
-        {
-          "name": "X / @ayanaya77 ('Employed MFs' variant)",
-          "url": "https://x.com/ayanaya77/status/2130165070982533295"
-        },
-        {
-          "name": "X / @OGBentic1 ('Single MFs' variant)",
-          "url": "https://x.com/OGBentic1/status/2130209259119903132"
-        },
-        {
-          "name": "X News (Unemployed MFs Meme Captures Morning Scroll Routine)",
-          "url": "https://x.com/i/trending/2130227724849463761"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 61.1,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 8 6 AM PT main refresh: added to the daily list from the Dec 8 fresh pool (ready item, explainer page already live). Picture of CJ (Grand Theft Auto: San Andreas, a video-game render) lying in bed under a plaid blanket staring at a phone with the X logo, captioned 'Unemployed MFs as soon as they wake up'. @YashViratstan (Hazel) posted it Dec 7 7:01 PM PT; X API ~6:15 AM PT Dec 8: 411,621 views, 29,400 likes, 244 quotes. Others reused the picture and swapped the first word ('Employed', 'Single', 'Crypto'); X counts for the caption with media, last 24h vs previous 24h (14Z Dec 6-14Z Dec 8): 19 vs 0. X News story 2130227724849463761 (updated 4:38 AM PT Dec 8). Credited as the poster; the picture's maker is not confirmed. Image viewed, safe (no real people). Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
-      "name": "Unemployed MFs As Soon As They Wake Up"
     }
   ]
 }

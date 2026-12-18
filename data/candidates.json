@@ -16921,6 +16921,116 @@
       ],
       "headline_reviewed": true,
       "minor_reviewed": true
+    },
+    {
+      "id": "my-eyes-when-heart-eyes-cat",
+      "name": "'My Eyes When I See ___' Heart-Eyes Cat",
+      "title": "'MY EYES WHEN I SEE ___' HEART-PUPIL CAT CLIP",
+      "source_url": "https://x.com/Unavailablee404/status/2132552463869710398",
+      "source_name": "X @Unavailablee404",
+      "image_url": "https://x.com/Unavailablee404/status/2132552463869710398",
+      "first_seen": "2026-12-14",
+      "first_seen_basis": "Earliest verified X clip by @Unavailablee404 on Dec 14, 2026 (1.69M views, 24K likes); 18 distinct X authors posting captioned versions over 48h",
+      "also": [
+        {
+          "label": "X @praiseyie",
+          "url": "https://x.com/praiseyie/status/2133892525681451315"
+        },
+        {
+          "label": "X @taegi_titinha",
+          "url": "https://x.com/taegi_titinha/status/2133290565844545666"
+        }
+      ],
+      "ev": {
+        "x": {
+          "views": 1692779,
+          "likes": 24026
+        },
+        "platforms": [
+          "X"
+        ]
+      },
+      "notes": "Dec 18 6 AM PT main refresh: verified multi-author caption format on X (18 distinct authors in 48h, 1.69M views and 24K likes on @Unavailablee404's clip). Visually audited clean close-up of an orange cat with heart reflections in its eyes (images/my-eyes-when-heart-eyes-cat.jpg).",
+      "credit": "Clip by @Unavailablee404 on X",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
+    {
+      "id": "say-you-love-me-animation-meme",
+      "name": "'Say You Love Me!' (SYLM) Animation Meme",
+      "title": "'SAY YOU LOVE ME!' (SYLM) 2D ANIMATION MEME",
+      "source_url": "https://x.com/MrsAmnesiary/status/2131831300269240645",
+      "source_name": "X @MrsAmnesiary",
+      "image_url": "https://x.com/MrsAmnesiary/status/2131831300269240645",
+      "first_seen": "2026-12-12",
+      "first_seen_basis": "X animation by @MrsAmnesiary on Dec 12, 2026 (3,082 views, 345 likes); 4 distinct animators on X",
+      "also": [
+        {
+          "label": "X @sillywith1",
+          "url": "https://x.com/sillywith1/status/2131957394078937109"
+        },
+        {
+          "label": "X @on_zeron",
+          "url": "https://x.com/on_zeron/status/2133882600192381048"
+        }
+      ],
+      "ev": {
+        "x": {
+          "views": 3082,
+          "likes": 345
+        },
+        "platforms": [
+          "X"
+        ]
+      },
+      "notes": "Dec 18 6 AM PT main refresh: 2D animation meme set to KevinKempt's 'SYLM (Say You Love Me!)' audio, 4 distinct animators on X.",
+      "credit": "Animation by @MrsAmnesiary on X",
+      "periods": [
+        "daily"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
+    },
+    {
+      "id": "doomsday-spoilers-without-context",
+      "name": "'Avengers: Doomsday Spoilers Without Context'",
+      "title": "'AVENGERS: DOOMSDAY SPOILERS WITHOUT CONTEXT' MEME",
+      "source_url": "https://x.com/upuntil_dawn/status/2133791447019352455",
+      "source_name": "X @upuntil_dawn",
+      "image_url": "https://x.com/upuntil_dawn/status/2133791447019352455",
+      "first_seen": "2026-12-18",
+      "first_seen_basis": "X wave on Dec 18, 2026 (879 X posts in 24h, 25 distinct authors; @upuntil_dawn 2,646 views, 145 likes)",
+      "also": [
+        {
+          "label": "X @LakeshowRuben",
+          "url": "https://x.com/LakeshowRuben/status/2133736765815161172"
+        },
+        {
+          "label": "X @geekcubano",
+          "url": "https://x.com/geekcubano/status/2133728352271843792"
+        }
+      ],
+      "ev": {
+        "x": {
+          "views": 2646,
+          "likes": 145
+        },
+        "platforms": [
+          "X"
+        ]
+      },
+      "notes": "Dec 18 6 AM PT main refresh: release-day 'Avengers: Doomsday spoilers without context' format (879 X posts/24h, 25 distinct authors). Clean video game still (Super Smash Bros. Brawl), no movie footage.",
+      "credit": "posted by @upuntil_dawn on X",
+      "periods": [
+        "daily"
+      ],
+      "headline_reviewed": true,
+      "minor_reviewed": true
     }
   ]
 }
