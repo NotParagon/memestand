@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-19T05:20-08:00",
+  "updated": "2026-12-19T06:24-08:00",
   "daily": [
     {
       "rank": 1,
+      "id": "my-brain-when-someone-tries-to-explain-pyramid",
+      "title": "'MY BRAIN WHEN SOMEONE TRIES TO EXPLAIN ___': CHAOTIC ANCIENT-ALIENS PYRAMID LASER ANIMATION",
+      "image": "images/my-brain-when-someone-tries-to-explain-pyramid.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Geovana_yy/status/2133789404514734489",
+      "source_name": "X @Geovana_yy",
+      "credit": "@Geovana_yy on X",
+      "also": [
+        {
+          "label": "X @justnoruu",
+          "url": "https://x.com/justnoruu/status/2133932045634085248"
+        },
+        {
+          "label": "X @ShitpostGate",
+          "url": "https://x.com/ShitpostGate/status/2134075706996834562"
+        },
+        {
+          "label": "X @Arnau_fnv",
+          "url": "https://x.com/Arnau_fnv/status/2134181395367166284"
+        },
+        {
+          "label": "X @b0yaviator",
+          "url": "https://x.com/b0yaviator/status/2134215798327525608"
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "score": 62.9,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 19 6 AM PT main refresh: X rising wave (223 vs 24 posts in 24h, 9.29x; >=13 distinct X authors uploading their own copy). Earliest verified upload with this caption is @Geovana_yy (Dec 17, 2026, 9:00 PM PT), re-read via X API ~6:23 AM PT Dec 19: 1,932,680 views, 90,012 likes, 34,933 reposts. Still frame verified visually (surreal pyramid/UFO/laser collage; no broadcast footage or watermark).",
+      "name": "'My Brain When Someone Tries to Explain ___' (Pyramid Chaos Animation)"
+    },
+    {
+      "rank": 2,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -21,7 +57,7 @@
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "id": "another-sign-of-maturity-food-doesnt-reach-you",
       "title": "'ANOTHER SIGN OF MATURITY IS THE ABILITY TO CONTROL YOUR EMOTIONS WHEN FOOD DOESN'T REACH YOU AT AN EVENT'",
       "image": "images/another-sign-of-maturity-food-doesnt-reach-you.jpg",
@@ -49,7 +85,7 @@
       "name": "'Another Sign of Maturity' Food-at-an-Event Copypasta"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "sorry-for-not-keeping-in-touch-i-have-literally-nothing-to-say-cillian-murphy",
       "title": "'SORRY FOR NOT KEEPING IN TOUCH I HAVE LITERALLY NOTHING TO SAY'",
       "image": "images/sorry-for-not-keeping-in-touch-i-have-literally-nothing-to-say-cillian-murphy.jpg",
@@ -68,7 +104,7 @@
       "name": "Sorry for Not Keeping in Touch, I Have Literally Nothing to Say (Cillian Murphy)"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "same-role-in-every-movie-statham-vs-the-rock-know-the-work-rules",
       "title": "'I PLAY THE SAME ROLE IN EVERY MOVIE' / 'AWWW, YOU'RE SWEET.' / 'HELLO, HUMAN RESOURCES?!'",
       "image": "images/same-role-in-every-movie-statham-vs-the-rock-know-the-work-rules.jpg",
@@ -87,7 +123,7 @@
       "name": "I Play the Same Role in Every Movie (Statham vs. The Rock, Know the Work Rules)"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "seven-deadly-sins-art-trend",
       "title": "'SEVEN DEADLY SINS' RADAR-CHART ART TREND: ARTISTS MAP A CHARACTER'S SINS ON A SPIDERWEB CHART",
       "image": "images/seven-deadly-sins-art-trend.jpg",
@@ -115,7 +151,7 @@
       "name": "'Seven Deadly Sins' Radar-Chart Art Trend"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "dads-when-the-tv-show-youre-watching-gets-interesting-no-one",
       "title": "'NO ONE:' / 'DAD'S WHEN THE TV SHOW YOU'RE WATCHING GETS INTERESTING:'",
       "image": "images/dads-when-the-tv-show-youre-watching-gets-interesting-no-one.jpg",
@@ -134,7 +170,7 @@
       "name": "No One: Dad's When the TV Show You're Watching Gets Interesting"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "i-am-not-a-toy-not-a-christmas-present-hippopotamus-liability",
       "title": "'I AM NOT A TOY. I AM NOT A CHRISTMAS PRESENT. I AM A 3,000-POUND, SEMIAQUATIC LIABILITY.'",
       "image": "images/i-am-not-a-toy-not-a-christmas-present-hippopotamus-liability.jpg",
@@ -153,7 +189,7 @@
       "name": "I Am Not a Toy, I Am Not a Christmas Present (Hippo)"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "content-vs-content-screens-pun-me-irl",
       "title": "'CONTENT' 'CONTENT'",
       "image": "images/content-vs-content-screens-pun-me-irl.jpg",
@@ -172,7 +208,7 @@
       "name": "Content vs Content (Screens Pun)"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "jolly-posting-edits",
       "title": "'JOLLY POSTING' CHRISTMAS EDITS: CREATORS DECK OUT CHARACTERS IN SANTA HATS, GARLANDS AND ORNAMENTS",
       "image": "images/jolly-posting-edits.jpg",
@@ -198,25 +234,6 @@
       ],
       "notes": "Dec 19 12 AM PT day rollover (new to the site lists): seasonal Christmas edit wave, 16 distinct authors in 48h (pool check Dec 18). @ziggyb_b's post re-read via X API ~12:20 AM PT Dec 19: 22,003 views, 2,020 likes. Credited as example edit. Image viewed: festive frame of an indie cartoon (#idwtbamg) with Santa hat and garlands; no TV/network broadcast footage.",
       "name": "'Jolly Posting / Jolly Edits' (Christmas Character Edits)"
-    },
-    {
-      "rank": 10,
-      "id": "walking-by-the-beer-aisle-after-two-days-without-a-brewski-werewolf",
-      "title": "'HOW IT LITERALLY FEELS WHEN I WALK BY THE BEER AISLE AFTER GOING TWO WHOLE DAYS WITHOUT AN ICE COLD BREWSKI'",
-      "image": "images/walking-by-the-beer-aisle-after-two-days-without-a-brewski-werewolf.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/dankmemes/comments/1ymsq7p/i_didnt_know_how_much_longer_i_can_take_fellas_i/",
-      "source_name": "Reddit r/dankmemes /u/Whodafisdatguy",
-      "credit": "posted by u/Whodafisdatguy on r/dankmemes",
-      "also": [],
-      "first_seen": "2026-12-16",
-      "score": 42.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 17 2 PM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (293 upvotes per arctic-shift, read ~10:20 AM PT; was #12). Dec 17 9 AM PT light re-rank: r/dankmemes #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/dankmemes #12 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 5 AM PT light re-rank: r/dankmemes #11 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~5:15 AM PT; was #10; a post not listed here passed it). Dec 17 2 AM PT light re-rank: r/dankmemes #10 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (214 upvotes per arctic-shift, read ~2:20 AM PT; was #13). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/dankmemes #13 by score (127 upvotes per the arctic-shift Reddit archive API). Caption over a fantasy illustration of a man mid-transformation into a howling werewolf in a moonlit forest. Post title about almost buying non-alcoholic beer. A light joke about craving a beer; no one mocked; no broadcast footage. Image viewed, safe. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/dankmemes #12 by score (214 upvotes per arctic-shift; was #11). Dec 18 12 AM PT: off daily at the day rollover (was on Dec 17 daily list/window; weekly/monthly kept). Dec 19 12 AM PT day rollover: back on daily (on the Dec 17 archive daily list, not Dec 18; arctic-shift Reddit archive is lagging, newest post ~10:07 AM PT Dec 17, so no Reddit posts from Dec 17 afternoon onward are available; score kept from its last verified Reddit rank).",
-      "name": "Walking by the Beer Aisle After Two Days Without a Brewski (Werewolf)"
     }
   ],
   "weekly": [
@@ -423,6 +440,42 @@
     },
     {
       "rank": 8,
+      "id": "my-brain-when-someone-tries-to-explain-pyramid",
+      "title": "'MY BRAIN WHEN SOMEONE TRIES TO EXPLAIN ___': CHAOTIC ANCIENT-ALIENS PYRAMID LASER ANIMATION",
+      "image": "images/my-brain-when-someone-tries-to-explain-pyramid.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Geovana_yy/status/2133789404514734489",
+      "source_name": "X @Geovana_yy",
+      "credit": "@Geovana_yy on X",
+      "also": [
+        {
+          "label": "X @justnoruu",
+          "url": "https://x.com/justnoruu/status/2133932045634085248"
+        },
+        {
+          "label": "X @ShitpostGate",
+          "url": "https://x.com/ShitpostGate/status/2134075706996834562"
+        },
+        {
+          "label": "X @Arnau_fnv",
+          "url": "https://x.com/Arnau_fnv/status/2134181395367166284"
+        },
+        {
+          "label": "X @b0yaviator",
+          "url": "https://x.com/b0yaviator/status/2134215798327525608"
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "score": 62.9,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 19 6 AM PT main refresh: X rising wave (223 vs 24 posts in 24h, 9.29x; >=13 distinct X authors uploading their own copy). Earliest verified upload with this caption is @Geovana_yy (Dec 17, 2026, 9:00 PM PT), re-read via X API ~6:23 AM PT Dec 19: 1,932,680 views, 90,012 likes, 34,933 reposts. Still frame verified visually (surreal pyramid/UFO/laser collage; no broadcast footage or watermark).",
+      "name": "'My Brain When Someone Tries to Explain ___' (Pyramid Chaos Animation)"
+    },
+    {
+      "rank": 9,
       "id": "my-eyes-when-heart-eyes-cat",
       "title": "'MY EYES WHEN I SEE ___' HEART-PUPIL CAT CLIP",
       "image": "images/my-eyes-when-heart-eyes-cat.jpg",
@@ -450,7 +503,7 @@
       "name": "'My Eyes When I See ___' Heart-Eyes Cat"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -467,25 +520,6 @@
       ],
       "notes": "Dec 17 2 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~2:15 PM PT; unchanged). Dec 17 1 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~1:15 PM PT; unchanged). Dec 17 12 PM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~12:20 PM PT; unchanged). Dec 17 11 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~11:15 AM PT; unchanged). Dec 17 10 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~10:20 AM PT; unchanged). Dec 17 9 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~9:20 AM PT; unchanged). Dec 17 7 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (21,803 upvotes per arctic-shift, read ~7:20 AM PT; unchanged). Dec 17 3 AM PT light re-rank: r/memes #2 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~3:20 AM PT; unchanged count, was #1; an already-skipped post passed it). Dec 17 2 AM PT light re-rank: r/memes #1 by score among posts since Dec 15 4 PM PT, mod-removed and deleted not counted (20,412 upvotes per arctic-shift, read ~2:20 AM PT; unchanged). Dec 15 9 PM PT light re-rank (new on the daily list this run; posted December 15, 2026 (6:12 PM PT); not on the Dec 14 archive list or any Dec 14 daily list): r/memes #11 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per the arctic-shift Reddit archive API, read ~9:14 PM PT Dec 15; it was not in the top 100 at the 8 PM read). Post title 'It is over'. Image (viewed this run): the graveside peace-sign photo template. A screenshot of a review-site card for Avengers: Doomsday ('In Theaters Dec 18', 51% critic score, 99 reviews) covers the headstone, labeled 'Superhero films', and the smiling man crouching beside the grave flashing a peace sign is labeled 'Audiences'. Long-running set-photo template, not broadcast footage; nothing unsafe; no one mocked. The Reddit poster is credited; the original maker isn't documented. One-off Reddit post, so it ranks daily on its Reddit rank but is not in the social pool. Dec 15 10 PM PT light re-rank: r/memes #12 by score among posts since Dec 13 4 PM PT, mod-removed and deleted not counted (3,080 upvotes per arctic-shift, read ~10:16 PM PT Dec 15). Dec 16 12 AM PT: off daily at the day rollover (was on the Dec 15 daily list or window; weekly/monthly kept). Dec 17 12 AM PT full daily re-rank (first run after midnight; arctic-shift read ~12:20 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted; not on the Dec 16 archive daily list): r/memes #1 by score (20,412 upvotes per arctic-shift) (it was on the Dec 15 daily list, not on Dec 16's). Dec 17 6 AM PT main refresh (arctic-shift read ~6:30 AM PT Dec 17, posts since Dec 15 4 PM PT, mod-removed and deleted not counted): r/memes #1 by score (21,803 upvotes per arctic-shift; was #2). Dec 18 12 AM PT: off daily at the day rollover (was on Dec 17 daily list/window; weekly/monthly kept). Dec 19 12 AM PT day rollover: back on daily (on the Dec 17 archive daily list, not Dec 18; arctic-shift Reddit archive is lagging, newest post ~10:07 AM PT Dec 17, so no Reddit posts from Dec 17 afternoon onward are available; score kept from its last verified Reddit rank).",
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
-    },
-    {
-      "rank": 10,
-      "id": "villain-or-good-guy-ea-iron-man-no-microtransactions",
-      "title": "'YOU EITHER DIE A VILLAIN, OR YOU LIVE LONG ENOUGH TO SEE YOURSELF BECOME THE GOOD GUY': A CARTOON DAD DOUBLE-TAKES AT EA'S IRON MAN GAME",
-      "image": "images/villain-or-good-guy-ea-iron-man-no-microtransactions.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.reddit.com/r/memes/comments/1ychsvg/you_either_die_a_villain_or_you_live_long_enough/",
-      "source_name": "Reddit r/memes /u/Thundergod250",
-      "credit": "posted by u/Thundergod250 on r/memes",
-      "also": [],
-      "first_seen": "2026-12-04",
-      "score": 62.0,
-      "sources": [
-        "Reddit"
-      ],
-      "notes": "Dec 4 2 AM PT light rerank: r/memes #5 by score (2,263 upvotes per the arctic-shift Reddit archive API, read ~2:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); 54 points, ties antique store (5,271) and ranks after it on upvotes. Post title 'You either die a Villain, or you live long enough to see yourself become the Good Guy'. Two-panel reaction: top panel 'New Game' with the Marvel Iron Man logo 'by EA' next to an animated dad turning away; bottom panel a screenshot of a post reading 'EA confirms its IRON MAN game will be a story-driven experience with no microtransactions. The game will also get a physical disc release.' next to the same dad turning back in disbelief. Animated film still, listed under the same practice as the other animated stills (open question in daily-notes). The Reddit poster is credited; the original maker isn't documented. r/memes 1ychrz0 (#4, 2,422) counted in rank, not listed (C-SPAN broadcast footage, sexual innuendo; logged skip). Safety-checked this run (image viewed). Dec 4 3 AM PT light recheck: r/memes #5, 2,263 upvotes per arctic-shift (read ~3:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 4 AM PT light recheck: r/memes #5, 2,263 upvotes per arctic-shift (read ~4:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 5 AM PT light recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~5:15 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #5); 1ychrz0 (was r/memes #4) is now mod-removed and no longer counted, and this post passed 1ybr08m on upvotes. Dec 4 6 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~6:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 7 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~7:18 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 8 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~8:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 9 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~9:18 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 10 AM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~10:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #3). Dec 4 11 AM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~11:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 12 PM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~12:16 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 1 PM PT recheck: r/memes #1, 17,617 upvotes per arctic-shift (read ~1:17 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #4). Dec 4 2 PM PT recheck: r/memes #1, 17,617 upvotes per arctic-shift (read ~2:14 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 6 PM PT recheck: r/memes #2, 17,617 upvotes per arctic-shift (read ~6:14 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #1); 1ycmany passed it on upvotes. Dec 4 11 PM PT recheck: r/memes #1, 21,637 upvotes per arctic-shift (read ~11:20 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #2); passed 1ycmany on upvotes. Dec 5 ~12:30 AM PT midnight rebuild: off the daily list (no repeats from the Dec 4 daily); stays weekly/monthly.",
-      "name": "You Either Die a Villain, or Live Long Enough to Become the Good Guy (EA Iron Man)"
     }
   ],
   "monthly": [
@@ -668,6 +702,42 @@
     },
     {
       "rank": 7,
+      "id": "my-brain-when-someone-tries-to-explain-pyramid",
+      "title": "'MY BRAIN WHEN SOMEONE TRIES TO EXPLAIN ___': CHAOTIC ANCIENT-ALIENS PYRAMID LASER ANIMATION",
+      "image": "images/my-brain-when-someone-tries-to-explain-pyramid.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Geovana_yy/status/2133789404514734489",
+      "source_name": "X @Geovana_yy",
+      "credit": "@Geovana_yy on X",
+      "also": [
+        {
+          "label": "X @justnoruu",
+          "url": "https://x.com/justnoruu/status/2133932045634085248"
+        },
+        {
+          "label": "X @ShitpostGate",
+          "url": "https://x.com/ShitpostGate/status/2134075706996834562"
+        },
+        {
+          "label": "X @Arnau_fnv",
+          "url": "https://x.com/Arnau_fnv/status/2134181395367166284"
+        },
+        {
+          "label": "X @b0yaviator",
+          "url": "https://x.com/b0yaviator/status/2134215798327525608"
+        }
+      ],
+      "first_seen": "2026-12-17",
+      "score": 62.9,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 19 6 AM PT main refresh: X rising wave (223 vs 24 posts in 24h, 9.29x; >=13 distinct X authors uploading their own copy). Earliest verified upload with this caption is @Geovana_yy (Dec 17, 2026, 9:00 PM PT), re-read via X API ~6:23 AM PT Dec 19: 1,932,680 views, 90,012 likes, 34,933 reposts. Still frame verified visually (surreal pyramid/UFO/laser collage; no broadcast footage or watermark).",
+      "name": "'My Brain When Someone Tries to Explain ___' (Pyramid Chaos Animation)"
+    },
+    {
+      "rank": 8,
       "id": "my-eyes-when-heart-eyes-cat",
       "title": "'MY EYES WHEN I SEE ___' HEART-PUPIL CAT CLIP",
       "image": "images/my-eyes-when-heart-eyes-cat.jpg",
@@ -695,7 +765,7 @@
       "name": "'My Eyes When I See ___' Heart-Eyes Cat"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
       "image": "images/superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51.jpg",
@@ -714,7 +784,7 @@
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "villain-or-good-guy-ea-iron-man-no-microtransactions",
       "title": "'YOU EITHER DIE A VILLAIN, OR YOU LIVE LONG ENOUGH TO SEE YOURSELF BECOME THE GOOD GUY': A CARTOON DAD DOUBLE-TAKES AT EA'S IRON MAN GAME",
       "image": "images/villain-or-good-guy-ea-iron-man-no-microtransactions.jpg",
@@ -731,34 +801,6 @@
       ],
       "notes": "Dec 4 2 AM PT light rerank: r/memes #5 by score (2,263 upvotes per the arctic-shift Reddit archive API, read ~2:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); 54 points, ties antique store (5,271) and ranks after it on upvotes. Post title 'You either die a Villain, or you live long enough to see yourself become the Good Guy'. Two-panel reaction: top panel 'New Game' with the Marvel Iron Man logo 'by EA' next to an animated dad turning away; bottom panel a screenshot of a post reading 'EA confirms its IRON MAN game will be a story-driven experience with no microtransactions. The game will also get a physical disc release.' next to the same dad turning back in disbelief. Animated film still, listed under the same practice as the other animated stills (open question in daily-notes). The Reddit poster is credited; the original maker isn't documented. r/memes 1ychrz0 (#4, 2,422) counted in rank, not listed (C-SPAN broadcast footage, sexual innuendo; logged skip). Safety-checked this run (image viewed). Dec 4 3 AM PT light recheck: r/memes #5, 2,263 upvotes per arctic-shift (read ~3:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 4 AM PT light recheck: r/memes #5, 2,263 upvotes per arctic-shift (read ~4:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 5 AM PT light recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~5:15 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #5); 1ychrz0 (was r/memes #4) is now mod-removed and no longer counted, and this post passed 1ybr08m on upvotes. Dec 4 6 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~6:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 7 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~7:18 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 8 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~8:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 9 AM PT recheck: r/memes #3, 7,439 upvotes per arctic-shift (read ~9:18 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 10 AM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~10:20 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #3). Dec 4 11 AM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~11:22 AM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 12 PM PT recheck: r/memes #4, 7,439 upvotes per arctic-shift (read ~12:16 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 1 PM PT recheck: r/memes #1, 17,617 upvotes per arctic-shift (read ~1:17 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #4). Dec 4 2 PM PT recheck: r/memes #1, 17,617 upvotes per arctic-shift (read ~2:14 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted); same subreddit rank. Dec 4 6 PM PT recheck: r/memes #2, 17,617 upvotes per arctic-shift (read ~6:14 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #1); 1ycmany passed it on upvotes. Dec 4 11 PM PT recheck: r/memes #1, 21,637 upvotes per arctic-shift (read ~11:20 PM PT Dec 4; posts since Dec 2 4 PM PT, mod-removed and deleted not counted) (was #2); passed 1ycmany on upvotes. Dec 5 ~12:30 AM PT midnight rebuild: off the daily list (no repeats from the Dec 4 daily); stays weekly/monthly.",
       "name": "You Either Die a Villain, or Live Long Enough to Become the Good Guy (EA Iron Man)"
-    },
-    {
-      "rank": 10,
-      "id": "me-at-work-for-the-rest-of-december",
-      "title": "'ME AT WORK FOR THE REST OF DECEMBER': CLIP OF CONSTRUCTION WORKERS DANCING ON SITE",
-      "image": "images/me-at-work-for-the-rest-of-december.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/_Bongekile_/status/2130143394135773343",
-      "source_name": "X / @_Bongekile_",
-      "credit": "posted by @_Bongekile_ on X",
-      "also": [
-        {
-          "name": "X / @_Bongekile_ (437.6K views)",
-          "url": "https://x.com/_Bongekile_/status/2130143394135773343"
-        },
-        {
-          "name": "X News (Construction Workers Dance Into South Africa's Dezember Vibe)",
-          "url": "https://x.com/i/trending/2130244547972075715"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 61.4,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 25-second clip of three construction workers in hats dancing and goofing around beside piles of bricks and rubble under a black tarp, posted by @_Bongekile_ (Bongekile Mthembu) on X Dec 7 7:32 PM PT captioned 'Me at work for the rest of December' (X API ~6:15 AM PT Dec 8: 437,639 views, 12,197 likes, 256 quotes). X News story 2130244547972075715 ties it to South Africa's relaxed 'Dezemba' holiday mood. Credited as the poster; who filmed it is not documented. Frames viewed: the workers dance for the camera, fully clothed, no injury, not footage from TV or film. X counts for '\"for the rest of december\"' with media were flat (26 vs 27 posts, last 24h vs previous 24h), so this is one popular post rather than a format. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
-      "name": "Me at Work for the Rest of December"
     }
   ]
 }

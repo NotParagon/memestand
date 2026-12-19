@@ -2,6 +2,53 @@
   "as_of": "2026-12-19",
   "candidates": [
     {
+      "id": "my-brain-when-someone-tries-to-explain-pyramid",
+      "name": "'My Brain When Someone Tries to Explain ___' (Pyramid Chaos Animation)",
+      "title": "'MY BRAIN WHEN SOMEONE TRIES TO EXPLAIN ___': CHAOTIC ANCIENT-ALIENS PYRAMID LASER ANIMATION",
+      "source_url": "https://x.com/Geovana_yy/status/2133789404514734489",
+      "source_name": "X @Geovana_yy",
+      "image_url": "images/my-brain-when-someone-tries-to-explain-pyramid.jpg",
+      "first_seen": "2026-12-17",
+      "first_seen_basis": "Earliest verified X upload pairing the pyramid animation with this caption by @Geovana_yy on Dec 17, 2026 (9:00 PM PT)",
+      "also": [
+        {
+          "label": "X @justnoruu",
+          "url": "https://x.com/justnoruu/status/2133932045634085248"
+        },
+        {
+          "label": "X @ShitpostGate",
+          "url": "https://x.com/ShitpostGate/status/2134075706996834562"
+        },
+        {
+          "label": "X @Arnau_fnv",
+          "url": "https://x.com/Arnau_fnv/status/2134181395367166284"
+        },
+        {
+          "label": "X @b0yaviator",
+          "url": "https://x.com/b0yaviator/status/2134215798327525608"
+        }
+      ],
+      "ev": {
+        "x": {
+          "url": "https://x.com/Geovana_yy/status/2133789404514734489",
+          "views": 1932680,
+          "likes": 90012,
+          "checked": "2026-12-19"
+        },
+        "platforms": [
+          "X"
+        ]
+      },
+      "notes": "Dec 19 6 AM PT main refresh: X rising wave (223 vs 24 posts in 24h, 9.29x; >=13 distinct X authors uploading their own copy). Earliest verified upload with this caption is @Geovana_yy (Dec 17, 2026, 9:00 PM PT), re-read via X API ~6:23 AM PT Dec 19: 1,932,680 views, 90,012 likes, 34,933 reposts. Still frame verified visually (surreal pyramid/UFO/laser collage; no broadcast footage or watermark).",
+      "credit": "@Geovana_yy on X",
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "headline_reviewed": true
+    },
+    {
       "id": "superhero-films-vs-audiences-graveside-peace-sign-avengers-doomsday-51",
       "name": "Superhero Films vs. Audiences (Graveside Peace Sign, Avengers: Doomsday 51%)",
       "title": "'SUPERHERO FILMS' / 'AUDIENCES'",
