@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:22:31-08:00",
+  "updated": "2026-12-18T19:16:22-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -611,6 +611,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7717136305435528462",
         "buffer_post_id": "6b18c69a03621d507160171f",
         "sent_at": "2026-12-09T03:10:59.473Z"
+      }
+    },
+    "evil-gotham-chess-bot": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2134124554935009699",
+        "buffer_post_id": "6b25f5fbd0c4ec9f2a323426",
+        "sent_at": "2026-12-19T03:11:58.882Z"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7720847545139760414",
+        "buffer_post_id": "6b25f5fdb69b913abb9a9d55",
+        "sent_at": "2026-12-19T03:12:37.908Z"
       }
     },
     "fan-without-the-fanbase": {
