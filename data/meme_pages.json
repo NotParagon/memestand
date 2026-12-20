@@ -1714,6 +1714,47 @@
       "how_to_use": [],
       "checked": "2026-11-03T23:51:43-08:00"
     },
+    "black-and-white-crying-tabby": {
+      "name": "Black and White Crying Tabby (DOOMCAT)",
+      "ids": [
+        "black-and-white-crying-tabby"
+      ],
+      "status": "short",
+      "image": "images/black-and-white-crying-tabby.jpg",
+      "explainer": "A reaction image of a tabby cat with flattened ears and teary eyes, edited into black and white from an older photo of a wide-eyed cat. People pair it with captions about small, everyday disappointments, such as \"when u want to drink water but u got a sore throat.\" Know Your Meme lists the entry under the title DOOMCAT.",
+      "origin": "The unedited color photo was indexed as early as 2013, but the photographer and the creator of the crying edit are unknown. The earliest known viral use on X was @vartazio's December 16, 2026 post \"when u want to drink water but u got a sore throat.\" Other users then posted the same cat with their own captions, including @tsuakies (December 18) and @chudkitty (December 19, about a customer paying with a picture of a credit card).",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Post the teary black-and-white tabby with a caption describing a minor frustration or letdown."
+      ],
+      "source_url": "https://x.com/vartazio/status/2133250973007327640",
+      "kym_url": "https://knowyourmeme.com/memes/doomcat",
+      "sources": [
+        {
+          "name": "@vartazio on X (earliest known viral use)",
+          "url": "https://x.com/vartazio/status/2133250973007327640"
+        },
+        {
+          "name": "@tsuakies on X",
+          "url": "https://x.com/tsuakies/status/2133959545923743905"
+        },
+        {
+          "name": "@chudkitty on X",
+          "url": "https://x.com/chudkitty/status/2134398336329560460"
+        },
+        {
+          "name": "@orelilolei on X",
+          "url": "https://x.com/orelilolei/status/2134682252726468917"
+        },
+        {
+          "name": "Know Your Meme: DOOMCAT",
+          "url": "https://knowyourmeme.com/memes/doomcat"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-20",
+      "checked": "2026-12-20T11:24:36-08:00"
+    },
     "black-cat-clapping": {
       "name": "Black Cat Clapping",
       "ids": [
