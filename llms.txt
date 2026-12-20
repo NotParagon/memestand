@@ -2,7 +2,7 @@
 
 > MemeStand (https://memestand.com) is an independent, headline-style daily meme report. The lists are the top 10 memes today, trending memes this week, and the best memes of the month (the current calendar month). Ranked by a cross-platform virality score built from X (Twitter) engagement and trending stories, TikTok post views, Instagram post likes, Reddit top feeds (r/memes, r/dankmemes), YouTube video views and Know Your Meme. Updated hourly, 6 AM to 9 PM Pacific Time. On the live lists the credit line links to the original post. The explainer page keeps the description and the other sources.
 
-Last updated: 2026-12-20 14:18 PT (2026-12-20T14:18:00-08:00)
+Last updated: 2026-12-20 15:21 PT (2026-12-20T15:21:00-08:00)
 
 ## Key pages
 
@@ -401,6 +401,7 @@ Last updated: 2026-12-20 14:18 PT (2026-12-20T14:18:00-08:00)
 - [My Devoted but Dangerously Unstable Knight](https://memestand.com/meme/my-devoted-but-dangerously-unstable-knight/): A one-line Tumblr post, 'my devoted but dangerously unstable knight will be hearing about this', reads like a pampered royal threatening to sic their loyal…
 - ['My eyes when I see ___' (Heart-Pupil Cat Clip)](https://memestand.com/meme/my-eyes-when-heart-eyes-cat/): A 4-second reaction video of an orange cat staring upward with glowing heart-shaped reflections in its wide, dilated pupils.
 - [My Great-Grandparents Did This, So I Can Do This](https://memestand.com/meme/my-great-grandparents-did-this-so-i-can-do-this/): A four-panel image.
+- [My Honest Reaction](https://memestand.com/meme/my-honest-reaction/): A reaction meme format pairing the caption "My honest reaction" (or "My honest reaction to that information") with a deadpan, wide-eyed, or unbothered photo…
 - [My Job vs. Everything I Studied in College (AI Handshake)](https://memestand.com/meme/my-job-shakes-hands-with-ai-not-what-i-studied-in-college/): A take on the graduation handshake photo template.
 - [My Last Two Brain Cells](https://memestand.com/meme/my-last-two-brain-cells/): A reaction caption ('My last two brain cells [at work / after a 2pm lecture / at 3 AM]') paired with chaotic, silly, or absurdly over-edited clips to joke…
 - [My Moon, My Meow (Cat Version)](https://memestand.com/meme/my-moon-my-meow-cat/): A TikTok sound where a cartoon cat meows a high-pitched cover of "My Moon My Man".

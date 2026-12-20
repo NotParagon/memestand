@@ -9683,6 +9683,42 @@
       "written": "2026-12-03",
       "checked": "2026-12-03T11:20:00-08:00"
     },
+    "my-honest-reaction": {
+      "name": "My Honest Reaction",
+      "ids": [
+        "my-honest-reaction"
+      ],
+      "status": "short",
+      "image": "images/my-honest-reaction.jpg",
+      "explainer": "A reaction meme format pairing the caption \"My honest reaction\" (or \"My honest reaction to that information\") with a deadpan, wide-eyed, or unbothered photo or clip to playfully shrug off dramatic news or hot takes.",
+      "origin": "The exact inventor of the \"My honest reaction\" caption format is unconfirmed; it spread widely across TikTok and X in 2022–2023 and remains active with hundreds of independent reaction posts daily. The featured December 20, 2026 post by @giordkat pairs \"my honest reaction to that information.\" with a deadpan staring orange tabby cat on a couch.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Pair \"My honest reaction\" or \"My honest reaction to that information\" with a deadpan pet photo, blank stare, or calm reaction image."
+      ],
+      "source_url": "https://x.com/giordkat/status/2134690759538340335",
+      "sources": [
+        {
+          "name": "@giordkat on X",
+          "url": "https://x.com/giordkat/status/2134690759538340335"
+        },
+        {
+          "name": "@xbrenor on X",
+          "url": "https://x.com/xbrenor/status/2134694002427355433"
+        },
+        {
+          "name": "@fwhoneylulls on X",
+          "url": "https://x.com/fwhoneylulls/status/2134708324843020560"
+        },
+        {
+          "name": "@Platiclus on X",
+          "url": "https://x.com/Platiclus/status/2134779568460378607"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-20",
+      "checked": "2026-12-20T15:22:27-08:00"
+    },
     "my-job-shakes-hands-with-ai-not-what-i-studied-in-college": {
       "name": "My Job vs. Everything I Studied in College (AI Handshake)",
       "ids": [
