@@ -6082,6 +6082,42 @@
         "how-it-feels-when-someone-shows-you-a-video-that-isnt-funny"
       ]
     },
+    "how-it-started-how-its-going": {
+      "name": "How It Started vs. How It's Going",
+      "ids": [
+        "how-it-started-how-its-going"
+      ],
+      "status": "short",
+      "image": "images/how-it-started-how-its-going.jpg",
+      "explainer": "A classic before-and-after two-photo meme format pairing an early starting point with a later result under the caption \"How it started vs. how it's going\" to show a glow-up, finished project, or funny turn of events.",
+      "origin": "The exact inventor of the \"How it started vs. how it's going\" two-photo format is unconfirmed; it took off widely on X in October 2020 and remains active with dozens of independent photo posts daily. The featured December 20, 2026 post by @MartaCherryPies compares an unpainted wooden star craft kit with the finished painted ornament beside a Christmas tree.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Post two side-by-side photos—an early beginning and the current result—with the caption \"How it started vs. how it's going\"."
+      ],
+      "source_url": "https://x.com/MartaCherryPies/status/2134716271359123685",
+      "sources": [
+        {
+          "name": "@MartaCherryPies on X",
+          "url": "https://x.com/MartaCherryPies/status/2134716271359123685"
+        },
+        {
+          "name": "@RoyallyBelle_ on X",
+          "url": "https://x.com/RoyallyBelle_/status/2134721616617799968"
+        },
+        {
+          "name": "@wumimiti on X",
+          "url": "https://x.com/wumimiti/status/2134596037889441953"
+        },
+        {
+          "name": "@Qmejs on X",
+          "url": "https://x.com/Qmejs/status/2134578309233340762"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-20",
+      "checked": "2026-12-20T14:18:01-08:00"
+    },
     "how-much-70k-but-you-wrote-30k-there-so-you-saw-it": {
       "name": "'So You Saw It?': The 30k Status Price Chat",
       "ids": [

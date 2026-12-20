@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:25:48-08:00",
+  "updated": "2026-12-20T14:18:02-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1214,6 +1214,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7707047449323425037",
         "buffer_post_id": "6af4eee3cb4c7286fdfaa4eb",
         "sent_at": "2026-11-11T22:41:16.651Z"
+      }
+    },
+    "me-and-who": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2134765859113521371",
+        "buffer_post_id": "6b284b40e5e3a1422b2b48bb",
+        "sent_at": "2026-12-20T13:40:17-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7721504240153283854",
+        "buffer_post_id": "6b284b4c1ade8fa540c60199",
+        "sent_at": "2026-12-20T13:40:17-08:00"
       }
     },
     "me-are-you-developing-a-secret-language-ai-holmes-smile": {
