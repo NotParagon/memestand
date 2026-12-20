@@ -8424,6 +8424,42 @@
       "written": "2026-12-10",
       "checked": "2026-12-10T01:30:00-08:00"
     },
+    "me-and-who": {
+      "name": "Me and Who",
+      "ids": [
+        "me-and-who"
+      ],
+      "status": "short",
+      "image": "images/me-and-who.jpg",
+      "explainer": "A recurring caption format where people post a photo or scene of two cozy, funny, or chaotic figures together—often animals, couples, or matching characters—with the caption \"me and who\" to joke about wanting someone to share the moment with.",
+      "origin": "The exact inventor of the \"me and who\" caption format is unconfirmed; it has circulated widely across X, TikTok, and Instagram for years and remains active with hundreds of independent photo posts daily. The featured December 20, 2026 post by @ceo_of_bina pairs the caption with two fluffy birds huddled side by side on a wooden fence.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Post a photo of two cute, cozy, or chaotic figures doing something together and caption it \"me and who\"."
+      ],
+      "source_url": "https://x.com/ceo_of_bina/status/2134578852269887649",
+      "sources": [
+        {
+          "name": "@ceo_of_bina on X",
+          "url": "https://x.com/ceo_of_bina/status/2134578852269887649"
+        },
+        {
+          "name": "@anuitis_ on X",
+          "url": "https://x.com/anuitis_/status/2134630918371545305"
+        },
+        {
+          "name": "@CauchySchwarz94 on X",
+          "url": "https://x.com/CauchySchwarz94/status/2134634163747557813"
+        },
+        {
+          "name": "@sunglixie0 on X",
+          "url": "https://x.com/sunglixie0/status/2134471887249871321"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-20",
+      "checked": "2026-12-20T13:26:18-08:00"
+    },
     "me-and-you-we-eat-sweater": {
       "ids": [
         "me-and-you-we-eat-sweater"
