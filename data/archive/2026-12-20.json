@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:18-08:00",
+  "updated": "2026-12-20T20:19-08:00",
   "daily": [
     {
       "rank": 1,
@@ -82,7 +82,7 @@
         }
       ],
       "first_seen": "2026-12-15",
-      "score": 50,
+      "score": 50.0,
       "sources": [
         "X"
       ],
@@ -884,7 +884,7 @@
       "credit": "posted by u/moxedana02 on r/memes",
       "also": [],
       "first_seen": "2026-12-15",
-      "score": 62,
+      "score": 62.0,
       "sources": [
         "Reddit"
       ],
