@@ -8577,6 +8577,44 @@
       "written": "2026-12-12",
       "checked": "2026-12-12T00:40:00-08:00"
     },
+    "marked-safe-from": {
+      "name": "Marked Safe From...",
+      "ids": [
+        "marked-safe-from"
+      ],
+      "status": "short",
+      "image": "images/marked-safe-from.jpg",
+      "explainer": "A parody of Facebook's Crisis Response Safety Check badge ('Marked Safe From ___'), used as a caption or reaction format to joke about narrowly avoiding an annoying trend, spoiler, holiday chore, or everyday disaster.",
+      "origin": "Originated in 2016 as spoof screenshots of Facebook's Safety Check feature and remains an evergreen Imgflip top-20 template and X caption format in December 2026. Featured here is @kepamond's post on X on December 20, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Pair 'Marked safe from [X]' with a photo or screenshot showing how you dodged an everyday annoyance, trend, or mishap."
+      ],
+      "source_url": "https://x.com/kepamond/status/2134747900542419280",
+      "kym_url": "https://knowyourmeme.com/memes/marked-safe-from",
+      "credit": "Post by @kepamond on X",
+      "sources": [
+        {
+          "name": "@kepamond on X ('marked safe from ai btw')",
+          "url": "https://x.com/kepamond/status/2134747900542419280"
+        },
+        {
+          "name": "@Imakatt on X ('marked safe from the naughty list')",
+          "url": "https://x.com/Imakatt/status/2134694815413764175"
+        },
+        {
+          "name": "@ThePilot_x on X",
+          "url": "https://x.com/ThePilot_x/status/2134606516602745124"
+        },
+        {
+          "name": "@LiLLeRedd on X",
+          "url": "https://x.com/LiLLeRedd/status/2135037772503409140"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T09:28:00-08:00"
+    },
     "marvel-doomsday-post-credit-scene-infinity-vision-bike-stick": {
       "name": "Marvel Doomsday Post-Credit Scene on 'Infinity Vision' Screens",
       "ids": [
