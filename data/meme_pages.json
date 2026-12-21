@@ -8511,6 +8511,51 @@
       "written": "2026-12-09",
       "checked": "2026-12-09T05:42:00-08:00"
     },
+    "maid-i-made": {
+      "name": "Maid I Made (Animation Meme)",
+      "ids": [
+        "maid-i-made"
+      ],
+      "status": "short",
+      "image": "images/maid-i-made.jpg",
+      "explainer": "A short animation meme, usually about 12 seconds, set to the Touhou fan song \"Maid I Made\" by Akatsuki Records. Artists animate their own characters or fandom characters as small chibi figures that bob and multiply while the lyrics play, including the line \"YOU ARE SUPER SUPER CUTE!\" (in Japanese, \"super-super kawaii\"). Copies often caption the clip \"MAID I MADE\" or \"YOU ARE SUPER SUPER CUTE!!\". The joke is the relentlessly cute, repetitive praise sung over a crowd of tiny characters.",
+      "origin": "The song is \"Maid I Made\", a Touhou vocal track by the circle Akatsuki Records (暁Records). The animation meme built on it is widely credited by later animators to YouTuber sadieyayy (@sadieyayy), whose video \"MAID I MADE\" was uploaded on November 23, 2026 and had about 165,000 views when checked on December 21, 2026; many TikTok and X copies say \"ib: sadieyayy\" or \"og: sadieyayy on youtube\". Independent artists kept posting their own versions on X through December, including @atlusy's \"MAID I MADE!\" on December 20, 2026 (about 1,700 likes).",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "original_url": "https://www.youtube.com/watch?v=GKh5CxawMSw",
+      "source_url": "https://x.com/atlusy/status/2134791458062573882",
+      "kym_url": null,
+      "credit": "Animation by @atlusy on X; original animation meme by sadieyayy (@sadieyayy) on YouTube",
+      "sources": [
+        {
+          "name": "sadieyayy on YouTube (\"MAID I MADE\", November 23, 2026)",
+          "url": "https://www.youtube.com/watch?v=GKh5CxawMSw"
+        },
+        {
+          "name": "@atlusy on X ('MAID I MADE!')",
+          "url": "https://x.com/atlusy/status/2134791458062573882"
+        },
+        {
+          "name": "@ibuki_i3xX on X ('MAID I MADE meme')",
+          "url": "https://x.com/ibuki_i3xX/status/2134598435168776553"
+        },
+        {
+          "name": "@ModifiedPacMan on X ('Maid I Made animation meme')",
+          "url": "https://x.com/ModifiedPacMan/status/2135076837399089636"
+        },
+        {
+          "name": "@Cinninini_ on X ('Maid I made!')",
+          "url": "https://x.com/Cinninini_/status/2132851262949663028"
+        },
+        {
+          "name": "@cynthsynth_3370 on X ('og : sadieyayy on youtube')",
+          "url": "https://x.com/cynthsynth_3370/status/2130575789779226814"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T15:30:00-08:00"
+    },
     "malfoid": {
       "name": "Malfoid",
       "ids": [
