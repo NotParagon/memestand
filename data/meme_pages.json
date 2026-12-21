@@ -737,6 +737,44 @@
       "written": "2026-12-01",
       "checked": "2026-12-01T00:40:00-08:00"
     },
+    "all-my-homies-hate": {
+      "name": "All My Homies Hate...",
+      "ids": [
+        "all-my-homies-hate"
+      ],
+      "status": "short",
+      "image": "images/all-my-homies-hate.jpg",
+      "explainer": "A classic solidarity-roast snowclone ('Fuck [X], all my homies hate [X]' or 'All my homies hate [X]') used to express exaggerated collective dislike for an annoying software tool, subscription, character, or everyday inconvenience.",
+      "origin": "Originated as a viral edited photo-macro snowclone on Twitter and Reddit in late 2019 (originally 'Fuck [X], all my homies use [Y]') and remains an evergreen Imgflip top-100 template and X caption format in December 2026. Featured here is @mattfreed's post on X on December 19, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Pair 'All my homies hate [X]' with a screenshot or image showing why you and everyone you know are done with X."
+      ],
+      "source_url": "https://x.com/mattfreed/status/2134398314091295045",
+      "kym_url": null,
+      "credit": "Post by @mattfreed on X",
+      "sources": [
+        {
+          "name": "@mattfreed on X ('All my homies hate claude')",
+          "url": "https://x.com/mattfreed/status/2134398314091295045"
+        },
+        {
+          "name": "@sugastarks on X",
+          "url": "https://x.com/sugastarks/status/2134752068556775754"
+        },
+        {
+          "name": "@Redking12384 on X",
+          "url": "https://x.com/Redking12384/status/2134807107270529322"
+        },
+        {
+          "name": "@rosevy_kissr on X",
+          "url": "https://x.com/rosevy_kissr/status/2134639252113932508"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T08:25:41-08:00"
+    },
     "altman-apollo-4kb": {
       "name": "Apollo Had 4KB of RAM",
       "ids": [
@@ -4107,6 +4145,44 @@
       "related": [],
       "written": "2026-11-20",
       "checked": "2026-11-20T01:05:00-08:00"
+    },
+    "elf-on-the-shelf": {
+      "name": "Elf on the Shelf",
+      "ids": [
+        "elf-on-the-shelf"
+      ],
+      "status": "short",
+      "image": "images/elf-on-the-shelf.jpg",
+      "explainer": "A seasonal holiday meme format rooted in the 'Elf on the Shelf' Christmas doll, spanning both rhyming visual puns ('You've heard of Elf on the Shelf, now get ready for...') and absurd animations or staged scenes of the elf getting into chaotic antics ('what is my elf on the shelf doing bro').",
+      "origin": "Based on the 2005 picture book and toy The Elf on the Shelf by Carol Aebersold and Chanda Bell; the rhyming visual-pun remix format took off on Tumblr and Reddit in 2016-2017 and resurges every December. Featured here is @ehebai's 3D animated Elf on the Shelf dance clip posted on X on December 20, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Pair a rhyming object and character for a 'You've heard of Elf on the Shelf...' visual pun, or caption an absurd animation/photo of the elf with 'what is my elf on the shelf doing bro'."
+      ],
+      "source_url": "https://x.com/ehebai/status/2134786155740795082",
+      "kym_url": null,
+      "credit": "Animation clip by @ehebai on X",
+      "sources": [
+        {
+          "name": "@ehebai on X ('what is my elf on the shelf doing bro')",
+          "url": "https://x.com/ehebai/status/2134786155740795082"
+        },
+        {
+          "name": "@yachtrockradio on X ('You’ve heard of ‘Elf on the Shelf’…')",
+          "url": "https://x.com/yachtrockradio/status/2134386290774741212"
+        },
+        {
+          "name": "@bigfinish on X ('You've heard of Elf on the Shelf, well here's...')",
+          "url": "https://x.com/bigfinish/status/2134927365230797093"
+        },
+        {
+          "name": "@80sWrestling_ on X ('Yall heard of Elf on the Shelf..')",
+          "url": "https://x.com/80sWrestling_/status/2134328696898998769"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T08:25:41-08:00"
     },
     "employer-wont-extend-contract-mission-finally-over": {
       "name": "How I'm Feeling After My Employer Won't Extend My Contract",

@@ -2,7 +2,7 @@
 
 > MemeStand (https://memestand.com) is an independent, headline-style daily meme report. The lists are the top 10 memes today, trending memes this week, and the best memes of the month (the current calendar month). Ranked by a cross-platform virality score built from X (Twitter) engagement and trending stories, TikTok post views, Instagram post likes, Reddit top feeds (r/memes, r/dankmemes), YouTube video views and Know Your Meme. Updated hourly, 6 AM to 9 PM Pacific Time. On the live lists the credit line links to the original post. The explainer page keeps the description and the other sources.
 
-Last updated: 2026-12-21 07:23 PT (2026-12-21T07:23:00-08:00)
+Last updated: 2026-12-21 08:25 PT (2026-12-21T08:25:00-08:00)
 
 ## Key pages
 
@@ -84,6 +84,7 @@ Last updated: 2026-12-21 07:23 PT (2026-12-21T07:23:00-08:00)
 - [AI Slop Quants vs North Korea](https://memestand.com/meme/ai-slop-vs-nk/): A two-panel money comparison.
 - [Airports 0.0063 Seconds After Opening Boarding (Final Call Screen)](https://memestand.com/meme/airports-0-0063-seconds-after-opening-boarding-final-call/): An image meme with the caption 'Airports 0.0063 seconds after opening boarding:' above a stock photo of an airline gate screen that already reads 'Final…
 - [All I Want for Christmas Is to Not Spend 70% on Rent](https://memestand.com/meme/all-i-want-for-christmas-not-70-percent-rent/): A photo of Mariah Carey in a red Santa outfit with the caption 'All I want for Christmas is to not spend 70% of my paycheck on rent', riffing on her holiday…
+- [All My Homies Hate...](https://memestand.com/meme/all-my-homies-hate/): A classic solidarity-roast snowclone ('Fuck [X], all my homies hate [X]' or 'All my homies hate [X]') used to express exaggerated collective dislike for an…
 - [Altman Houses vs AI Data Centers](https://memestand.com/meme/altman-houses-vs-datacenters/): A macro using a widely circulated photo of OpenAI CEO Sam Altman looking in through a window.
 - [Altman RAM Chart](https://memestand.com/meme/altman-ram-chart/): A flowchart where every stick of RAM gets routed to Sam Altman, skipping gamers and ordinary PC owners.
 - [Amazon: Hurry, Only 3 Left in Stock!!!](https://memestand.com/meme/amazon-only-3-left-in-stock-warehouse/): A two-line caption, 'Amazon: hurry, only 3 left in stock!!!' and 'Amazon's warehouse:', over a cartoon still of a man on a phone in a corridor walled floor…
@@ -200,6 +201,7 @@ Last updated: 2026-12-21 07:23 PT (2026-12-21T07:23:00-08:00)
 - [Ela Esperando pra Me Beijar (Talking About My Hyperfixation)](https://memestand.com/meme/ela-esperando-pra-me-beijar-talking-about-my-hyperfixation/): A Portuguese-language X format: 'ela esperando pra me beijar' ('her waiting to kiss me'), then 'eu falando sobre...' ('me talking about...') and a fandom…
 - [Election Text Spam Badge](https://memestand.com/meme/election-text-spam/): A phone's Messages icon with a huge unread count, captioned as having no friends but plenty of texts from political campaigns.
 - [Electricity Bill for Divine Light](https://memestand.com/meme/electricity-bill-divine-light/): A one-liner about a shockingly high power bill: the poster suspects he was charged for sunlight, divine light and the light at the end of the tunnel.
+- [Elf on the Shelf](https://memestand.com/meme/elf-on-the-shelf/): A seasonal holiday meme format rooted in the 'Elf on the Shelf' Christmas doll, spanning both rhyming visual puns ('You've heard of Elf on the Shelf, now…
 - [Ethan Klein H3 Memes](https://memestand.com/meme/ethan-klein-h3-memes/): A wave of reaction memes about H3 Podcast co-host Ethan Klein after his wife, Hila Klein, publicly accused him of having an affair.
 - [Every Day Is a Fresh Start (Unless It's a Coffin Lid)](https://memestand.com/meme/coffin-lid-every-day-a-fresh-start/): A one-line pep talk in Portuguese - "Comrade, as long as the door that closes isn't the lid of a coffin, every day is a fresh start" - that people repost as…
 - [Every Office on GTA 6 Day](https://memestand.com/meme/every-office-on-gta-6-day/): An AI-made cartoon in which a boss arrives to an empty office because every employee called in 'sick' on GTA VI's release day, then ends up doing the same.
