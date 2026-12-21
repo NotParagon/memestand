@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:21:16-08:00",
+  "updated": "2026-12-21T07:23:12-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -356,6 +356,13 @@
         "url": "https://x.com/MemeStandHQ/status/2124288213569134629",
         "buffer_post_id": "6b022d2f02479690920dc258",
         "sent_at": "2026-11-21T15:45:52-08:00"
+      }
+    },
+    "chuchuchu-animation-meme": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7721768544345672973",
+        "buffer_post_id": "6b293b9f654d46b9c4a566a5",
+        "sent_at": "2026-12-21T06:46:32-08:00"
       }
     },
     "circle-bug-dance": {
