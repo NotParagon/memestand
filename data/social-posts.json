@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:17:58-08:00",
+  "updated": "2026-12-21T14:45:27-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -59,6 +59,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7716572223389125902",
         "buffer_post_id": "6b16c5b561e966098b0127d6",
         "sent_at": "2026-12-07T14:42:40Z"
+      }
+    },
+    "absolute-cinema": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7721889999376993550",
+        "buffer_post_id": "6b29aa13ea0c81de375da8a9",
+        "sent_at": "2026-12-21T14:37:48-08:00"
       }
     },
     "airports-0-0063-seconds-after-opening-boarding-final-call": {
