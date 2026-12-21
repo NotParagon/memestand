@@ -14324,6 +14324,44 @@
       "written": "2026-12-17",
       "checked": "2026-12-17T00:30:00-08:00"
     },
+    "trade-offer": {
+      "name": "Trade Offer",
+      "ids": [
+        "trade-offer"
+      ],
+      "status": "short",
+      "image": "images/trade-offer.jpg",
+      "explainer": "A one-panel image macro framed as a lopsided deal under a red '⚠️ TRADE OFFER ⚠️' banner, splitting into 'i receive:' (or 'i get:') on the left and 'you receive:' (or 'you get:') on the right above a suited figure holding his hands out like a scheming negotiator.",
+      "origin": "Originated on March 18, 2021 when TikToker @bradeazy posted a POV video in a suit under purple LED lights captioned 'POV: You're a girl trying to get with me' with 'i receive: your unconditional love' and 'you receive: the bare minimum'. It remains an evergreen Imgflip top-20 template and active X gaming and pop-culture remix format in December 2026. Featured here is @iamvsus's World of Warcraft remix on X on December 20, 2026.",
+      "origin_confirmed": true,
+      "how_to_use": [
+        "Put something you desperately want under 'i receive' and a comically underwhelming or annoying return under 'you receive' to parody lopsided trades in games, fandoms, or everyday life."
+      ],
+      "source_url": "https://x.com/iamvsus/status/2134479359469863276",
+      "kym_url": "https://knowyourmeme.com/memes/trade-offer",
+      "credit": "Post by @iamvsus on X (template by @bradeazy on TikTok)",
+      "sources": [
+        {
+          "name": "@iamvsus on X ('⚠️ trade offer for wow forever players ⚠️')",
+          "url": "https://x.com/iamvsus/status/2134479359469863276"
+        },
+        {
+          "name": "@Mrashraf_GD on X ('⚠️TRADE OFFER⚠️')",
+          "url": "https://x.com/Mrashraf_GD/status/2134627099453292751"
+        },
+        {
+          "name": "@__JustCay__ on X ('Trade Offer: I bite your ankle')",
+          "url": "https://x.com/__JustCay__/status/2133767521434259612"
+        },
+        {
+          "name": "Know Your Meme — Trade Offer",
+          "url": "https://knowyourmeme.com/memes/trade-offer"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T11:18:00-08:00"
+    },
     "truman-post-office-line": {
       "name": "Truman Show Post Office Line",
       "ids": [
