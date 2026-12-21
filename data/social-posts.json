@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:32:16-08:00",
+  "updated": "2026-12-20T16:19:41-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1377,6 +1377,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7715280673522633998",
         "buffer_post_id": "6b122ef32171fcbd6b0543f3",
         "sent_at": "2026-12-04T03:11:21.352Z"
+      }
+    },
+    "my-honest-reaction": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2134795062097616987",
+        "buffer_post_id": "6b286673f2c012c1b78cd8df",
+        "sent_at": "2026-12-20T15:36:20-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7721534134371339533",
+        "buffer_post_id": "6b2866760a2e7b2b42a60d4b",
+        "sent_at": "2026-12-20T15:37:03-08:00"
       }
     },
     "my-job-shakes-hands-with-ai-not-what-i-studied-in-college": {
