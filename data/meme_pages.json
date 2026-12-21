@@ -428,6 +428,44 @@
       "written": "2026-12-07",
       "checked": "2026-12-07T06:25:00-08:00"
     },
+    "absolute-cinema": {
+      "name": "Absolute Cinema",
+      "ids": [
+        "absolute-cinema"
+      ],
+      "status": "short",
+      "image": "images/absolute-cinema.jpg",
+      "explainer": "A black-and-white reaction image parodying director Martin Scorsese raising both hands in awe above the caption 'ABSOLUTE CINEMA.' Creators redraw the pose with video-game, anime, or cartoon characters and swap the caption to celebrate—or mock—dramatic, chaotic, or hilariously dumb moments.",
+      "origin": "The reaction format grew out of a portrait of Martin Scorsese paired with the 'Absolute Cinema' caption and spread widely across X, Reddit, TikTok, and Imgflip (where it remains a top-30 template in December 2026). The earliest caption creator is unconfirmed. Featured here is @Sal_Predebut's original Portal 2 Wheatley 'ABSOLUTE MORON' parody edit posted on X on December 19, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Redraw a character in the raised-hands pose with 'ABSOLUTE CINEMA'—or a fitting twist like 'ABSOLUTE MORON'—to react to a peak or absurd moment."
+      ],
+      "source_url": "https://x.com/Sal_Predebut/status/2134424790341661088",
+      "kym_url": null,
+      "credit": "Edit by @Sal_Predebut on X",
+      "sources": [
+        {
+          "name": "@Sal_Predebut on X (Portal 2 Wheatley 'ABSOLUTE MORON' edit, Dec 19, 2026)",
+          "url": "https://x.com/Sal_Predebut/status/2134424790341661088"
+        },
+        {
+          "name": "@tponeedlebook on X (Absolute Cinema variation)",
+          "url": "https://x.com/tponeedlebook/status/2134760949844525457"
+        },
+        {
+          "name": "@luretheory_ on X (Absolute Cinema variation)",
+          "url": "https://x.com/luretheory_/status/2135073877755600924"
+        },
+        {
+          "name": "@chesscom on X (Absolute Cinema variation)",
+          "url": "https://x.com/chesscom/status/2135077426954993707"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T12:24:00-08:00"
+    },
     "affleck-i-voted-smoking": {
       "name": "Ben Affleck 'I Voted' Smoking Update",
       "ids": [
@@ -714,6 +752,44 @@
       "related": [],
       "written": "2026-12-10",
       "checked": "2026-12-10T04:20:00-08:00"
+    },
+    "alignment-chart": {
+      "name": "Alignment Chart",
+      "ids": [
+        "alignment-chart"
+      ],
+      "status": "short",
+      "image": "images/alignment-chart.jpg",
+      "explainer": "A 3x3 grid meme adapted from the Dungeons & Dragons morality system—crossing Lawful, Neutral, and Chaotic with Good, Neutral, and Evil—used to sort characters, habits, foods, or tech opinions into nine comedic archetypes.",
+      "origin": "Based on the two-axis alignment table introduced in Dungeons & Dragons and popularized online as a remixable 3x3 image macro across forums, Reddit, and X. The earliest meme-grid creator is unconfirmed. Featured here is @nopeepapp's original 'AI privacy alignment chart' posted on X on December 21, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Place nine examples of a topic into the Lawful-to-Chaotic and Good-to-Evil 3x3 grid, saving Chaotic Evil for the most unhinged option."
+      ],
+      "source_url": "https://x.com/nopeepapp/status/2134816124139102212",
+      "kym_url": null,
+      "credit": "Graphic by @nopeepapp on X",
+      "sources": [
+        {
+          "name": "@nopeepapp on X ('AI privacy alignment chart', Dec 21, 2026)",
+          "url": "https://x.com/nopeepapp/status/2134816124139102212"
+        },
+        {
+          "name": "@VAMPRECULTURE on X (Alignment Chart variation)",
+          "url": "https://x.com/VAMPRECULTURE/status/2134470392756507036"
+        },
+        {
+          "name": "@JiJi63774280433 on X (Alignment Chart variation)",
+          "url": "https://x.com/JiJi63774280433/status/2135044816052314255"
+        },
+        {
+          "name": "@RWoodsFiction on X (Alignment Chart variation)",
+          "url": "https://x.com/RWoodsFiction/status/2134740159853719635"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T12:24:00-08:00"
     },
     "all-i-want-for-christmas-not-70-percent-rent": {
       "name": "All I Want for Christmas Is to Not Spend 70% on Rent",
@@ -12023,7 +12099,8 @@
       "seo_title": "Randy Dance Meme Explained: The 'Randy Dance' Animation Trend | MemeStand",
       "meta_description": "The Randy Dance is a December 2026 animation trend where artists make their own characters do Randy Marsh's goofy dance to SumiiTheSomething's 'Randy Dance' song.",
       "ids": [
-        "randy-dance-animation-meme"
+        "randy-dance-animation-meme",
+        "randy-marsh-dance"
       ],
       "status": "short",
       "explainer": "Artists and animators take the goofy, high-kicking dance Randy Marsh does in a South Park episode and redo it with their own characters, set to the catchy 'Randy Dance' song. Each version keeps the same moves and music and swaps in someone new: original characters, video game characters in Blender, Minecraft skins or Left 4 Dead survivors. The joke is seeing every possible character pull off the exact same silly dance.",
@@ -13548,6 +13625,44 @@
       "related": [],
       "written": "2026-11-05",
       "checked": "2026-11-09T14:17:26-08:00"
+    },
+    "tell-me-without-telling-me": {
+      "name": "Tell Me Without Telling Me",
+      "ids": [
+        "tell-me-without-telling-me"
+      ],
+      "status": "short",
+      "image": "images/tell-me-without-telling-me.jpg",
+      "explainer": "A phrasal caption-and-photo format following the template 'Tell me you're [X] without telling me you're [X],' paired with a telltale image, clip, or screenshot that proves the point indirectly.",
+      "origin": "The phrasal snowclone spread widely across TikTok and X and remains an active daily caption-and-photo format in December 2026. The earliest individual originator is unconfirmed. Featured here is @99Znub's original photo on X on December 21, 2026 ('Tell me you are a #LingOrm fan without telling me you are a LingOrm fan').",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Write 'Tell me you're [fandom, hobby, or trait] without telling me you're [X]' and attach a photo or clip that gives it away immediately."
+      ],
+      "source_url": "https://x.com/99Znub/status/2135052211545842028",
+      "kym_url": null,
+      "credit": "Photo by @99Znub on X",
+      "sources": [
+        {
+          "name": "@99Znub on X (Dec 21, 2026)",
+          "url": "https://x.com/99Znub/status/2135052211545842028"
+        },
+        {
+          "name": "@Jhelitot on X (Tell Me Without Telling Me variation)",
+          "url": "https://x.com/Jhelitot/status/2135034929948000721"
+        },
+        {
+          "name": "@NorgenBiotek on X (Tell Me Without Telling Me variation)",
+          "url": "https://x.com/NorgenBiotek/status/2135075674138489313"
+        },
+        {
+          "name": "@EverydayGreenns on X (Tell Me Without Telling Me variation)",
+          "url": "https://x.com/EverydayGreenns/status/2135068531423314252"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T12:24:00-08:00"
     },
     "thanksgiving-bluetooth-10am-beer": {
       "name": "Bluetooth at 10am on Thanksgiving",
