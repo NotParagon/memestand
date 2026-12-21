@@ -428,6 +428,37 @@
       "written": "2026-12-07",
       "checked": "2026-12-07T06:25:00-08:00"
     },
+    "absolute-cinema": {
+      "name": "Absolute Cinema",
+      "ids": [
+        "absolute-cinema"
+      ],
+      "status": "short",
+      "image": "images/absolute-cinema.jpg",
+      "explainer": "A reaction meme and redraw format featuring a black-and-white figure raising both hands in awe above the caption 'ABSOLUTE CINEMA' (or a pun replacing 'CINEMA'), used to praise an over-the-top, dramatic, or absurdly satisfying moment.",
+      "origin": "The caption and pose spread widely as a reaction image and fan-art redraw template across X, Reddit, and Imgflip, where it sits in the Imgflip top 30 templates. The original poster of the first 'Absolute Cinema' edit is unconfirmed. Featured here is @Sal_Predebut's Portal 2 Wheatley parody edit ('ABSOLUTE MORON') posted on X on December 19, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/Sal_Predebut/status/2134424790341661088",
+      "credit": "Edit by @Sal_Predebut on X",
+      "sources": [
+        {
+          "name": "@Sal_Predebut on X ('Portal 2 Wheatley absolute cinema meme')",
+          "url": "https://x.com/Sal_Predebut/status/2134424790341661088"
+        },
+        {
+          "name": "@tponeedlebook on X ('absolute cinema meme')",
+          "url": "https://x.com/tponeedlebook/status/2134760949844525457"
+        },
+        {
+          "name": "@chesscom on X ('ABSOLUTE CINEMA')",
+          "url": "https://x.com/chesscom/status/2135077426954993707"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T11:24:18-08:00"
+    },
     "affleck-i-voted-smoking": {
       "name": "Ben Affleck 'I Voted' Smoking Update",
       "ids": [
@@ -714,6 +745,37 @@
       "related": [],
       "written": "2026-12-10",
       "checked": "2026-12-10T04:20:00-08:00"
+    },
+    "alignment-chart": {
+      "name": "Alignment Chart",
+      "ids": [
+        "alignment-chart"
+      ],
+      "status": "short",
+      "image": "images/alignment-chart.jpg",
+      "explainer": "A 3x3 grid meme adapted from Dungeons & Dragons' moral alignment system (Lawful/Neutral/Chaotic across Good/Neutral/Evil), used to classify everyday habits, fandom characters, foods, or software behaviors from most rule-abiding to most unhinged.",
+      "origin": "Derived from the nine-point alignment table introduced in Dungeons & Dragons, the 3x3 visual meme format became an evergreen internet template adapted across countless topics; the first internet meme chart creator is unconfirmed. Featured here is @nopeepapp's 'AI privacy alignment chart' posted on X on December 21, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/nopeepapp/status/2134816124139102212",
+      "credit": "Graphic by @nopeepapp on X",
+      "sources": [
+        {
+          "name": "@nopeepapp on X ('made an AI privacy alignment chart')",
+          "url": "https://x.com/nopeepapp/status/2134816124139102212"
+        },
+        {
+          "name": "@RWoodsFiction on X ('Bookmark Alignment Chart')",
+          "url": "https://x.com/RWoodsFiction/status/2134740159853719635"
+        },
+        {
+          "name": "@VAMPRECULTURE on X ('my alignment chart')",
+          "url": "https://x.com/VAMPRECULTURE/status/2134470392756507036"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T11:24:18-08:00"
     },
     "all-i-want-for-christmas-not-70-percent-rent": {
       "name": "All I Want for Christmas Is to Not Spend 70% on Rent",
@@ -12065,6 +12127,42 @@
       "written": "2026-12-17",
       "checked": "2026-12-17T05:40:00-08:00"
     },
+    "randy-marsh-dance": {
+      "name": "Randy Marsh Dance (Animation Meme)",
+      "ids": [
+        "randy-marsh-dance"
+      ],
+      "status": "short",
+      "image": "images/randy-marsh-dance.jpg",
+      "explainer": "A short animation meme trend in which animators redraw or re-animate fandom characters and original characters performing the exaggerated skipping dance originally animated for Randy Marsh in South Park, set to an upbeat rhythmic audio loop.",
+      "origin": "The trend adapts the animated dance sequence into fan-made 2D, pixel-art, and 3D SFM animation loops across X and TikTok, tracked on Know Your Meme Submissions. The earliest individual remix creator of the December 2026 wave is unconfirmed. Featured here is @TheFuntimeSFM's 3D SFM animation posted on X on December 21, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/TheFuntimeSFM/status/2134839703518187687",
+      "kym_url": "https://knowyourmeme.com/memes/randy-marsh-dance",
+      "credit": "Animation by @TheFuntimeSFM on X",
+      "sources": [
+        {
+          "name": "@TheFuntimeSFM on X ('Randy Marsh Dance Trend')",
+          "url": "https://x.com/TheFuntimeSFM/status/2134839703518187687"
+        },
+        {
+          "name": "@m3lmelodyy on X ('randy dance meme')",
+          "url": "https://x.com/m3lmelodyy/status/2134793327291547808"
+        },
+        {
+          "name": "@wngwngjnx112888 on X ('Everyone is doing the Randy Dance')",
+          "url": "https://x.com/wngwngjnx112888/status/2134935967287202181"
+        },
+        {
+          "name": "Know Your Meme — Randy Marsh Dance",
+          "url": "https://knowyourmeme.com/memes/randy-marsh-dance"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T11:24:18-08:00"
+    },
     "reaction-youtubers-starting-the-video-with-a-really-funny-clip-from-later-in-the-video": {
       "name": "Reaction YouTubers Starting the Video With a Funny Clip From Later",
       "ids": [
@@ -13548,6 +13646,37 @@
       "related": [],
       "written": "2026-11-05",
       "checked": "2026-11-09T14:17:26-08:00"
+    },
+    "tell-me-without-telling-me": {
+      "name": "Tell Me Without Telling Me",
+      "ids": [
+        "tell-me-without-telling-me"
+      ],
+      "status": "short",
+      "image": "images/tell-me-without-telling-me.jpg",
+      "explainer": "A snowclone caption format ('Tell me [X] without telling me [X]') paired with a photo or short clip that proves the claim through an exaggerated or hyper-specific visual clue instead of stating it outright.",
+      "origin": "The snowclone spread across TikTok, X, and Reddit as a participatory prompt and everyday photo-caption joke; its original inventor is unconfirmed. Featured here is @99Znub's photo posted on X on December 21, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/99Znub/status/2135052211545842028",
+      "credit": "Photo by @99Znub on X",
+      "sources": [
+        {
+          "name": "@99Znub on X ('Tell me you are a #LingOrm fan without telling me...')",
+          "url": "https://x.com/99Znub/status/2135052211545842028"
+        },
+        {
+          "name": "@Jhelitot on X ('Tell me you're a Bestie without telling me...')",
+          "url": "https://x.com/Jhelitot/status/2135034929948000721"
+        },
+        {
+          "name": "@NorgenBiotek on X ('Tell me you've been running too many qPCRs without telling me...')",
+          "url": "https://x.com/NorgenBiotek/status/2135075674138489313"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T11:24:18-08:00"
     },
     "thanksgiving-bluetooth-10am-beer": {
       "name": "Bluetooth at 10am on Thanksgiving",
