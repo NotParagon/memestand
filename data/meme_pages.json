@@ -2704,6 +2704,44 @@
       "written": "2026-12-18",
       "checked": "2026-12-18T07:26:00-08:00"
     },
+    "chuchuchu-animation-meme": {
+      "name": "Chu Chu Chu (Animation Meme)",
+      "ids": [
+        "chuchuchu-animation-meme"
+      ],
+      "status": "short",
+      "image": "images/chuchuchu-animation-meme.jpg",
+      "explainer": "An animation meme ('Chu Chu Chu MeMe!!' / 'chuchuchu♡meme') where independent artists animate original characters or game and anime casts blowing kisses and reacting to a bouncy 'Chu Chu Chu' audio track in a pink pastel frame.",
+      "origin": "Circulated widely across X and Japanese/English fan-animation communities in December 2026, with dozens of artists posting their own 17-second versions using shared pink-curtain timing templates. The exact first creator of the template is unconfirmed; featured here is @KrunchyKibbles's own Dragalia Lost fan animation posted on X on December 19, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Animate your own characters or favorite fandom cast performing the 'Chu Chu Chu' kiss-and-reaction sequence inside a pastel frame."
+      ],
+      "source_url": "https://x.com/KrunchyKibbles/status/2134666486149189947",
+      "kym_url": null,
+      "credit": "Animation by @KrunchyKibbles on X",
+      "sources": [
+        {
+          "name": "@KrunchyKibbles on X ('THE CHUCHUCHU MEME HAS BEEN MADE')",
+          "url": "https://x.com/KrunchyKibbles/status/2134666486149189947"
+        },
+        {
+          "name": "@mofu174cm on X (chuchuchu♡meme)",
+          "url": "https://x.com/mofu174cm/status/2134486122143285639"
+        },
+        {
+          "name": "@_Cheese_22 on X (chuchuchu meme)",
+          "url": "https://x.com/_Cheese_22/status/2134815751399940399"
+        },
+        {
+          "name": "@aya18mame on X ('Chu Chu Chu MeMe!! art trend')",
+          "url": "https://x.com/aya18mame/status/2134867283629744480"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T05:29:00-08:00"
+    },
     "circle-bug-dance": {
       "name": "Circle Bug Dance",
       "seo_title": "Circle Bug Dance Animation Meme: Meaning & Origin | MemeStand",
@@ -4248,6 +4286,44 @@
       "written": "2026-12-15",
       "checked": "2026-12-15T11:25:27-08:00"
     },
+    "expectation-vs-reality": {
+      "name": "Expectation vs. Reality",
+      "ids": [
+        "expectation-vs-reality"
+      ],
+      "status": "short",
+      "image": "images/expectation-vs-reality.jpg",
+      "explainer": "A classic two-panel or before-and-after comparison format ('Expectation vs. Reality') contrasting an idealized plan, pose, or project against the awkward real-world result.",
+      "origin": "One of the oldest visual joke structures in print and internet culture, famously prototyped in a 1921 Judge magazine cartoon ('How you think you look when a flashlight is taken. / How you really look.'). Still actively remixed on X in December 2026; featured here is that 1921 public-domain cartoon posted by @BiancoDavinci on X on December 20, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Place your polished plan or ideal image on the left ('Expectation') and the chaotic actual outcome on the right ('Reality')."
+      ],
+      "source_url": "https://x.com/BiancoDavinci/status/2134699956556517490",
+      "kym_url": null,
+      "credit": "1921 public-domain cartoon posted by @BiancoDavinci on X",
+      "sources": [
+        {
+          "name": "@BiancoDavinci on X (1921 Judge magazine cartoon)",
+          "url": "https://x.com/BiancoDavinci/status/2134699956556517490"
+        },
+        {
+          "name": "@autodidak_af on X",
+          "url": "https://x.com/autodidak_af/status/2134665140289339898"
+        },
+        {
+          "name": "@Tjalo33 on X",
+          "url": "https://x.com/Tjalo33/status/2134933140699271597"
+        },
+        {
+          "name": "@ctoitesmagnifik on X",
+          "url": "https://x.com/ctoitesmagnifik/status/2134687480905396540"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T05:29:00-08:00"
+    },
     "fan-without-the-fanbase": {
       "name": "Being a Fan Without the Fanbase",
       "ids": [
@@ -4878,6 +4954,44 @@
       "related": [],
       "written": "2026-12-02",
       "checked": "2026-12-02T19:20:00-08:00"
+    },
+    "girl-math": {
+      "name": "Girl Math",
+      "ids": [
+        "girl-math"
+      ],
+      "status": "short",
+      "image": "images/girl-math.jpg",
+      "explainer": "A tongue-in-cheek meme format ('girl math') poking fun at creative budgeting, shopping justifications, or improvised back-of-the-envelope calculations.",
+      "origin": "Popularized across radio clips, TikTok, and X as a lighthearted joke about playful mental accounting; the exact first online coiner is unconfirmed. It saw a fresh late-December 2026 bump on X. Featured here is @Chartreuse_cos's original December 20, 2026 photo of handwritten cosplay prop math ('cir:52, radius:8, diam:16, 52/4=13').",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Caption a delightfully improvised calculation, shopping justification, or craft-table equation with 'girl math'."
+      ],
+      "source_url": "https://x.com/Chartreuse_cos/status/2134707918045945980",
+      "kym_url": null,
+      "credit": "Photo by @Chartreuse_cos on X",
+      "sources": [
+        {
+          "name": "@Chartreuse_cos on X ('girl math')",
+          "url": "https://x.com/Chartreuse_cos/status/2134707918045945980"
+        },
+        {
+          "name": "@RevoGangSta777 on X",
+          "url": "https://x.com/RevoGangSta777/status/2134608055048286312"
+        },
+        {
+          "name": "@SteveHemstreet on X",
+          "url": "https://x.com/SteveHemstreet/status/2134741825172763047"
+        },
+        {
+          "name": "@mdrizzy22 on X",
+          "url": "https://x.com/mdrizzy22/status/2134321097709629742"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T05:29:00-08:00"
     },
     "girlfriend-tells-you-about-her-first-kill": {
       "name": "When Your Girlfriend Tells You About Her First Kill",
@@ -6826,6 +6940,44 @@
       "related": [],
       "written": "2026-12-07",
       "checked": "2026-12-07T15:35:04-08:00"
+    },
+    "in-this-economy": {
+      "name": "In This Economy?",
+      "ids": [
+        "in-this-economy"
+      ],
+      "status": "short",
+      "image": "images/in-this-economy.jpg",
+      "explainer": "A recurring deadpan punchline ('In this economy?') paired with grocery-store skits, receipts, shrinkflation photos, or everyday luxuries to joke about the cost of living.",
+      "origin": "A long-running comedy and internet catchphrase whose exact first meme creator is unconfirmed, continuing to draw hundreds of daily photo and video posts on X in December 2026. Featured here is @BankofSpanky's own 10-second supermarket comedy clip uploaded to X on December 21, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "React with 'In this economy?' to any everyday expense, shrinkflation sighting, or comically modest purchase."
+      ],
+      "source_url": "https://x.com/BankofSpanky/status/2134996016231272768",
+      "kym_url": null,
+      "credit": "Video by @BankofSpanky on X",
+      "sources": [
+        {
+          "name": "@BankofSpanky on X (supermarket clip)",
+          "url": "https://x.com/BankofSpanky/status/2134996016231272768"
+        },
+        {
+          "name": "@laufzeyi on X",
+          "url": "https://x.com/laufzeyi/status/2134977214609564013"
+        },
+        {
+          "name": "@frogeggpoonpoon on X",
+          "url": "https://x.com/frogeggpoonpoon/status/2134987867810078888"
+        },
+        {
+          "name": "@winifew on X",
+          "url": "https://x.com/winifew/status/2134979236654157839"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T05:29:00-08:00"
     },
     "indomitable-human-spirit-aliens-nuke-the-planet": {
       "name": "'Indomitable Human Spirit' Fans When the Aliens Just Nuke the Planet",
@@ -10372,6 +10524,44 @@
       "related": [],
       "written": "2026-12-13",
       "checked": "2026-12-13T22:25:00-08:00"
+    },
+    "no-thoughts-just-vibes": {
+      "name": "No Thoughts, Just Vibes",
+      "ids": [
+        "no-thoughts-just-vibes"
+      ],
+      "status": "short",
+      "image": "images/no-thoughts-just-vibes.jpg",
+      "explainer": "A caption meme using the phrase 'No thoughts, just vibes' over a carefree, goofy, or blank-staring animal, pet, or reaction clip to describe a blissfully empty-headed mood.",
+      "origin": "An evergreen internet catchphrase whose exact original inventor is unconfirmed. It spiked again on X in late December 2026 across independent pet and reaction uploads. Featured here is a short tabby-cat-in-a-tie car clip posted by @AlphaRaf on X on December 20, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Pair 'No thoughts, just vibes' with a clip or photo of a pet or character completely zoning out or happily grooving."
+      ],
+      "source_url": "https://x.com/AlphaRaf/status/2134912772378972656",
+      "kym_url": null,
+      "credit": "Posted by @AlphaRaf on X (trend inventor unconfirmed)",
+      "sources": [
+        {
+          "name": "@AlphaRaf on X ('No thoughts. Just vibes.')",
+          "url": "https://x.com/AlphaRaf/status/2134912772378972656"
+        },
+        {
+          "name": "@ohyeiju on X",
+          "url": "https://x.com/ohyeiju/status/2134819808957137164"
+        },
+        {
+          "name": "@routinepool on X",
+          "url": "https://x.com/routinepool/status/2134668591974977765"
+        },
+        {
+          "name": "@gracestephh11 on X",
+          "url": "https://x.com/gracestephh11/status/2134988656083415430"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-21",
+      "checked": "2026-12-21T05:29:00-08:00"
     },
     "nobody-is-more-stressed-than-a-19-25-yro-thinking-they-are-running-out-of-time": {
       "name": "Nobody Is More Stressed Than a 19-25 Yro Thinking They Are Running Out of Time",
