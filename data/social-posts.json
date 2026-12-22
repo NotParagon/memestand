@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:24:10-08:00",
+  "updated": "2026-12-21T19:16:19-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -219,6 +219,10 @@
         "url": "https://x.com/MemeStandHQ/status/2134808677878039029",
         "buffer_post_id": "6b287321f2c012c1b790f0be",
         "sent_at": "2026-12-20T16:30:26-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7721960947799395598",
+        "buffer_post_id": "6b29ea95b3fbd43a63ac9845"
       }
     },
     "boom-clap-confetti-pop": {
