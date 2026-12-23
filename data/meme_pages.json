@@ -15443,6 +15443,54 @@
       "written": "2026-11-24",
       "checked": "2026-11-24T01:00:00-08:00"
     },
+    "we-have-it-at-home": {
+      "name": "We Have ___ at Home",
+      "ids": [
+        "we-have-it-at-home"
+      ],
+      "status": "short",
+      "image": "images/we-have-it-at-home.jpg",
+      "explainer": "A setup-and-letdown joke: someone asks for something (\"Mom, can we have ___?\"), a parent answers \"No, we have ___ at home,\" and the punchline, labeled \"___ at home:\", is a picture of a cheaper, stranger, or clearly worse stand-in. Recent copies on X swap in games, characters, and fandoms, such as \"Mom can we have Balatro?\" \"We already have Balatro at home\" \"Balatro at home:\" over a screenshot of a different anime card game.",
+      "origin": "Know Your Meme traces the joke to the familiar parental line about wanting takeout and being told there is food at home, with an early Twitter version posted by @Guesswhocruz on April 8, 2009. Image versions showing the disappointing food at home spread in April 2019, and non-food versions followed. The format was still being copied by many independent accounts on X in December 2026. The example shown is @yusha_hz's own post on X from December 19, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Write the request and the \"we have ___ at home\" refusal, then show a picture of the inferior substitute labeled \"___ at home:\""
+      ],
+      "source_url": "https://x.com/yusha_hz/status/2134502323661730261",
+      "kym_url": "https://knowyourmeme.com/memes/we-have-food-at-home",
+      "credit": "Posted by @yusha_hz on X",
+      "sources": [
+        {
+          "name": "@yusha_hz on X (Dec 19, 2026)",
+          "url": "https://x.com/yusha_hz/status/2134502323661730261"
+        },
+        {
+          "name": "@bonevoid on X (Dec 19, 2026)",
+          "url": "https://x.com/bonevoid/status/2134545822167765180"
+        },
+        {
+          "name": "@HornedTora on X (Dec 19, 2026)",
+          "url": "https://x.com/HornedTora/status/2134488200877855127"
+        },
+        {
+          "name": "@akdjfkeoxnflsi on X (Dec 20, 2026)",
+          "url": "https://x.com/akdjfkeoxnflsi/status/2134840913859916268"
+        },
+        {
+          "name": "@ethe_as on X (Dec 22, 2026)",
+          "url": "https://x.com/ethe_as/status/2135324873484325327"
+        },
+        {
+          "name": "Know Your Meme: We Have Food at Home",
+          "url": "https://knowyourmeme.com/memes/we-have-food-at-home"
+        }
+      ],
+      "related": [
+        "hungarians-mom-can-we-have-some-macarons-we-have-macarons-at-home"
+      ],
+      "written": "2026-12-22",
+      "checked": "2026-12-22T18:24:43-08:00"
+    },
     "we-regret-to-inform-you-bobcat": {
       "ids": [
         "we-regret-to-inform-you-bobcat"

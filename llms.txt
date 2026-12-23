@@ -2,7 +2,7 @@
 
 > MemeStand (https://memestand.com) is an independent, headline-style daily meme report. The lists are the top 10 memes today, trending memes this week, and the best memes of the month (the current calendar month). Ranked by a cross-platform virality score built from X (Twitter) engagement and trending stories, TikTok post views, Instagram post likes, Reddit top feeds (r/memes, r/dankmemes), YouTube video views and Know Your Meme. Updated hourly, 6 AM to 9 PM Pacific Time. On the live lists the credit line links to the original post. The explainer page keeps the description and the other sources.
 
-Last updated: 2026-12-22 17:24 PT (2026-12-22T17:24:00-08:00)
+Last updated: 2026-12-22 18:24 PT (2026-12-22T18:24:00-08:00)
 
 ## Key pages
 
@@ -604,6 +604,7 @@ Last updated: 2026-12-22 17:24 PT (2026-12-22T17:24:00-08:00)
 - ["We Could Stay Here, or We Could Go Up" (TikTok Motivation Sound)](https://memestand.com/meme/we-could-stay-here-or-we-could-go-up/): The sound opens with a voice saying "We could stay here, or we could go up.
 - [We Don't Serve Their Kind in Here (AI)](https://memestand.com/meme/we-dont-serve-their-kind-in-here-ai/): A still of the Mos Eisley cantina bartender from Star Wars (1977) telling Luke 'We don't serve their kind in here' about his droids, captioned 'As a kid, I…
 - [We Felt the Mog Across the Gym](https://memestand.com/meme/we-felt-the-mog-across-the-gym/): A TikTok sound where someone says "we felt the mog like all the way across the gym, to the point where I just left." To "mog" is internet slang for…
+- [We Have ___ at Home](https://memestand.com/meme/we-have-it-at-home/): A setup-and-letdown joke: someone asks for something ("Mom, can we have ___?"), a parent answers "No, we have ___ at home," and the punchline, labeled "___…
 - ['We Need a New Kids Show': Biker Mice From Mars](https://memestand.com/meme/biker-mice-from-mars-new-kids-show/): A three-panel black-and-white comic of TV executives.
 - [We Regret to Inform You (Bob-Haircut Cat)](https://memestand.com/meme/we-regret-to-inform-you-bobcat/): A short clip of a grinning cartoon cat with a bob haircut firing a cartoon gun at nothing in particular, captioned "'We regret to inform you' / You'll…
 - ["We Still Talk About You" (Vine)](https://memestand.com/meme/we-still-talk-about-you-vine/): An illustration of a person lying face-down in the grass, drawn above a cutaway of the soil, with the caption '"We still talk about you"' and the Vine logo…
