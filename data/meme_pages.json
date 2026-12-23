@@ -7382,6 +7382,46 @@
       "written": "2026-12-07",
       "checked": "2026-12-07T01:35:00-08:00"
     },
+    "it-is-wednesday-my-dudes": {
+      "name": "It Is Wednesday, My Dudes",
+      "ids": [
+        "it-is-wednesday-my-dudes"
+      ],
+      "status": "short",
+      "image": "images/it-is-wednesday-my-dudes.jpg",
+      "explainer": "A pale, round Budgett's frog sitting on a white background, with the handwritten words \"It is Wednesday,\" above it and \"my dudes\" below. People post the frog, or draw their own version of it, on Wednesdays as a deadpan weekly check-in. The joke is simply announcing the day of the week with a very round frog.",
+      "origin": "Know Your Meme traces the image to a Tumblr post titled 'Wednesday' by kidpix2 on December 10, 2014, which went on to gain tens of thousands of notes. The frog returns every Wednesday, and on Wednesday, December 23, 2026, several independent accounts on X posted the classic image or their own frog redraws, such as frogs in Santa hats, Club Penguin-style frogs and a pixel-art frog. The example shown is the classic image as posted on X by @ejgallagher1 on December 23, 2026.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "source_url": "https://knowyourmeme.com/memes/it-is-wednesday-my-dudes",
+      "kym_url": "https://knowyourmeme.com/memes/it-is-wednesday-my-dudes",
+      "credit": "kidpix2 on Tumblr",
+      "sources": [
+        {
+          "name": "Know Your Meme: It Is Wednesday My Dudes (origin: kidpix2 on Tumblr, December 10, 2014)",
+          "url": "https://knowyourmeme.com/memes/it-is-wednesday-my-dudes"
+        },
+        {
+          "name": "@ejgallagher1 on X (classic image, December 23, 2026)",
+          "url": "https://x.com/ejgallagher1/status/2135646611007021398"
+        },
+        {
+          "name": "@Leftforuncle65 on X (frogs in Santa hats, December 23, 2026)",
+          "url": "https://x.com/Leftforuncle65/status/2135635638716141811"
+        },
+        {
+          "name": "@Cardiomachtduen on X (Club Penguin-style frogs, December 23, 2026)",
+          "url": "https://x.com/Cardiomachtduen/status/2135603837452853619"
+        },
+        {
+          "name": "@vardo_games on X (pixel-art frog, December 23, 2026)",
+          "url": "https://x.com/vardo_games/status/2135611881654305101"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-23",
+      "checked": "2026-12-23T05:25:00-08:00"
+    },
     "its-almost-christmas-and-ive-never-felt-less-christmassy-in-my-life": {
       "name": "It's Almost Christmas, and I've Never Felt Less Christmassy",
       "ids": [
