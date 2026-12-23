@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T12:23:10-08:00",
+  "updated": "2026-12-23T13:19:33-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -73,6 +73,13 @@
         "url": "https://x.com/MemeStandHQ/status/2131053189831037046",
         "buffer_post_id": "6b1ac98f09500076f033e9aa",
         "sent_at": "2026-12-10T15:55:00Z"
+      }
+    },
+    "all-my-homies-hate": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7722600641113132301",
+        "buffer_post_id": "6b2c306e3bd26f9f13f80700",
+        "sent_at": "2026-12-23T12:35:35-08:00"
       }
     },
     "altman-ram": {
