@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:19-08:00",
+  "updated": "2026-12-23T11:19-08:00",
   "daily": [
     {
       "rank": 1,
@@ -63,7 +63,7 @@
         }
       ],
       "first_seen": "2026-12-21",
-      "score": 50.0,
+      "score": 50,
       "sources": [
         "X"
       ],
@@ -127,7 +127,7 @@
         }
       ],
       "first_seen": "2026-12-21",
-      "score": 42.0,
+      "score": 42,
       "sources": [
         "X",
         "Know Your Meme"
@@ -924,7 +924,7 @@
       "credit": "posted by u/moxedana02 on r/memes",
       "also": [],
       "first_seen": "2026-12-15",
-      "score": 62.0,
+      "score": 62,
       "sources": [
         "Reddit"
       ],
