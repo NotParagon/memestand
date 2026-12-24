@@ -3927,6 +3927,46 @@
       "written": "2026-12-07",
       "checked": "2026-12-07T01:35:00-08:00"
     },
+    "didi-camel": {
+      "name": "Didi Camel (Skull Camel)",
+      "ids": [
+        "didi-camel"
+      ],
+      "status": "short",
+      "image": "images/didi-camel.jpg",
+      "explainer": "A surreal emoji meme built around a gray, one-humped camel with a skull for a head. People paste the emoji, redraw it, or drop it into existing image macros, often joking about \"didi camel\" or \"4 didi camels.\" The name is a deliberate misspelling play on \"Didy,\" itself a misspelling of Diddy.",
+      "origin": "Know Your Meme says the emoji and the name \"Didi Camel\" purportedly first appeared on October 1, 2026, in a Discord message by Music_4dayz. The earliest public posts we could verify are Instagram posts by music.4dayz on November 2–3, 2026, including \"The Didi camel bro\" on November 3. The format then spread to X, where users posted the emoji and independent redraws, 3D models, and edits.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://www.instagram.com/music.4dayz/p/DfRxyUMNWyh/",
+      "kym_url": "https://knowyourmeme.com/memes/didi-camel",
+      "credit": "music.4dayz on Instagram",
+      "sources": [
+        {
+          "name": "music.4dayz on Instagram (\"The Didi camel bro\", Nov 3, 2026)",
+          "url": "https://www.instagram.com/music.4dayz/p/DfRxyUMNWyh/"
+        },
+        {
+          "name": "@ectoFantasy on X (clean skull-camel emoji, featured here)",
+          "url": "https://x.com/ectoFantasy/status/2135211973419905091"
+        },
+        {
+          "name": "@notyhgnbtw on X (Dec 24, 2026)",
+          "url": "https://x.com/notyhgnbtw/status/2135929012342108586"
+        },
+        {
+          "name": "@Jimmyistimmy47 on X (3D model, Dec 22, 2026)",
+          "url": "https://x.com/Jimmyistimmy47/status/2135355490314195443"
+        },
+        {
+          "name": "Know Your Meme: Didi Camel",
+          "url": "https://knowyourmeme.com/memes/didi-camel"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-24",
+      "checked": "2026-12-24T15:22:20-08:00"
+    },
     "disassociating-from-a-conversation-i-dont-like": {
       "name": "Disassociating From a Conversation I Don't Like",
       "ids": [
