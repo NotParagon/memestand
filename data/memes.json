@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:13-08:00",
+  "updated": "2026-12-24T15:20-08:00",
   "daily": [
     {
       "rank": 1,
@@ -40,6 +40,42 @@
     },
     {
       "rank": 2,
+      "id": "oiia-cat",
+      "title": "OIIA SPINNING CAT: 'FELIZ OIIA' CHRISTMAS REMIX HITS 481K VIEWS ON X",
+      "image": "images/oiia-cat.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/fan_oiiaoiia/status/2135721693620670490",
+      "source_name": "X @fan_oiiaoiia",
+      "credit": "Clip by @fan_oiiaoiia on X",
+      "also": [
+        {
+          "label": "X @oiiaoiiameme",
+          "url": "https://x.com/oiiaoiiameme/status/2135752438481317954"
+        },
+        {
+          "label": "X @ninjatwinkies1",
+          "url": "https://x.com/ninjatwinkies1/status/2135390544423702568"
+        },
+        {
+          "label": "X @kenzyakato",
+          "url": "https://x.com/kenzyakato/status/2135530827622850562"
+        },
+        {
+          "label": "X @xertxetin",
+          "url": "https://x.com/xertxetin/status/2136111229445788035"
+        }
+      ],
+      "first_seen": "2026-12-23",
+      "score": 56.8,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 24 3 PM PT refresh: promoted from today's vetted daily-pool.json (watchVideo audio+visual clean) to replace hard-no safety-skipped blue-giga-bart on daily. Live X stats verified Dec 24 3:20 PM PT: 481,023 views, 16,575 likes, 3,950 reposts; 16 distinct independent X authors in 7d (5 in 48h). 0 overlap with Dec 23 archive.",
+      "name": "OIIA Spinning Cat (Feliz Oiia Christmas Remix)"
+    },
+    {
+      "rank": 3,
       "id": "elf-on-the-shelf",
       "title": "ELF ON THE SHELF: DANCING 3D ELF CLIP AND 'YOU'VE HEARD OF ELF ON THE SHELF...' REMIXES PEAK BEFORE CHRISTMAS",
       "image": "images/elf-on-the-shelf.jpg",
@@ -75,7 +111,7 @@
       "name": "Elf on the Shelf"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "id": "ggsl-ganggangsullae-animation",
       "title": "HOMEWARD SOULS / GGSL ANIMATION MEME: ANIMATORS REDO ABM'S ARM-SWING DANCE WITH CATS AND THEIR OWN CHARACTERS",
       "image": "images/ggsl-ganggangsullae-animation.jpg",
@@ -111,7 +147,7 @@
       "name": "Homeward Souls / GGSL Animation Meme"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "in-this-economy",
       "title": "'IN THIS ECONOMY?': PRICE-SHOCK CATCHPHRASE KEEPS GETTING SUPERMARKET AND SHOPPING MEMES",
       "image": "images/in-this-economy.jpg",
@@ -147,7 +183,7 @@
       "name": "In This Economy?"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "id": "chuchuchu-animation-meme",
       "title": "CHU CHU CHU ANIMATION MEME: ARTISTS ANIMATE THEIR CHARACTERS IN MATCHING KISSY TEMPLATES",
       "image": "images/chuchuchu-animation-meme.jpg",
@@ -183,7 +219,7 @@
       "name": "Chu Chu Chu (Animation Meme)"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "id": "always-has-been",
       "title": "'WAIT, IT'S ALL ___? ALWAYS HAS BEEN': ASTRONAUT REVEAL TEMPLATE KEEPS GETTING CAT, PLACE AND FANDOM REMIXES",
       "image": "images/always-has-been.jpg",
@@ -219,7 +255,7 @@
       "name": "Always Has Been (Wait, It's All Ohio?)"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "tier-list",
       "title": "TIER LIST MEMES: S-TO-D RANKING CHARTS KEEP SORTING EVERYTHING FROM CAT MEMES TO CHRISTMAS PICKS",
       "image": "images/tier-list.jpg",
@@ -251,7 +287,7 @@
       "name": "Tier List"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "id": "tell-me-without-telling-me",
       "title": "'TELL ME ___ WITHOUT TELLING ME ___': PHOTO CAPTIONS THAT PROVE THE POINT WITHOUT SAYING IT",
       "image": "images/tell-me-without-telling-me.jpg",
@@ -283,7 +319,7 @@
       "name": "Tell Me Without Telling Me"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "padoru",
       "title": "PADORU: CHRISTMAS EVE CHIBI SANTA ANIMATIONS AND REDRAWS SURGE 2.1X ACROSS X",
       "image": "images/padoru.jpg",
@@ -321,38 +357,6 @@
       ],
       "notes": "Dec 24 6 AM PT main refresh: promoted from today's vetted daily-pool.json (247 X media posts in last 24h vs 119 prev 24h = 2.08x RISING, 25+ distinct authors). Replaces it-is-wednesday-my-dudes (31.1) on Thursday Dec 24 daily list; 0 overlap with Dec 23 archive.",
       "name": "Padoru (Christmas Eve Chibi Animation Meme)"
-    },
-    {
-      "rank": 10,
-      "id": "blue-giga-bart",
-      "title": "BLUE GIGA BART: SURREAL BLUE GIGACHAD-STYLE CHARACTER CLIPS KEEP GETTING NEW EDITS ON X",
-      "image": "images/blue-giga-bart.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/thighskt25324/status/2134949309863055676",
-      "source_name": "X @thighskt25324",
-      "credit": "Clip by @thighskt25324 on X",
-      "also": [
-        {
-          "label": "X @Nikola244243",
-          "url": "https://x.com/Nikola244243/status/2135115227876208663"
-        },
-        {
-          "label": "X @theprodaniel_",
-          "url": "https://x.com/theprodaniel_/status/2135780867918430328"
-        },
-        {
-          "label": "X @B_Rockin_98",
-          "url": "https://x.com/B_Rockin_98/status/2135534868272484754"
-        }
-      ],
-      "first_seen": "2026-12-21",
-      "score": 32.3,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, ready/unposted, 0 overlap with Dec 23 archive): absurdist blue Gigachad-style 'Blue Giga Bart' character clip trend with independent uploads from @thighskt25324, @Nikola244243, @theprodaniel_ (Dec 23) and @B_Rockin_98. X media posts matching 'blue giga bart' / 'giga bart' / 'blue bart' 7 in last 24h vs 6 prev 24h (1.17x), window 08Z Dec 22-08Z Dec 24. Best verified copy @Nikola244243 re-read via X API ~12:22 AM PT Dec 24: 1,692 views, 114 likes; @thighskt25324 610 views, 21 likes. Trend inventor unconfirmed; credited to the featured clip's poster @thighskt25324 as its creator upload. Site still clean.",
-      "name": "Blue Giga Bart"
     }
   ],
   "weekly": [

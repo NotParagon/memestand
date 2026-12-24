@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T14:13:02-08:00",
+  "updated": "2026-12-24T15:20:46-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -2163,6 +2163,13 @@
         "url": "https://x.com/MemeStandHQ/status/2123093695096389976",
         "buffer_post_id": "6afdd4b1b35a3030f0456f91",
         "sent_at": "2026-11-18T16:39:16.950Z"
+      }
+    },
+    "tier-list": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7723002269268036878",
+        "buffer_post_id": "6b2d9db8799bc4be8f43886a",
+        "sent_at": "2026-12-24T14:34:09-08:00"
       }
     },
     "trade-offer": {
