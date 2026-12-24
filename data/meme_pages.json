@@ -11417,6 +11417,50 @@
       "written": "2026-11-28",
       "checked": "2026-11-28T00:30:00-08:00"
     },
+    "padoru": {
+      "name": "Padoru (Christmas Eve Chibi Animation Meme)",
+      "ids": [
+        "padoru"
+      ],
+      "status": "short",
+      "image": "images/padoru.jpg",
+      "explainer": "An annual Christmas animation and redraw meme based on a chibi version of Nero Claudius from Fate/Extra (2010) spinning in a Santa outfit and singing 'Hashire sori yo / Kaze no you ni / Tsukimihara wo / Padoru Padoru.' Every December, especially on Christmas Eve, artists and VTubers animate or redraw their own characters in the same chibi Santa loop.",
+      "origin": "Originates from a short comic Christmas scene in the 2010 PSP game Fate/Extra featuring Nero Claudius, which grew into a recurring December redraw and animation format across anime, gaming, and VTuber communities. During the 24 hours ending early December 24, 2026, X saw 224 media posts vs. 121 in the prior 24 hours across 25+ distinct original authors. Featured here is an original 8.7-second chibi Santa animation by @Miaelou_VT on X.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/Miaelou_VT/status/2136049961611448486",
+      "kym_url": null,
+      "credit": "@Miaelou_VT on X",
+      "sources": [
+        {
+          "name": "@Miaelou_VT on X (original chibi Santa Padoru animation)",
+          "url": "https://x.com/Miaelou_VT/status/2136049961611448486"
+        },
+        {
+          "name": "@zukechum on X",
+          "url": "https://x.com/zukechum/status/2135987609931538722"
+        },
+        {
+          "name": "@ayataka8412 on X",
+          "url": "https://x.com/ayataka8412/status/2135994738004393984"
+        },
+        {
+          "name": "@hikari_festival on X",
+          "url": "https://x.com/hikari_festival/status/2136039933290668127"
+        },
+        {
+          "name": "@LCLook1 on X",
+          "url": "https://x.com/LCLook1/status/2135990398782992408"
+        },
+        {
+          "name": "@KAYA_kaya430 on X",
+          "url": "https://x.com/KAYA_kaya430/status/2136068345447518587"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-24",
+      "checked": "2026-12-24T05:20:00-08:00"
+    },
     "papa-why-do-they-not-love-me-meta-i-will-make-them-love-you": {
       "name": "Papa, Why Do They Not Love Me? I Will Make Them Love You (Meta)",
       "ids": [
