@@ -11424,42 +11424,38 @@
       ],
       "status": "short",
       "image": "images/padoru.jpg",
-      "explainer": "An annual Christmas animation and redraw meme based on a chibi version of Nero Claudius from Fate/Extra (2010) spinning in a Santa outfit and singing 'Hashire sori yo / Kaze no you ni / Tsukimihara wo / Padoru Padoru.' Every December, especially on Christmas Eve, artists and VTubers animate or redraw their own characters in the same chibi Santa loop.",
-      "origin": "Originates from a short comic Christmas scene in the 2010 PSP game Fate/Extra featuring Nero Claudius, which grew into a recurring December redraw and animation format across anime, gaming, and VTuber communities. During the 24 hours ending early December 24, 2026, X saw 224 media posts vs. 121 in the prior 24 hours across 25+ distinct original authors. Featured here is an original 8.7-second chibi Santa animation by @Miaelou_VT on X.",
-      "origin_confirmed": false,
+      "explainer": "An annual Christmas meme where artists redraw and animate their own characters, VTubers, or pop-culture figures as a chibi Santa Claus spinning across the screen while singing \"Hashire sori yo, kaze no you ni, tsukimihara wo, Padoru Padoru!\" — a playful Japanese parody of \"Jingle Bells.\" Every December, especially on Christmas Eve, creators flood X and YouTube with short 5- to 20-second hand-drawn loops and covers.",
+      "origin": "The joke comes from a 2010 promotional skit for the PSP game Fate/Extra, in which a chibi Nero Claudius dressed as Santa sings the \"Padoru Padoru\" jingle (a phonetic rendering of \"paddle\"). The character template spread across anime forums and social media in the late 2010s as an annual December redraw tradition. In the December 24, 2026 Christmas Eve wave on X, dozens of independent creators uploaded fresh animations and illustrations, including @Miaelou_VT's 8.7-second snowy animation (featured here), @zukechum's 13.8-second hand-drawn animation, @ayataka8412, @hikari_festival, and @LCLook1.",
+      "origin_confirmed": true,
       "how_to_use": [],
       "source_url": "https://x.com/Miaelou_VT/status/2136049961611448486",
-      "kym_url": null,
+      "kym_url": "https://knowyourmeme.com/memes/padoru",
       "credit": "@Miaelou_VT on X",
       "sources": [
         {
-          "name": "@Miaelou_VT on X (original chibi Santa Padoru animation)",
+          "name": "@Miaelou_VT on X (8.7s Padoru animation, Dec 24, 2026)",
           "url": "https://x.com/Miaelou_VT/status/2136049961611448486"
         },
         {
-          "name": "@zukechum on X",
+          "name": "@zukechum on X (13.8s hand-drawn Padoru animation, Dec 24, 2026)",
           "url": "https://x.com/zukechum/status/2135987609931538722"
         },
         {
-          "name": "@ayataka8412 on X",
+          "name": "@ayataka8412 on X (16.6s Padoru video, Dec 24, 2026)",
           "url": "https://x.com/ayataka8412/status/2135994738004393984"
         },
         {
-          "name": "@hikari_festival on X",
+          "name": "@hikari_festival on X (14.8s Padoru animation, Dec 24, 2026)",
           "url": "https://x.com/hikari_festival/status/2136039933290668127"
         },
         {
-          "name": "@LCLook1 on X",
-          "url": "https://x.com/LCLook1/status/2135990398782992408"
-        },
-        {
-          "name": "@KAYA_kaya430 on X",
-          "url": "https://x.com/KAYA_kaya430/status/2136068345447518587"
+          "name": "Know Your Meme: Padoru",
+          "url": "https://knowyourmeme.com/memes/padoru"
         }
       ],
       "related": [],
       "written": "2026-12-24",
-      "checked": "2026-12-24T05:20:00-08:00"
+      "checked": "2026-12-24T05:19:07-08:00"
     },
     "papa-why-do-they-not-love-me-meta-i-will-make-them-love-you": {
       "name": "Papa, Why Do They Not Love Me? I Will Make Them Love You (Meta)",
