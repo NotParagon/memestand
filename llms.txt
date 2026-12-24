@@ -2,7 +2,7 @@
 
 > MemeStand (https://memestand.com) is an independent, headline-style daily meme report. The lists are the top 10 memes today, trending memes this week, and the best memes of the month (the current calendar month). Ranked by a cross-platform virality score built from X (Twitter) engagement and trending stories, TikTok post views, Instagram post likes, Reddit top feeds (r/memes, r/dankmemes), YouTube video views and Know Your Meme. Updated hourly, 6 AM to 9 PM Pacific Time. On the live lists the credit line links to the original post. The explainer page keeps the description and the other sources.
 
-Last updated: 2026-12-24 07:16 PT (2026-12-24T07:16:00-08:00)
+Last updated: 2026-12-24 08:24 PT (2026-12-24T08:24:00-08:00)
 
 ## Key pages
 
@@ -87,6 +87,7 @@ Last updated: 2026-12-24 07:16 PT (2026-12-24T07:16:00-08:00)
 - [Alignment Chart](https://memestand.com/meme/alignment-chart/): A 3x3 grid meme adapted from Dungeons & Dragons' moral alignment system (Lawful/Neutral/Chaotic across Good/Neutral/Evil), used to classify everyday habits…
 - [All I Want for Christmas Is to Not Spend 70% on Rent](https://memestand.com/meme/all-i-want-for-christmas-not-70-percent-rent/): A photo of Mariah Carey in a red Santa outfit with the caption 'All I want for Christmas is to not spend 70% of my paycheck on rent', riffing on her holiday…
 - [All My Homies Hate...](https://memestand.com/meme/all-my-homies-hate/): A classic solidarity-roast snowclone ('Fuck [X], all my homies hate [X]' or 'All my homies hate [X]') used to express exaggerated collective dislike for an…
+- ["Almost Christmas" Means It Wasn't Christmas](https://memestand.com/meme/almost-christmas-means-it-wasnt-christmas/): An annual Christmas Eve catchphrase and fan-art meme quoting Phoenix Wright's courtroom deduction — "'Almost Christmas' means it wasn't Christmas!" — posted…
 - [Altman Houses vs AI Data Centers](https://memestand.com/meme/altman-houses-vs-datacenters/): A macro using a widely circulated photo of OpenAI CEO Sam Altman looking in through a window.
 - [Altman RAM Chart](https://memestand.com/meme/altman-ram-chart/): A flowchart where every stick of RAM gets routed to Sam Altman, skipping gamers and ordinary PC owners.
 - [Always Has Been (Wait, It's All Ohio?)](https://memestand.com/meme/always-has-been/): A two-line space reveal meme where one figure looks at Earth and asks "Wait, it's all ___?" while a second figure behind them answers "Always has been."…

@@ -837,6 +837,46 @@
       "written": "2026-12-21",
       "checked": "2026-12-21T08:25:41-08:00"
     },
+    "almost-christmas-means-it-wasnt-christmas": {
+      "name": "\"Almost Christmas\" Means It Wasn't Christmas",
+      "ids": [
+        "almost-christmas-means-it-wasnt-christmas"
+      ],
+      "status": "short",
+      "image": "images/almost-christmas-means-it-wasnt-christmas.jpg",
+      "explainer": "An annual Christmas Eve catchphrase and fan-art meme quoting Phoenix Wright's courtroom deduction — \"'Almost Christmas' means it wasn't Christmas!\" — posted every December 24 as redraws, Game Boy Advance-style illustrations, crossover comics, and courtroom edits.",
+      "origin": "The line comes from Case 1-4 (\"Turnabout Goodbyes\") of Capcom's visual novel Phoenix Wright: Ace Attorney (first released in Japan on Game Boy Advance on October 12, 2001, and in North America on Nintendo DS on October 11, 2005). While cross-examining Larry Butz about when he heard a gunshot, Phoenix seizes on Larry's memory of a radio DJ saying \"It's almost Christmas!\" to prove the event happened on December 24 rather than Christmas Day. Each December 24, fans revive the line with original redraws and crossover edits; in the December 24, 2026 wave on X (surging 13.75x in 24 hours), independent artists including @crowllette (featured here), @aalexfletcher, @Iesbunn, @phoenixlawyer93, and @Zheru_123 shared new illustrations.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "source_url": "https://x.com/crowllette/status/2136121209649582197",
+      "kym_url": "https://knowyourmeme.com/memes/almost-christmas-means-it-wasnt-christmas",
+      "credit": "@crowllette on X",
+      "sources": [
+        {
+          "name": "@crowllette on X (original GBA illustration, Dec 24, 2026)",
+          "url": "https://x.com/crowllette/status/2136121209649582197"
+        },
+        {
+          "name": "@aalexfletcher on X (courtroom illustration, Dec 24, 2026)",
+          "url": "https://x.com/aalexfletcher/status/2136128106314481699"
+        },
+        {
+          "name": "@Iesbunn on X (Deltarune crossover redraw, Dec 22, 2026)",
+          "url": "https://x.com/Iesbunn/status/2135491316687773722"
+        },
+        {
+          "name": "@phoenixlawyer93 on X (Santa-hat pixel edit, Dec 20, 2026)",
+          "url": "https://x.com/phoenixlawyer93/status/2134487695078432791"
+        },
+        {
+          "name": "Know Your Meme: \"Almost Christmas\" Means It Wasn't Christmas",
+          "url": "https://knowyourmeme.com/memes/almost-christmas-means-it-wasnt-christmas"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-24",
+      "checked": "2026-12-24T08:25:00-08:00"
+    },
     "altman-apollo-4kb": {
       "name": "Apollo Had 4KB of RAM",
       "ids": [
