@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:24:06-08:00",
+  "updated": "2026-12-24T07:15:51-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -87,6 +87,13 @@
         "url": "https://x.com/MemeStandHQ/status/2119290483872579618",
         "buffer_post_id": "6aeffeaf004e4879a79789e4",
         "sent_at": "2026-11-08T04:46:40.808Z"
+      }
+    },
+    "always-has-been": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7722879536970435853",
+        "buffer_post_id": "6b2d2e0f61e424a9f899b797",
+        "sent_at": "2026-12-24T06:37:44-08:00"
       }
     },
     "amo-meu-curso-i-love-my-course": {
