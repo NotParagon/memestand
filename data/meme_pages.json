@@ -6323,6 +6323,38 @@
       "how_to_use": [],
       "checked": "2026-11-07T22:51:54-08:00"
     },
+    "hope-its-a-ps5": {
+      "name": "\"I Hope It's a PS5\"",
+      "ids": [
+        "hope-its-a-ps5"
+      ],
+      "status": "short",
+      "image": "images/hope-its-a-ps5.jpg",
+      "explainer": "A recurring Christmas Eve photo and art joke where posters share an unmistakably non-console gift — an oddly shaped wrapped package, a plushie perched in the tree, or a bizarrely wrapped 3D object — captioned deadpan with \"I hope it's a PS5.\"",
+      "origin": "The gag evolved out of earlier \"obviously a bike\" and \"I hope it's a puppy\" badly-wrapped Christmas present jokes once the PlayStation 5 launched in November 2020. The exact first poster of the PS5 phrasing is unconfirmed; each December 24 it resurges across X and Reddit as users post fresh photos and illustrations, including December 2026 posts by @TurtsAndKolas (featured photo), @KatieEstate_, and @crshitos.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/TurtsAndKolas/status/2136128524452790326",
+      "kym_url": "",
+      "credit": "Photo by @TurtsAndKolas on X",
+      "sources": [
+        {
+          "name": "@TurtsAndKolas on X (featured photo, Dec 24, 2026)",
+          "url": "https://x.com/TurtsAndKolas/status/2136128524452790326"
+        },
+        {
+          "name": "@KatieEstate_ on X (3D wrapped cat render, Dec 23, 2026)",
+          "url": "https://x.com/KatieEstate_/status/2135868385338732873"
+        },
+        {
+          "name": "@crshitos on X (plushie with bow by tree, Dec 23, 2026)",
+          "url": "https://x.com/crshitos/status/2135832838151033324"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-24",
+      "checked": "2026-12-24T09:18:00-08:00"
+    },
     "how-can-we-improve-reddit-before-2026-ends-boardroom-meeting": {
       "name": "How Can We 'Improve' Reddit Before 2026 Ends? (Boardroom Meeting)",
       "ids": [
