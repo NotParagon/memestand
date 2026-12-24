@@ -19239,12 +19239,60 @@
       "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, posted on social Dec 23, 0 overlap with Dec 23 archive): weekly Wednesday frog meme. X media posts matching 'wednesday my dudes' 26 in last 24h vs 3 prev 24h (8.67x), window 08Z Dec 22-08Z Dec 24, covering Wednesday Dec 23 PT. Distinct Dec 23 authors @ejgallagher1, @Leftforuncle65, @Cardiomachtduen, @vardo_games. @Cardiomachtduen re-read via X API ~12:22 AM PT Dec 24: 415 views, 64 likes. Origin kidpix2 on Tumblr (Dec 10, 2014) per KYM. Site image is the classic frog image; clean.",
       "credit": "kidpix2 on Tumblr",
       "periods": [
-        "daily",
         "weekly",
         "monthly"
       ],
       "headline_reviewed": true,
       "minor_reviewed": true
+    },
+    {
+      "id": "padoru",
+      "name": "Padoru (Christmas Eve Chibi Animation Meme)",
+      "title": "PADORU: CHRISTMAS EVE CHIBI SANTA ANIMATIONS AND REDRAWS SURGE 2.1X ACROSS X",
+      "source_url": "https://x.com/Miaelou_VT/status/2136049961611448486",
+      "source_name": "X @Miaelou_VT",
+      "image_url": "images/padoru.jpg",
+      "first_seen": "2026-12-24",
+      "first_seen_basis": "Christmas Eve 2026 wave on X; featured clean 8.7s chibi Santa animation by @Miaelou_VT on 2026-12-24 (2:42 AM PT)",
+      "also": [
+        {
+          "label": "X @PadoruQueen",
+          "url": "https://x.com/PadoruQueen/status/2136029420611609003"
+        },
+        {
+          "label": "X @AndyBaldur",
+          "url": "https://x.com/AndyBaldur/status/2136052789055041749"
+        },
+        {
+          "label": "X @zukechum",
+          "url": "https://x.com/zukechum/status/2135987609931538722"
+        },
+        {
+          "label": "X @ayataka8412",
+          "url": "https://x.com/ayataka8412/status/2135994738004393984"
+        },
+        {
+          "label": "X @hikari_festival",
+          "url": "https://x.com/hikari_festival/status/2136039933290668127"
+        }
+      ],
+      "ev": {
+        "x": {
+          "url": "https://x.com/PadoruQueen/status/2136029420611609003",
+          "views": 1819,
+          "likes": 270,
+          "checked": "2026-12-24"
+        },
+        "platforms": [
+          "X"
+        ]
+      },
+      "periods": [
+        "daily",
+        "weekly",
+        "monthly"
+      ],
+      "notes": "Dec 24 6 AM PT main refresh: promoted from today's vetted daily-pool.json (247 X media posts in last 24h vs 119 prev 24h = 2.08x RISING, 25+ distinct authors). Replaces it-is-wednesday-my-dudes (31.1) on Thursday Dec 24 daily list; 0 overlap with Dec 23 archive."
     }
   ]
 }

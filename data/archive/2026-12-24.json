@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T05:22-08:00",
+  "updated": "2026-12-24T06:24-08:00",
   "daily": [
     {
       "rank": 1,
       "id": "lalala-pipipi",
       "title": "'LALALA PIPIPI' ANIMATION MEME: CHARACTERS SWING FROM ANGRY TO SAD TO HAPPY IN FRESH ARTIST COPIES",
-      "image": "images/lalala-pipipi.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://www.tiktok.com/@zevy_17.09/video/7715658305112182023",
@@ -42,7 +42,7 @@
       "rank": 2,
       "id": "elf-on-the-shelf",
       "title": "ELF ON THE SHELF: DANCING 3D ELF CLIP AND 'YOU'VE HEARD OF ELF ON THE SHELF...' REMIXES PEAK BEFORE CHRISTMAS",
-      "image": "images/elf-on-the-shelf.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/ehebai/status/2134786155740795082",
@@ -78,7 +78,7 @@
       "rank": 3,
       "id": "ggsl-ganggangsullae-animation",
       "title": "HOMEWARD SOULS / GGSL ANIMATION MEME: ANIMATORS REDO ABM'S ARM-SWING DANCE WITH CATS AND THEIR OWN CHARACTERS",
-      "image": "images/ggsl-ganggangsullae-animation.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/on_zeron/status/2135343334516564118",
@@ -114,7 +114,7 @@
       "rank": 4,
       "id": "in-this-economy",
       "title": "'IN THIS ECONOMY?': PRICE-SHOCK CATCHPHRASE KEEPS GETTING SUPERMARKET AND SHOPPING MEMES",
-      "image": "images/in-this-economy.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/BankofSpanky/status/2134996016231272768",
@@ -150,7 +150,7 @@
       "rank": 5,
       "id": "chuchuchu-animation-meme",
       "title": "CHU CHU CHU ANIMATION MEME: ARTISTS ANIMATE THEIR CHARACTERS IN MATCHING KISSY TEMPLATES",
-      "image": "images/chuchuchu-animation-meme.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/KrunchyKibbles/status/2134666486149189947",
@@ -186,7 +186,7 @@
       "rank": 6,
       "id": "always-has-been",
       "title": "'WAIT, IT'S ALL ___? ALWAYS HAS BEEN': ASTRONAUT REVEAL TEMPLATE KEEPS GETTING CAT, PLACE AND FANDOM REMIXES",
-      "image": "images/always-has-been.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/misszaebalas/status/2135454897675936152",
@@ -222,7 +222,7 @@
       "rank": 7,
       "id": "tier-list",
       "title": "TIER LIST MEMES: S-TO-D RANKING CHARTS KEEP SORTING EVERYTHING FROM CAT MEMES TO CHRISTMAS PICKS",
-      "image": "images/tier-list.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/TheRabb1e/status/2133609358911262845",
@@ -254,7 +254,7 @@
       "rank": 8,
       "id": "tell-me-without-telling-me",
       "title": "'TELL ME ___ WITHOUT TELLING ME ___': PHOTO CAPTIONS THAT PROVE THE POINT WITHOUT SAYING IT",
-      "image": "images/tell-me-without-telling-me.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/99Znub/status/2135052211545842028",
@@ -284,9 +284,49 @@
     },
     {
       "rank": 9,
+      "id": "padoru",
+      "title": "PADORU: CHRISTMAS EVE CHIBI SANTA ANIMATIONS AND REDRAWS SURGE 2.1X ACROSS X",
+      "image": null,
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/Miaelou_VT/status/2136049961611448486",
+      "source_name": "X @Miaelou_VT",
+      "credit": "via X @Miaelou_VT",
+      "also": [
+        {
+          "label": "X @PadoruQueen",
+          "url": "https://x.com/PadoruQueen/status/2136029420611609003"
+        },
+        {
+          "label": "X @AndyBaldur",
+          "url": "https://x.com/AndyBaldur/status/2136052789055041749"
+        },
+        {
+          "label": "X @zukechum",
+          "url": "https://x.com/zukechum/status/2135987609931538722"
+        },
+        {
+          "label": "X @ayataka8412",
+          "url": "https://x.com/ayataka8412/status/2135994738004393984"
+        },
+        {
+          "label": "X @hikari_festival",
+          "url": "https://x.com/hikari_festival/status/2136039933290668127"
+        }
+      ],
+      "first_seen": "2026-12-24",
+      "score": 34.3,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 24 6 AM PT main refresh: promoted from today's vetted daily-pool.json (247 X media posts in last 24h vs 119 prev 24h = 2.08x RISING, 25+ distinct authors). Replaces it-is-wednesday-my-dudes (31.1) on Thursday Dec 24 daily list; 0 overlap with Dec 23 archive.",
+      "name": "Padoru (Christmas Eve Chibi Animation Meme)"
+    },
+    {
+      "rank": 10,
       "id": "blue-giga-bart",
       "title": "BLUE GIGA BART: SURREAL BLUE GIGACHAD-STYLE CHARACTER CLIPS KEEP GETTING NEW EDITS ON X",
-      "image": "images/blue-giga-bart.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/thighskt25324/status/2134949309863055676",
@@ -313,47 +353,6 @@
       ],
       "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, ready/unposted, 0 overlap with Dec 23 archive): absurdist blue Gigachad-style 'Blue Giga Bart' character clip trend with independent uploads from @thighskt25324, @Nikola244243, @theprodaniel_ (Dec 23) and @B_Rockin_98. X media posts matching 'blue giga bart' / 'giga bart' / 'blue bart' 7 in last 24h vs 6 prev 24h (1.17x), window 08Z Dec 22-08Z Dec 24. Best verified copy @Nikola244243 re-read via X API ~12:22 AM PT Dec 24: 1,692 views, 114 likes; @thighskt25324 610 views, 21 likes. Trend inventor unconfirmed; credited to the featured clip's poster @thighskt25324 as its creator upload. Site still clean.",
       "name": "Blue Giga Bart"
-    },
-    {
-      "rank": 10,
-      "id": "it-is-wednesday-my-dudes",
-      "title": "'IT IS WEDNESDAY, MY DUDES': PALE BUDGETT'S FROG RETURNS FOR ITS WEEKLY WEDNESDAY ROUND OF REPOSTS AND REDRAWS",
-      "image": "images/it-is-wednesday-my-dudes.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://knowyourmeme.com/memes/it-is-wednesday-my-dudes",
-      "source_name": "Know Your Meme",
-      "credit": "kidpix2 on Tumblr",
-      "also": [
-        {
-          "label": "X @ejgallagher1",
-          "url": "https://x.com/ejgallagher1/status/2135646611007021398"
-        },
-        {
-          "label": "X @Cardiomachtduen",
-          "url": "https://x.com/Cardiomachtduen/status/2135603837452853619"
-        },
-        {
-          "label": "X @Leftforuncle65",
-          "url": "https://x.com/Leftforuncle65/status/2135635638716141811"
-        },
-        {
-          "label": "X @vardo_games",
-          "url": "https://x.com/vardo_games/status/2135611881654305101"
-        },
-        {
-          "label": "Know Your Meme",
-          "url": "https://knowyourmeme.com/memes/it-is-wednesday-my-dudes"
-        }
-      ],
-      "first_seen": "2014-12-10",
-      "score": 31.1,
-      "sources": [
-        "X",
-        "Know Your Meme"
-      ],
-      "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, posted on social Dec 23, 0 overlap with Dec 23 archive): weekly Wednesday frog meme. X media posts matching 'wednesday my dudes' 26 in last 24h vs 3 prev 24h (8.67x), window 08Z Dec 22-08Z Dec 24, covering Wednesday Dec 23 PT. Distinct Dec 23 authors @ejgallagher1, @Leftforuncle65, @Cardiomachtduen, @vardo_games. @Cardiomachtduen re-read via X API ~12:22 AM PT Dec 24: 415 views, 64 likes. Origin kidpix2 on Tumblr (Dec 10, 2014) per KYM. Site image is the classic frog image; clean.",
-      "name": "It Is Wednesday, My Dudes"
     }
   ],
   "weekly": [
@@ -361,7 +360,7 @@
       "rank": 1,
       "id": "this-gif-yellow-head-pat",
       "title": "'THIS GIF ???': A YELLOW CARTOON CREATURE LEANING ON A WALL GETS A HEAD PAT AND STICKS ITS TONGUE OUT, AND X TURNS IT INTO A REACTION GIF",
-      "image": "images/this-gif-yellow-head-pat.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/stxvxn_8381/status/2126807138202698073",
@@ -385,7 +384,7 @@
       "rank": 2,
       "id": "about-to-lose-my-tempura",
       "title": "'ABOUT TO LOSE MY TEMPURA': A CAT-SHAPED SHRIMP TEMPURA GIF BECOMES X'S GO-TO REACTION",
-      "image": "images/about-to-lose-my-tempura.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/shinypotato____/status/2128919370856624501",
@@ -421,7 +420,7 @@
       "rank": 3,
       "id": "evil-gotham-chess-bot",
       "title": "EVIL GOTHAM CHESS: FRIENDLY CHESS.COM BOT TURNS DARK MID-GAME",
-      "image": "images/evil-gotham-chess-bot.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://www.tiktok.com/@lenny.de4/video/7714734784429247783",
@@ -452,7 +451,7 @@
       "rank": 4,
       "id": "randy-dance-animation-meme",
       "title": "'RANDY DANCE' ANIMATION TREND: ARTISTS REDO THE DANCE WITH THEIR OWN CHARACTERS",
-      "image": "images/randy-dance-animation-meme.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/Eben__flo/status/2132972877414834458",
@@ -477,7 +476,7 @@
       "rank": 5,
       "id": "24-25-26-christmas-eve",
       "title": "'FOR THE FIRST TIME IN HISTORY, CHRISTMAS EVE WILL BE 24/25/26. WE WILL NEVER SEE THIS AGAIN!'",
-      "image": "images/24-25-26-christmas-eve.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/marvo_sneh_/status/2132438172051136985",
@@ -509,7 +508,7 @@
       "rank": 6,
       "id": "everyone-knows-this-feeling-legs-gone-numb-after-the-toilet",
       "title": "'EVERYONE KNOWS THIS FEELING': CLIP OF A MAN WOBBLING ON LEGS THAT WENT NUMB ON THE TOILET",
-      "image": "images/everyone-knows-this-feeling-legs-gone-numb-after-the-toilet.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/JustJamieonX/status/2129961828101058656",
@@ -541,7 +540,7 @@
       "rank": 7,
       "id": "lalala-pipipi",
       "title": "'LALALA PIPIPI' ANIMATION MEME: CHARACTERS SWING FROM ANGRY TO SAD TO HAPPY IN FRESH ARTIST COPIES",
-      "image": "images/lalala-pipipi.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://www.tiktok.com/@zevy_17.09/video/7715658305112182023",
@@ -578,7 +577,7 @@
       "rank": 8,
       "id": "jimmy-neutron-wassup-dance",
       "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
-      "image": "images/jimmy-neutron-wassup-dance.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
@@ -603,7 +602,7 @@
       "rank": 9,
       "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
       "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
-      "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/ImMeme0/status/2130025352227373090",
@@ -631,7 +630,7 @@
       "rank": 10,
       "id": "my-brain-when-someone-tries-to-explain-pyramid",
       "title": "'MY BRAIN WHEN SOMEONE TRIES TO EXPLAIN ___': CHAOTIC ANCIENT-ALIENS PYRAMID LASER ANIMATION",
-      "image": "images/my-brain-when-someone-tries-to-explain-pyramid.jpg",
+      "image": null,
       "image_url": null,
       "card_text": null,
       "source_url": "https://x.com/Geovana_yy/status/2133789404514734489",
