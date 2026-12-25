@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:15:51-08:00",
+  "updated": "2026-12-25T10:16:21-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -2364,6 +2364,13 @@
         "url": "https://x.com/MemeStandHQ/status/2124227318231007235",
         "buffer_post_id": "6b01f478142c9575193c4d55",
         "sent_at": "2026-11-21T11:43:53-08:00"
+      }
+    },
+    "whamageddon": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7723296141692996878",
+        "buffer_post_id": "6b2ea9001190b2fe84ad6013",
+        "sent_at": "2026-12-25T09:34:33-08:00"
       }
     },
     "what-a-year-2026-grave": {
