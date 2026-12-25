@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:19:32-08:00",
+  "updated": "2026-12-25T15:14:28-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -80,6 +80,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7722600641113132301",
         "buffer_post_id": "6b2c306e3bd26f9f13f80700",
         "sent_at": "2026-12-23T12:35:35-08:00"
+      }
+    },
+    "almost-christmas-means-it-wasnt-christmas": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7723374169714412814",
+        "buffer_post_id": "6b2eeffb2b0a871074005b80",
+        "sent_at": "2026-12-25T14:37:24-08:00"
       }
     },
     "altman-ram": {
