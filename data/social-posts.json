@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T06:29:06-08:00",
+  "updated": "2026-12-25T07:20:19-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1431,6 +1431,13 @@
         "url": "https://x.com/MemeStandHQ/status/2123442469454991527",
         "buffer_post_id": "6aff19863ba4b53c30e4aefc",
         "sent_at": "2026-11-19T07:45:11-08:00"
+      }
+    },
+    "merry-chrysler": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7723251078015225101",
+        "buffer_post_id": "6b2e800a2b0a871074d85609",
+        "sent_at": "2026-12-25T06:39:47-08:00"
       }
     },
     "mfs-who-upload-movies-on-youtube-bow-to-no-one": {
