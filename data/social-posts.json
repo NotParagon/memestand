@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T06:18:21-08:00",
+  "updated": "2026-12-26T07:12:27-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -2037,6 +2037,18 @@
       "tiktok": {
         "url": "https://www.tiktok.com/@memestandhq/video/7706585393461841165",
         "sent_at": "2026-11-10T16:48:30.212Z"
+      }
+    },
+    "stonks": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2136834074681475167",
+        "buffer_post_id": "6b2fd16d20526577bbd27d08",
+        "sent_at": "2026-12-26T06:38:38-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7723622050585136398",
+        "buffer_post_id": "6b2fd18220526577bbd2891b",
+        "sent_at": "2026-12-26T06:39:39-08:00"
       }
     },
     "stop-spamming-it-fahhh-voiceline": {
