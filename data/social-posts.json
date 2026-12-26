@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:17:29-08:00",
+  "updated": "2026-12-26T10:18:38-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -226,6 +226,13 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7710681600886836493",
         "buffer_post_id": "6b01d81e0247969092ee5997",
         "sent_at": "2026-11-21T09:42:54-08:00"
+      }
+    },
+    "between-christmas-and-new-years": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7723666898633657613",
+        "buffer_post_id": "6b2ffa08eecc05c0d398297f",
+        "sent_at": "2026-12-26T09:33:41-08:00"
       }
     },
     "biker-mice-from-mars-new-kids-show": {
