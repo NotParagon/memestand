@@ -1829,6 +1829,42 @@
       "written": "2026-11-21",
       "checked": "2026-11-21T07:10:00-08:00"
     },
+    "between-christmas-and-new-years": {
+      "name": "That Weird Week Between Christmas and New Year's (The Void)",
+      "ids": [
+        "between-christmas-and-new-years"
+      ],
+      "status": "short",
+      "image": "images/between-christmas-and-new-years.jpg",
+      "explainer": "An annual post-Christmas meme format joking about the disorienting stretch between December 26 and December 30, when nobody knows what day of the week it is, schedules dissolve into leftovers and naps, and normal life pauses until January 2.",
+      "origin": "Recurring late-December internet joke across X and social media, often formatted as a calendar breakdown labeling Dec 27-30 as 'The Void.' Featured graphic posted by @k_ritij24 on X; original creator of the text joke is unverified.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/k_ritij24/status/2136776972768280688",
+      "kym_url": null,
+      "credit": "Posted by @k_ritij24 on X",
+      "sources": [
+        {
+          "name": "@k_ritij24 on X",
+          "url": "https://x.com/k_ritij24/status/2136776972768280688"
+        },
+        {
+          "name": "@pax_art on X",
+          "url": "https://x.com/pax_art/status/2136763701445435655"
+        },
+        {
+          "name": "@effiekav on X",
+          "url": "https://x.com/effiekav/status/2136790099220148280"
+        },
+        {
+          "name": "@CarolReMarks on X",
+          "url": "https://x.com/CarolReMarks/status/2136787041404785048"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-26",
+      "checked": "2026-12-26T05:26:00-08:00"
+    },
     "bicep-heart-trend": {
       "name": "Bicep Heart Trend",
       "ids": [
@@ -2686,6 +2722,42 @@
       "related": [],
       "written": "2026-12-02",
       "checked": "2026-12-02T01:20:00-08:00"
+    },
+    "cat-distribution-system": {
+      "name": "Cat Distribution System",
+      "ids": [
+        "cat-distribution-system"
+      ],
+      "status": "short",
+      "image": "images/cat-distribution-system.jpg",
+      "explainer": "A running internet joke claiming that people don't adopt cats—instead, an invisible 'Cat Distribution System' randomly assigns stray cats to show up on porches, parking lots, or backyards until you take them in.",
+      "origin": "Coined on TikTok and widely adopted across X and Reddit whenever a friendly stray wanders into someone's life. Featured photo of a surprise backyard tabby posted by @wheeziwalrus on X.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/wheeziwalrus/status/2136258582664605768",
+      "kym_url": "https://knowyourmeme.com/memes/cat-distribution-system",
+      "credit": "@wheeziwalrus on X",
+      "sources": [
+        {
+          "name": "@wheeziwalrus on X",
+          "url": "https://x.com/wheeziwalrus/status/2136258582664605768"
+        },
+        {
+          "name": "@AllInteres16786 on X",
+          "url": "https://x.com/AllInteres16786/status/2136369352882483206"
+        },
+        {
+          "name": "@Annnuza on X",
+          "url": "https://x.com/Annnuza/status/2136499771523404105"
+        },
+        {
+          "name": "@ZulmaFerme on X",
+          "url": "https://x.com/ZulmaFerme/status/2136209205413462016"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-26",
+      "checked": "2026-12-26T05:26:00-08:00"
     },
     "cat-in-towel-gif": {
       "name": "Cat in a Towel GIF",
@@ -6877,6 +6949,42 @@
       "related": [],
       "written": "2026-12-01",
       "checked": "2026-12-01T19:20:00-08:00"
+    },
+    "how-your-email-finds-me": {
+      "name": "How Your Email Finds Me",
+      "ids": [
+        "how-your-email-finds-me"
+      ],
+      "status": "short",
+      "image": "images/how-your-email-finds-me.jpg",
+      "explainer": "A workplace parody of the polite corporate opener 'I hope this email finds you well,' pairing the caption 'How your email finds me' with dramatic, exhausted, or absurdly cozy photos showing the sender's actual state of mind.",
+      "origin": "Popularized across X and TikTok as a recurring reaction-photo caption format. Featured photo of a hooded laptop user at a cafe posted by @picturesiwish on X.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/picturesiwish/status/2136469997002330338",
+      "kym_url": null,
+      "credit": "@picturesiwish on X",
+      "sources": [
+        {
+          "name": "@picturesiwish on X",
+          "url": "https://x.com/picturesiwish/status/2136469997002330338"
+        },
+        {
+          "name": "@StonedApe on X",
+          "url": "https://x.com/StonedApe/status/2136450078986616840"
+        },
+        {
+          "name": "@CakelatteStuff on X",
+          "url": "https://x.com/CakelatteStuff/status/2136789428844785874"
+        },
+        {
+          "name": "@EnigmaCasts on X",
+          "url": "https://x.com/EnigmaCasts/status/2136509209671852351"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-26",
+      "checked": "2026-12-26T05:26:00-08:00"
     },
     "hungarians-mom-can-we-have-some-macarons-we-have-macarons-at-home": {
       "name": "Hungarians: 'We Have Macarons at Home'",
@@ -12780,6 +12888,42 @@
       "written": "2026-11-18",
       "checked": "2026-11-28T19:20:00-08:00"
     },
+    "put-9-characters-you-like": {
+      "name": "Put 9 Characters You Like and Let Others Assume Something About You",
+      "ids": [
+        "put-9-characters-you-like"
+      ],
+      "status": "short",
+      "image": "images/put-9-characters-you-like.jpg",
+      "explainer": "A 3x3 fandom template trending on Imgflip and X where users fill nine squares with favorite fictional characters and invite replies to guess their personality, age, or tastes from the lineup.",
+      "origin": "Circulating across YouTube community posts, Imgflip top-new templates, and X fandom threads in late December 2026. Featured 3x3 character grid posted by @Kap2289 on X.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/Kap2289/status/2136196680278302839",
+      "kym_url": null,
+      "credit": "@Kap2289 on X",
+      "sources": [
+        {
+          "name": "@Kap2289 on X",
+          "url": "https://x.com/Kap2289/status/2136196680278302839"
+        },
+        {
+          "name": "@MrBonnieWoods on X",
+          "url": "https://x.com/MrBonnieWoods/status/2136107714510299467"
+        },
+        {
+          "name": "@ABABABABABKA on X",
+          "url": "https://x.com/ABABABABABKA/status/2136189091490447596"
+        },
+        {
+          "name": "@danteguntrigger on X",
+          "url": "https://x.com/danteguntrigger/status/2136167121273143350"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-26",
+      "checked": "2026-12-26T05:26:00-08:00"
+    },
     "putin-suction-arrow": {
       "name": "Putin Suction-Cup Arrow / Family Gathering Exit",
       "ids": [
@@ -14234,6 +14378,42 @@
       "related": [],
       "written": "2026-12-09",
       "checked": "2026-12-09T10:20:00-08:00"
+    },
+    "stonks": {
+      "name": "Stonks (Meme Man Financial Parody)",
+      "ids": [
+        "stonks"
+      ],
+      "status": "short",
+      "image": "images/stonks.jpg",
+      "explainer": "An ironic reaction meme featuring a suited figure standing in front of a rising stock chart labeled 'STONKS'—an intentional misspelling of 'stocks'—used to joke about hilariously bad financial decisions, tiny wins, or gacha-game spending.",
+      "origin": "Originating from the Special Meme Fresh Facebook page in 2017 using the surreal 3D 'Meme Man' head, the format continues to inspire custom fan-art redraws across X. Featured hand-drawn gacha-pull parody by @kou1nun0nun on X.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/kou1nun0nun/status/2136664104857469362",
+      "kym_url": "https://knowyourmeme.com/memes/stonks",
+      "credit": "@kou1nun0nun on X",
+      "sources": [
+        {
+          "name": "@kou1nun0nun on X",
+          "url": "https://x.com/kou1nun0nun/status/2136664104857469362"
+        },
+        {
+          "name": "@quesitobun on X",
+          "url": "https://x.com/quesitobun/status/2136716579043742026"
+        },
+        {
+          "name": "@PFN365 on X",
+          "url": "https://x.com/PFN365/status/2136531543434965134"
+        },
+        {
+          "name": "Know Your Meme — Stonks",
+          "url": "https://knowyourmeme.com/memes/stonks"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-26",
+      "checked": "2026-12-26T05:26:00-08:00"
     },
     "stop-spamming-it-fahhh-voiceline": {
       "name": "Creator Kept Spamming the 'FAHHH!' Voiceline",
