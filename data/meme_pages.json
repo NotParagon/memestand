@@ -4088,6 +4088,49 @@
       "written": "2026-12-03",
       "checked": "2026-12-03T00:21:00-08:00"
     },
+    "decks-i-played-this-2026": {
+      "name": "Decks I Played This 2026",
+      "ids": [
+        "decks-i-played-this-2026"
+      ],
+      "status": "short",
+      "image": "images/decks-i-played-this-2026.jpg",
+      "explainer": "A year-end card-game recap grid titled 'Decks I played this 2026'. Twelve slots, one per month from Jan to Dec, each filled with the deck the poster played most that month, usually shown as a card image. Players of Yu-Gi-Oh!, Pokemon TCG and other trading card games fill in their own year, so the grid doubles as a small personal history of the meta.",
+      "origin": "The earliest verified upload of this 'Decks I played this 2026' monthly grid is @Respect_YGO on X, December 23, 2026, 9:51 PM PT, whose grid carries a RESPECTYGO watermark. Two minutes later @Respect_YGO replied with the free generator (cerulean-manatee-4fc7ef.netlify.app), writing 'Random template similar to this I created', and repeated 'Random template I created' on December 24 and 25; another user shared the generator as 'by @Respect_YGO'. The same caption says 'Time to hop on the trend', and a Japanese monthly deck-list hashtag trend began earlier in December, so who first started the wider trend is unconfirmed.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/Respect_YGO/status/2135976583387320760",
+      "credit": "Template by @Respect_YGO on X",
+      "sources": [
+        {
+          "name": "@Respect_YGO on X ('Time to hop on the trend! Here are the decks I played this year!')",
+          "url": "https://x.com/Respect_YGO/status/2135976583387320760"
+        },
+        {
+          "name": "@Respect_YGO on X (generator link: 'Random template similar to this I created')",
+          "url": "https://x.com/Respect_YGO/status/2135977152856350912"
+        },
+        {
+          "name": "@thefleeee on X ('Decks I played this year')",
+          "url": "https://x.com/thefleeee/status/2136637116218311098"
+        },
+        {
+          "name": "@Professor_Ben_ on X ('Decks I played this year!')",
+          "url": "https://x.com/Professor_Ben_/status/2136661771939205258"
+        },
+        {
+          "name": "@Sh001Jones on X ('Decks I played this year')",
+          "url": "https://x.com/Sh001Jones/status/2136948023175639430"
+        },
+        {
+          "name": "Generator: Decks I Played This 2026",
+          "url": "https://cerulean-manatee-4fc7ef.netlify.app/"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-26",
+      "checked": "2026-12-26T15:30:00-08:00"
+    },
     "dentist-dont-eat-12-hours-before-your-surgery-whens-my-surgery": {
       "name": "Dentist: Don't Eat 12 Hours Before Your Surgery",
       "ids": [
