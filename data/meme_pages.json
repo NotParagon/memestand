@@ -10266,6 +10266,49 @@
       "written": "2026-12-15",
       "checked": "2026-12-15T00:30:00-08:00"
     },
+    "meet-potential-man": {
+      "name": "Meet Potential Man",
+      "ids": [
+        "meet-potential-man"
+      ],
+      "status": "short",
+      "image": "images/meet-potential-man.jpg",
+      "explainer": "An infographic titled 'Meet Potential Man!' that roasts a character who is always described with 'if' and 'when' but never actually does the thing. The layout keeps the same skeleton: a list of quoted hopes on the left, a '0 feats / 0 relevance' tally and a '7 ...' joke count on the right, the line '\"if\" and \"when\" but never \"is\"', and a bottom-left dare that starts 'Give me liberty / Give me fire' and ends 'or I retire', plus a green check and a red X. People swap in their own character, ship, role or fandom and rewrite the quotes. The example shown here is @TartarusProdigy's 'Meet potential man of the LCD!' version, drawn with game character art.",
+      "origin": "The earliest verified upload of the 'Meet Potential Man!' infographic is @MugenKampaWorks on X, November 21, 2023, a Jujutsu Kaisen version. That original image includes the line 'Give me middle schoolers', so this page uses a later clean copy instead. Know Your Meme has an entry for the format. The December 2026 copies are a later wave of the same layout.",
+      "origin_confirmed": true,
+      "how_to_use": [],
+      "source_url": "https://x.com/TartarusProdigy/status/2136313155555045423",
+      "credit": "This example by @TartarusProdigy on X; format origin @MugenKampaWorks on X",
+      "sources": [
+        {
+          "name": "@TartarusProdigy on X ('Meet potential man of the LCD!')",
+          "url": "https://x.com/TartarusProdigy/status/2136313155555045423"
+        },
+        {
+          "name": "@MugenKampaWorks on X (earliest verified 'Meet Potential Man!', 2023)",
+          "url": "https://x.com/MugenKampaWorks/status/1727044136585556281"
+        },
+        {
+          "name": "@ifeelitharden on X ('meet potential role!!')",
+          "url": "https://x.com/ifeelitharden/status/2136393132795371699"
+        },
+        {
+          "name": "@Lady_Shiratori on X ('Meet potential ship!!!')",
+          "url": "https://x.com/Lady_Shiratori/status/2135170305165525278"
+        },
+        {
+          "name": "@JosephWinf46005 on X ('meet potential tenno!')",
+          "url": "https://x.com/JosephWinf46005/status/2136583747831267768"
+        },
+        {
+          "name": "Know Your Meme: Meet Potential Man",
+          "url": "https://knowyourmeme.com/memes/meet-potential-man"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-27",
+      "checked": "2026-12-27T05:30:00-08:00"
+    },
     "megachile-kii": {
       "ids": [
         "megachile-kii"
