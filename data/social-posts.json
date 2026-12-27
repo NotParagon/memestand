@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T14:16:23-08:00",
+  "updated": "2026-12-27T15:14:32-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -80,6 +80,13 @@
         "url": "https://x.com/MemeStandHQ/status/2131053189831037046",
         "buffer_post_id": "6b1ac98f09500076f033e9aa",
         "sent_at": "2026-12-10T15:55:00Z"
+      }
+    },
+    "alignment-chart": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7724115935497325837",
+        "buffer_post_id": "6b319299463a1e3678977c7f",
+        "sent_at": "2026-12-27T14:35:46-08:00"
       }
     },
     "all-my-homies-hate": {
