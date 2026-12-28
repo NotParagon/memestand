@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:24:33-08:00",
+  "updated": "2026-12-28T10:13:44-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -641,6 +641,13 @@
         "url": "https://x.com/MemeStandHQ/status/2137271109489656124",
         "buffer_post_id": "6b31686f65381f754b564794",
         "sent_at": "2026-12-27T11:35:15-08:00"
+      }
+    },
+    "do-you-understand-me-trend": {
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7724410833987456270",
+        "buffer_post_id": "6b329ecc26472f34b86fcc4d",
+        "sent_at": "2026-12-28T09:40:05-08:00"
       }
     },
     "do-you-want-to-join-my-religion-cat": {
