@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:29:23-08:00",
+  "updated": "2026-12-28T07:22:02-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1126,6 +1126,18 @@
         "url": "https://x.com/MemeStandHQ/status/2132619049402081470",
         "buffer_post_id": "6b207bddac21d036a8c5d7e3",
         "sent_at": "2026-12-14T15:33:00-08:00"
+      }
+    },
+    "i-want-to-be-like-my-dad": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2137560493292237012",
+        "buffer_post_id": "6b3275f5128e65085a8d8413",
+        "sent_at": "2026-12-28T06:45:10-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7724365941286456590",
+        "buffer_post_id": "6b327607648b3eea779cc563",
+        "sent_at": "2026-12-28T06:46:08-08:00"
       }
     },
     "i-wish-pokemon-were-real-tyranitar": {
