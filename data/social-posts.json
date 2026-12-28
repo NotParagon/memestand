@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T11:24:27-08:00",
+  "updated": "2026-12-28T12:19:19-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -1185,6 +1185,18 @@
         "url": "https://x.com/MemeStandHQ/status/2130704768670535908",
         "buffer_post_id": "6b1985112af99b9ca12a388c",
         "sent_at": "2026-12-09T16:42:58Z"
+      }
+    },
+    "im-slowly-forgetting-your-face": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2137634954418794740",
+        "buffer_post_id": "6b32bb4eb3ada33986805f50",
+        "sent_at": "2026-12-28T11:41:03-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7724442255880129805",
+        "buffer_post_id": "6b32bb63bea3262700fe613a",
+        "sent_at": "2026-12-28T11:42:04-08:00"
       }
     },
     "in-poland-sayings": {
