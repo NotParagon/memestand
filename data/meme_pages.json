@@ -4288,6 +4288,43 @@
       "written": "2026-11-24",
       "checked": "2026-11-24T07:20:00-08:00"
     },
+    "do-you-understand-me-trend": {
+      "name": "Do You Understand Me? (scribble-and-spiral art trend)",
+      "ids": [
+        "do-you-understand-me-trend"
+      ],
+      "status": "short",
+      "image": "images/do-you-understand-me-trend.jpg",
+      "explainer": "A two-character drawing trend. One character asks \"Do you understand me?\" while a messy scribble sits over their head. The other character answers, often with a neat spiral or a different tangle of lines over their own head, and the contrast is the joke: one mind is chaos, the other is calm, confused, or only pretending to understand. Artists redraw the setup with their own characters, OCs and fandoms, as still drawings, GIFs and short animations. The example shown here is @Torrenzadum's black-and-white drawing: a small figure says \"Do you- oh...\" under a tangled scribble, and a larger figure in a heavy sweater faces them under a loose looping line.",
+      "origin": "People posting copies often call it a TikTok trend. On X, a December 7, 2026 post mentions \"that 'do you understand me' trend on tiktok\", and copies were already circulating by December 8-10, with later posts saying the trend was \"getting popular again\". Who first made it is unconfirmed. Know Your Meme had no entry for it when checked on December 28, 2026.",
+      "origin_confirmed": false,
+      "how_to_use": [],
+      "source_url": "https://x.com/Torrenzadum/status/2134648855987933416",
+      "credit": "This example by @Torrenzadum on X; trend inventor unconfirmed",
+      "sources": [
+        {
+          "name": "@Torrenzadum on X (Do you understand me trend)",
+          "url": "https://x.com/Torrenzadum/status/2134648855987933416"
+        },
+        {
+          "name": "@Loskiart on X (Gurren Lagann version)",
+          "url": "https://x.com/Loskiart/status/2134482156483489961"
+        },
+        {
+          "name": "@ShineTheRobot on X (Colour Gang version)",
+          "url": "https://x.com/ShineTheRobot/status/2137245890033107129"
+        },
+        {
+          "name": "@Momo_Bard on X",
+          "url": "https://x.com/Momo_Bard/status/2137403887736746170"
+        },
+        {
+          "name": "@EmilyKrei on X (SVSSS version)",
+          "url": "https://x.com/EmilyKrei/status/2136745622481121762"
+        }
+      ],
+      "checked": "2026-12-28"
+    },
     "do-you-want-to-join-my-religion-cat": {
       "name": "'Do You Want to Join My Religion?' Cat",
       "ids": [
