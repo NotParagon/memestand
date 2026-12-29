@@ -2714,6 +2714,51 @@
       "written": "2026-12-19",
       "checked": "2026-12-19T15:28:39-08:00"
     },
+    "cant-flirt-but-i-can-teach": {
+      "name": "Can't Flirt, But I Can Teach You",
+      "ids": [
+        "cant-flirt-but-i-can-teach"
+      ],
+      "status": "short",
+      "explainer": "A fill-in-the-blank text joke. The poster admits they can't flirt, then offers to teach someone a subject or share a skill instead. People replace math with medicine, coding, law and other subjects, or propose an activity such as watching a movie.",
+      "origin": "Posted by @l1iimuh on X on December 26, 2026, at 11:02 AM PT. Other X users wrote their own variations, many of them quoting that post, and continued doing so on December 29, 2026, when X News covered the trend. The image is a rendered attributed post card, not a screenshot of X.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "Can’t flirt , but i can teach u math"
+      ],
+      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
+      "kym_url": null,
+      "credit": "Posted by @l1iimuh on X",
+      "sources": [
+        {
+          "name": "@l1iimuh on X",
+          "url": "https://x.com/l1iimuh/status/2136900429845815321"
+        },
+        {
+          "name": "X @yomiyor_",
+          "url": "https://x.com/yomiyor_/status/2137295061784330729"
+        },
+        {
+          "name": "X @furrerene",
+          "url": "https://x.com/furrerene/status/2137234362026565665"
+        },
+        {
+          "name": "X @zeriahassie",
+          "url": "https://x.com/zeriahassie/status/2137930720211575200"
+        },
+        {
+          "name": "X @sculptedchaoss",
+          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
+        },
+        {
+          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
+          "url": "https://x.com/i/trending/2137208811664396591"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-29",
+      "checked": "2026-12-29T07:23:29-08:00"
+    },
     "cant-go-the-rest-of-my-life-asking-if-its-ai-or-not-cow": {
       "name": "I Can't Go the Rest of My Life Asking If It's AI or Not: The Cow on the Beach",
       "ids": [

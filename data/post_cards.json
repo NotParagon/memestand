@@ -341,6 +341,18 @@
       "source_url": "https://x.com/comfortcafex/status/2126752439777038674",
       "source_asset": "memestand-video/pool-media/2026-11-29/your-pfp-next-life/comfortcafex-postcard.jpg",
       "prepared": "Self-rendered attributed post card made Nov 29 2026 (midnight rebuild) with memestand-video/make_postcard.py from the public post read via the X API: full post text, handle, display name ('a') and the author's own X avatar. No MemeStand header. Not a screenshot of X; text unaltered."
+    },
+    "cant-flirt-but-i-can-teach": {
+      "ids": [
+        "cant-flirt-but-i-can-teach"
+      ],
+      "file": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
+      "kind": "self-rendered attributed post card",
+      "native_screenshot": false,
+      "quote": "Can’t flirt , but i can teach u math",
+      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
+      "source_asset": "memestand-video/pool-media/2026-12-29/cant-flirt-but-i-can-teach/original.jpg",
+      "prepared": "Self-rendered attributed post card made Dec 29 2026 with memestand-video/make_postcard.py from the public post read via the X API: full post text, handle, display name ('A') and the author's own X avatar. No MemeStand header. Not a screenshot of X; text unaltered."
     }
   }
 }
