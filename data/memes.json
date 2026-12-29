@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:22-08:00",
+  "updated": "2026-12-29T11:14-08:00",
   "daily": [
     {
       "rank": 1,
@@ -72,7 +72,7 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 66.6,
+      "score": 66.7,
       "sources": [
         "X"
       ],
@@ -583,34 +583,6 @@
     },
     {
       "rank": 8,
-      "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
-      "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
-      "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/ImMeme0/status/2130025352227373090",
-      "source_name": "X / @ImMeme0",
-      "credit": "posted by @ImMeme0 on X",
-      "also": [
-        {
-          "name": "X / @ImMeme0 (833.9K views)",
-          "url": "https://x.com/ImMeme0/status/2130025352227373090"
-        },
-        {
-          "name": "X News (TikTok Duet Plea Turns into Epic Chain of Absurdity)",
-          "url": "https://x.com/i/trending/2130192128693481731"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 66.6,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 130-second compilation posted by @ImMeme0 on X Dec 7 11:43 AM PT ('The internet remains undefeated.'; X API ~6:15 AM PT Dec 8: 833,901 views, 36,561 likes, 536 quotes). It opens with a TikTok (watermark @johnson_fran) captioned 'Can we stop dueting videos when we have absolutely nothing to add to them?', then each new duet stacks another person adding something pointless: a painted pumpkin belly, a dog, a toy-car track, a man stretching. X News story 2130192128693481731. Credited to the X poster; the TikTok creators appear by watermark and the date of the original TikToks is not documented. Frames viewed: adults only, everyone clothed, nothing sexual, not footage from TV or film. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
-      "name": "Can We Stop Dueting Videos (TikTok Duet Chain)"
-    },
-    {
-      "rank": 9,
       "id": "cant-flirt-but-i-can-teach",
       "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
       "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
@@ -643,12 +615,40 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 66.6,
+      "score": 66.7,
       "sources": [
         "X"
       ],
       "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
       "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 9,
+      "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
+      "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
+      "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/ImMeme0/status/2130025352227373090",
+      "source_name": "X / @ImMeme0",
+      "credit": "posted by @ImMeme0 on X",
+      "also": [
+        {
+          "name": "X / @ImMeme0 (833.9K views)",
+          "url": "https://x.com/ImMeme0/status/2130025352227373090"
+        },
+        {
+          "name": "X News (TikTok Duet Plea Turns into Epic Chain of Absurdity)",
+          "url": "https://x.com/i/trending/2130192128693481731"
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "score": 66.6,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 130-second compilation posted by @ImMeme0 on X Dec 7 11:43 AM PT ('The internet remains undefeated.'; X API ~6:15 AM PT Dec 8: 833,901 views, 36,561 likes, 536 quotes). It opens with a TikTok (watermark @johnson_fran) captioned 'Can we stop dueting videos when we have absolutely nothing to add to them?', then each new duet stacks another person adding something pointless: a painted pumpkin belly, a dog, a toy-car track, a man stretching. X News story 2130192128693481731. Credited to the X poster; the TikTok creators appear by watermark and the date of the original TikToks is not documented. Frames viewed: adults only, everyone clothed, nothing sexual, not footage from TV or film. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
+      "name": "Can We Stop Dueting Videos (TikTok Duet Chain)"
     },
     {
       "rank": 10,
@@ -872,34 +872,6 @@
     },
     {
       "rank": 7,
-      "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
-      "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
-      "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/ImMeme0/status/2130025352227373090",
-      "source_name": "X / @ImMeme0",
-      "credit": "posted by @ImMeme0 on X",
-      "also": [
-        {
-          "name": "X / @ImMeme0 (833.9K views)",
-          "url": "https://x.com/ImMeme0/status/2130025352227373090"
-        },
-        {
-          "name": "X News (TikTok Duet Plea Turns into Epic Chain of Absurdity)",
-          "url": "https://x.com/i/trending/2130192128693481731"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 66.6,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 130-second compilation posted by @ImMeme0 on X Dec 7 11:43 AM PT ('The internet remains undefeated.'; X API ~6:15 AM PT Dec 8: 833,901 views, 36,561 likes, 536 quotes). It opens with a TikTok (watermark @johnson_fran) captioned 'Can we stop dueting videos when we have absolutely nothing to add to them?', then each new duet stacks another person adding something pointless: a painted pumpkin belly, a dog, a toy-car track, a man stretching. X News story 2130192128693481731. Credited to the X poster; the TikTok creators appear by watermark and the date of the original TikToks is not documented. Frames viewed: adults only, everyone clothed, nothing sexual, not footage from TV or film. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
-      "name": "Can We Stop Dueting Videos (TikTok Duet Chain)"
-    },
-    {
-      "rank": 8,
       "id": "cant-flirt-but-i-can-teach",
       "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
       "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
@@ -932,12 +904,40 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 66.6,
+      "score": 66.7,
       "sources": [
         "X"
       ],
       "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
       "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 8,
+      "id": "can-we-stop-dueting-videos-tiktok-duet-chain",
+      "title": "'CAN WE STOP DUETING VIDEOS WHEN WE HAVE ABSOLUTELY NOTHING TO ADD TO THEM?': A TIKTOK DUET CHAIN SPIRALS INTO CHAOS",
+      "image": "images/can-we-stop-dueting-videos-tiktok-duet-chain.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/ImMeme0/status/2130025352227373090",
+      "source_name": "X / @ImMeme0",
+      "credit": "posted by @ImMeme0 on X",
+      "also": [
+        {
+          "name": "X / @ImMeme0 (833.9K views)",
+          "url": "https://x.com/ImMeme0/status/2130025352227373090"
+        },
+        {
+          "name": "X News (TikTok Duet Plea Turns into Epic Chain of Absurdity)",
+          "url": "https://x.com/i/trending/2130192128693481731"
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "score": 66.6,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 8 6 AM PT main refresh (X News 'meme' search, 24h): 130-second compilation posted by @ImMeme0 on X Dec 7 11:43 AM PT ('The internet remains undefeated.'; X API ~6:15 AM PT Dec 8: 833,901 views, 36,561 likes, 536 quotes). It opens with a TikTok (watermark @johnson_fran) captioned 'Can we stop dueting videos when we have absolutely nothing to add to them?', then each new duet stacks another person adding something pointless: a painted pumpkin belly, a dog, a toy-car track, a man stretching. X News story 2130192128693481731. Credited to the X poster; the TikTok creators appear by watermark and the date of the original TikToks is not documented. Frames viewed: adults only, everyone clothed, nothing sexual, not footage from TV or film. Dec 9 12 AM PT first-run-after-midnight re-rank: moved off the daily list (weekly/monthly only).",
+      "name": "Can We Stop Dueting Videos (TikTok Duet Chain)"
     },
     {
       "rank": 9,
