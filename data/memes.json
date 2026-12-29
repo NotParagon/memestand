@@ -1,8 +1,49 @@
 {
-  "updated": "2026-12-29T12:17-08:00",
+  "updated": "2026-12-29T13:18-08:00",
   "daily": [
     {
       "rank": 1,
+      "id": "cant-flirt-but-i-can-teach",
+      "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
+      "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
+      "image_url": null,
+      "image_kind": "post_card",
+      "card_text": "Can’t flirt , but i can teach u math",
+      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
+      "source_name": "X @l1iimuh",
+      "credit": "posted by @l1iimuh on X",
+      "also": [
+        {
+          "label": "X @yomiyor_",
+          "url": "https://x.com/yomiyor_/status/2137295061784330729"
+        },
+        {
+          "label": "X @furrerene",
+          "url": "https://x.com/furrerene/status/2137234362026565665"
+        },
+        {
+          "label": "X @zeriahassie",
+          "url": "https://x.com/zeriahassie/status/2137930720211575200"
+        },
+        {
+          "label": "X @sculptedchaoss",
+          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
+        },
+        {
+          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
+          "url": "https://x.com/i/trending/2137208811664396591"
+        }
+      ],
+      "first_seen": "2026-12-29",
+      "score": 66.9,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
+      "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 2,
       "id": "lalala-pipipi",
       "title": "'LALALA PIPIPI' ANIMATION MEME: CHARACTERS SWING FROM ANGRY TO SAD TO HAPPY IN FRESH ARTIST COPIES",
       "image": "images/lalala-pipipi.jpg",
@@ -37,47 +78,6 @@
       ],
       "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, posted on social Dec 23, 0 overlap with Dec 23 archive): three-mood overhead lawn animation meme to the sped-up 'lalala pipipi' audio, with independent animator copies on X from @AccidentpronAsh, @Miyuteruteruzu, @Herebia_Garcia, @Racoal05, @3panelcrimes and @star_01423 (Dec 23). X media posts matching the phrase 82 in last 24h vs 70 prev 24h (1.17x), window 08Z Dec 22-08Z Dec 24. TikTok @zevy_17.09 re-read via fetch_social ~12:23 AM PT Dec 24: 2,700,000 views, 382,900 likes. @Herebia_Garcia re-read via X API: 9,256 views, 998 likes. Trend writeups say no single inventor of the whole meme is confirmed; credited to the earliest verified overhead lawn upload @zevy_17.09. Site image is a frame of the original animation; clean. Dec 29 12 AM PT midnight rollover: back on daily (not on the Dec 28 archive daily list; 0 overlap with Dec 28 archive). Live X metrics for @Herebia_Garcia re-read 12:16 AM PT Dec 29: 9,380 views, 998 likes. TikTok @zevy_17.09 re-read via fetch_social: 3,000,000 views, 391,000 likes. Site image viewed and clean.",
       "name": "Lalala Pipipi (Three-Mood Animation Meme)"
-    },
-    {
-      "rank": 2,
-      "id": "cant-flirt-but-i-can-teach",
-      "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
-      "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
-      "image_url": null,
-      "image_kind": "post_card",
-      "card_text": "Can’t flirt , but i can teach u math",
-      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
-      "source_name": "X @l1iimuh",
-      "credit": "posted by @l1iimuh on X",
-      "also": [
-        {
-          "label": "X @yomiyor_",
-          "url": "https://x.com/yomiyor_/status/2137295061784330729"
-        },
-        {
-          "label": "X @furrerene",
-          "url": "https://x.com/furrerene/status/2137234362026565665"
-        },
-        {
-          "label": "X @zeriahassie",
-          "url": "https://x.com/zeriahassie/status/2137930720211575200"
-        },
-        {
-          "label": "X @sculptedchaoss",
-          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
-        },
-        {
-          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
-          "url": "https://x.com/i/trending/2137208811664396591"
-        }
-      ],
-      "first_seen": "2026-12-29",
-      "score": 66.8,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
-      "name": "Can't Flirt, But I Can Teach You"
     },
     {
       "rank": 3,
@@ -546,6 +546,47 @@
     },
     {
       "rank": 7,
+      "id": "cant-flirt-but-i-can-teach",
+      "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
+      "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
+      "image_url": null,
+      "image_kind": "post_card",
+      "card_text": "Can’t flirt , but i can teach u math",
+      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
+      "source_name": "X @l1iimuh",
+      "credit": "posted by @l1iimuh on X",
+      "also": [
+        {
+          "label": "X @yomiyor_",
+          "url": "https://x.com/yomiyor_/status/2137295061784330729"
+        },
+        {
+          "label": "X @furrerene",
+          "url": "https://x.com/furrerene/status/2137234362026565665"
+        },
+        {
+          "label": "X @zeriahassie",
+          "url": "https://x.com/zeriahassie/status/2137930720211575200"
+        },
+        {
+          "label": "X @sculptedchaoss",
+          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
+        },
+        {
+          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
+          "url": "https://x.com/i/trending/2137208811664396591"
+        }
+      ],
+      "first_seen": "2026-12-29",
+      "score": 66.9,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
+      "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 8,
       "id": "lalala-pipipi",
       "title": "'LALALA PIPIPI' ANIMATION MEME: CHARACTERS SWING FROM ANGRY TO SAD TO HAPPY IN FRESH ARTIST COPIES",
       "image": "images/lalala-pipipi.jpg",
@@ -580,47 +621,6 @@
       ],
       "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, posted on social Dec 23, 0 overlap with Dec 23 archive): three-mood overhead lawn animation meme to the sped-up 'lalala pipipi' audio, with independent animator copies on X from @AccidentpronAsh, @Miyuteruteruzu, @Herebia_Garcia, @Racoal05, @3panelcrimes and @star_01423 (Dec 23). X media posts matching the phrase 82 in last 24h vs 70 prev 24h (1.17x), window 08Z Dec 22-08Z Dec 24. TikTok @zevy_17.09 re-read via fetch_social ~12:23 AM PT Dec 24: 2,700,000 views, 382,900 likes. @Herebia_Garcia re-read via X API: 9,256 views, 998 likes. Trend writeups say no single inventor of the whole meme is confirmed; credited to the earliest verified overhead lawn upload @zevy_17.09. Site image is a frame of the original animation; clean. Dec 29 12 AM PT midnight rollover: back on daily (not on the Dec 28 archive daily list; 0 overlap with Dec 28 archive). Live X metrics for @Herebia_Garcia re-read 12:16 AM PT Dec 29: 9,380 views, 998 likes. TikTok @zevy_17.09 re-read via fetch_social: 3,000,000 views, 391,000 likes. Site image viewed and clean.",
       "name": "Lalala Pipipi (Three-Mood Animation Meme)"
-    },
-    {
-      "rank": 8,
-      "id": "cant-flirt-but-i-can-teach",
-      "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
-      "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
-      "image_url": null,
-      "image_kind": "post_card",
-      "card_text": "Can’t flirt , but i can teach u math",
-      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
-      "source_name": "X @l1iimuh",
-      "credit": "posted by @l1iimuh on X",
-      "also": [
-        {
-          "label": "X @yomiyor_",
-          "url": "https://x.com/yomiyor_/status/2137295061784330729"
-        },
-        {
-          "label": "X @furrerene",
-          "url": "https://x.com/furrerene/status/2137234362026565665"
-        },
-        {
-          "label": "X @zeriahassie",
-          "url": "https://x.com/zeriahassie/status/2137930720211575200"
-        },
-        {
-          "label": "X @sculptedchaoss",
-          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
-        },
-        {
-          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
-          "url": "https://x.com/i/trending/2137208811664396591"
-        }
-      ],
-      "first_seen": "2026-12-29",
-      "score": 66.8,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
-      "name": "Can't Flirt, But I Can Teach You"
     },
     {
       "rank": 9,
@@ -835,6 +835,47 @@
     },
     {
       "rank": 6,
+      "id": "cant-flirt-but-i-can-teach",
+      "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
+      "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
+      "image_url": null,
+      "image_kind": "post_card",
+      "card_text": "Can’t flirt , but i can teach u math",
+      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
+      "source_name": "X @l1iimuh",
+      "credit": "posted by @l1iimuh on X",
+      "also": [
+        {
+          "label": "X @yomiyor_",
+          "url": "https://x.com/yomiyor_/status/2137295061784330729"
+        },
+        {
+          "label": "X @furrerene",
+          "url": "https://x.com/furrerene/status/2137234362026565665"
+        },
+        {
+          "label": "X @zeriahassie",
+          "url": "https://x.com/zeriahassie/status/2137930720211575200"
+        },
+        {
+          "label": "X @sculptedchaoss",
+          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
+        },
+        {
+          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
+          "url": "https://x.com/i/trending/2137208811664396591"
+        }
+      ],
+      "first_seen": "2026-12-29",
+      "score": 66.9,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
+      "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 7,
       "id": "lalala-pipipi",
       "title": "'LALALA PIPIPI' ANIMATION MEME: CHARACTERS SWING FROM ANGRY TO SAD TO HAPPY IN FRESH ARTIST COPIES",
       "image": "images/lalala-pipipi.jpg",
@@ -869,47 +910,6 @@
       ],
       "notes": "Dec 24 12 AM PT day rollover (new to the site lists; Dec 23 vetted daily-pool item, posted on social Dec 23, 0 overlap with Dec 23 archive): three-mood overhead lawn animation meme to the sped-up 'lalala pipipi' audio, with independent animator copies on X from @AccidentpronAsh, @Miyuteruteruzu, @Herebia_Garcia, @Racoal05, @3panelcrimes and @star_01423 (Dec 23). X media posts matching the phrase 82 in last 24h vs 70 prev 24h (1.17x), window 08Z Dec 22-08Z Dec 24. TikTok @zevy_17.09 re-read via fetch_social ~12:23 AM PT Dec 24: 2,700,000 views, 382,900 likes. @Herebia_Garcia re-read via X API: 9,256 views, 998 likes. Trend writeups say no single inventor of the whole meme is confirmed; credited to the earliest verified overhead lawn upload @zevy_17.09. Site image is a frame of the original animation; clean.",
       "name": "Lalala Pipipi (Three-Mood Animation Meme)"
-    },
-    {
-      "rank": 7,
-      "id": "cant-flirt-but-i-can-teach",
-      "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
-      "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
-      "image_url": null,
-      "image_kind": "post_card",
-      "card_text": "Can’t flirt , but i can teach u math",
-      "source_url": "https://x.com/l1iimuh/status/2136900429845815321",
-      "source_name": "X @l1iimuh",
-      "credit": "posted by @l1iimuh on X",
-      "also": [
-        {
-          "label": "X @yomiyor_",
-          "url": "https://x.com/yomiyor_/status/2137295061784330729"
-        },
-        {
-          "label": "X @furrerene",
-          "url": "https://x.com/furrerene/status/2137234362026565665"
-        },
-        {
-          "label": "X @zeriahassie",
-          "url": "https://x.com/zeriahassie/status/2137930720211575200"
-        },
-        {
-          "label": "X @sculptedchaoss",
-          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
-        },
-        {
-          "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
-          "url": "https://x.com/i/trending/2137208811664396591"
-        }
-      ],
-      "first_seen": "2026-12-29",
-      "score": 66.8,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
-      "name": "Can't Flirt, But I Can Teach You"
     },
     {
       "rank": 8,
