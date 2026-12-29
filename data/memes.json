@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:23-08:00",
+  "updated": "2026-12-29T08:22-08:00",
   "daily": [
     {
       "rank": 1,
@@ -72,7 +72,7 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 66.3,
+      "score": 66.4,
       "sources": [
         "X"
       ],
@@ -611,31 +611,6 @@
     },
     {
       "rank": 9,
-      "id": "jimmy-neutron-wassup-dance",
-      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
-      "image": "images/jimmy-neutron-wassup-dance.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
-      "source_name": "TikTok @reqdeca",
-      "credit": "AI video by @reqdeca on TikTok",
-      "also": [
-        {
-          "label": "KYM",
-          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 66.3,
-      "sources": [
-        "TikTok",
-        "Know Your Meme"
-      ],
-      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage. Dec 19 12 AM PT day rollover: off daily (was on the Dec 18 archive daily list; weekly/monthly kept).",
-      "name": "Jimmy Neutron \"Wassup\" Dance"
-    },
-    {
-      "rank": 10,
       "id": "cant-flirt-but-i-can-teach",
       "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
       "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
@@ -668,12 +643,37 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 66.3,
+      "score": 66.4,
       "sources": [
         "X"
       ],
       "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
       "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 10,
+      "id": "jimmy-neutron-wassup-dance",
+      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
+      "image": "images/jimmy-neutron-wassup-dance.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
+      "source_name": "TikTok @reqdeca",
+      "credit": "AI video by @reqdeca on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "score": 66.3,
+      "sources": [
+        "TikTok",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage. Dec 19 12 AM PT day rollover: off daily (was on the Dec 18 archive daily list; weekly/monthly kept).",
+      "name": "Jimmy Neutron \"Wassup\" Dance"
     }
   ],
   "monthly": [
@@ -900,31 +900,6 @@
     },
     {
       "rank": 8,
-      "id": "jimmy-neutron-wassup-dance",
-      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
-      "image": "images/jimmy-neutron-wassup-dance.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
-      "source_name": "TikTok @reqdeca",
-      "credit": "AI video by @reqdeca on TikTok",
-      "also": [
-        {
-          "label": "KYM",
-          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
-        }
-      ],
-      "first_seen": "2026-12-07",
-      "score": 66.3,
-      "sources": [
-        "TikTok",
-        "Know Your Meme"
-      ],
-      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage. Dec 19 12 AM PT day rollover: off daily (was on the Dec 18 archive daily list; weekly/monthly kept).",
-      "name": "Jimmy Neutron \"Wassup\" Dance"
-    },
-    {
-      "rank": 9,
       "id": "cant-flirt-but-i-can-teach",
       "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
       "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
@@ -957,12 +932,37 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 66.3,
+      "score": 66.4,
       "sources": [
         "X"
       ],
       "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
       "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 9,
+      "id": "jimmy-neutron-wassup-dance",
+      "title": "JIMMY NEUTRON 'WASSUP' AI DANCE TAKES OVER TIKTOK",
+      "image": "images/jimmy-neutron-wassup-dance.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://www.tiktok.com/@reqdeca/video/7716660115021106462",
+      "source_name": "TikTok @reqdeca",
+      "credit": "AI video by @reqdeca on TikTok",
+      "also": [
+        {
+          "label": "KYM",
+          "url": "https://knowyourmeme.com/memes/jimmy-neutron-wassup-dance"
+        }
+      ],
+      "first_seen": "2026-12-07",
+      "score": 66.3,
+      "sources": [
+        "TikTok",
+        "Know Your Meme"
+      ],
+      "notes": "Dec 18 12 AM PT midnight daily rebuild (not on Dec 17 archive daily list): TikTok-native multi-creator format (4.8M views original @reqdeca, 6 verified independent TikTok copies newest Dec 16, KYM entry). Visually audited clean AI animation still (images/jimmy-neutron-wassup-dance.jpg); not TV/movie footage. Dec 19 12 AM PT day rollover: off daily (was on the Dec 18 archive daily list; weekly/monthly kept).",
+      "name": "Jimmy Neutron \"Wassup\" Dance"
     },
     {
       "rank": 10,
