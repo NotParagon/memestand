@@ -314,6 +314,55 @@
       "written": "2026-12-19",
       "checked": "2026-12-19T11:27:23-08:00"
     },
+    "2027-months-leaked": {
+      "name": "2027 months (LEAKED)",
+      "ids": [
+        "2027-months-leaked"
+      ],
+      "status": "short",
+      "explainer": "A text copypasta in which people dramatically announce the “leaked” months of 2027, such as “2027 months (LEAKED) 🚨📷”, and then simply list January through December. The joke is the contrast between the urgent announcement and the completely ordinary list.",
+      "origin": "Posted by @Skys_Studio_rbx on X on December 27, 2026, at 2:35 PM PT. Other people posted their own copies on X and Bluesky, and X News covered the trend on December 29, 2026. The original inventor is unconfirmed. The image is a rendered attributed post card, not a screenshot of X.",
+      "origin_confirmed": false,
+      "how_to_use": [
+        "2027 months (LEAKED) 🚨📷"
+      ],
+      "source_url": "https://x.com/Skys_Studio_rbx/status/2137316368089600380",
+      "kym_url": null,
+      "credit": "Posted by @Skys_Studio_rbx on X",
+      "sources": [
+        {
+          "name": "@Skys_Studio_rbx on X",
+          "url": "https://x.com/Skys_Studio_rbx/status/2137316368089600380"
+        },
+        {
+          "name": "@oetmat on X",
+          "url": "https://x.com/oetmat/status/2137269571157364846"
+        },
+        {
+          "name": "@iamroy_18 on X",
+          "url": "https://x.com/iamroy_18/status/2137294353760686205"
+        },
+        {
+          "name": "@atovadumbudavid on X",
+          "url": "https://x.com/atovadumbudavid/status/2137495310943257008"
+        },
+        {
+          "name": "@whimsicalfair_y on X",
+          "url": "https://x.com/whimsicalfair_y/status/2137899602296864817"
+        },
+        {
+          "name": "jaydenjamess.bsky.social on Bluesky",
+          "url": "https://bsky.app/profile/jaydenjamess.bsky.social/post/3n5prwjw6b22y"
+        },
+        {
+          "name": "moboolyedits.bsky.social on Bluesky",
+          "url": "https://bsky.app/profile/moboolyedits.bsky.social/post/3n5szda4ojs2x"
+        }
+      ],
+      "related": [],
+      "written": "2026-12-29",
+      "checked": "2026-12-29T11:21:29-08:00"
+    },
     "2027-new-years-resolutions": {
       "name": "2027 New Year's Resolutions",
       "ids": [
