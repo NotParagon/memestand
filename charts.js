@@ -172,7 +172,19 @@
       row.classList.add('chart-row');
       if (rank === 1) {
         row.classList.add('feature');
+        const actions = node('div', 'feature-actions');
+        const open = button('Browse Top 10', () => show(list, i));
+        open.className = 'open-chart';
+        const story = node('a', 'story', 'Meaning & origin');
+        story.href = link.href;
+        actions.append(open, story);
+        copy.append(actions);
         if (media) media.loading = n === 0 ? 'eager' : 'lazy';
+      } else {
+        const open = button('', () => show(list, i));
+        open.className = 'row-open';
+        open.setAttribute('aria-label', 'View ' + title);
+        copy.append(open);
       }
       if (!media) row.classList.add('no-media');
       for (const a of row.querySelectorAll('.hl a, a.shot')) {
@@ -188,10 +200,11 @@
     const lead = n === 0 ? document.querySelector('.top') : null;
     const leadLink = lead && lead.querySelector('a[href]');
     if (lead && list[0]?.rank === 1 && leadLink && leadLink.pathname === list[0].link.pathname) lead.remove();
+    else if (lead) section.after(lead);
     if (!n || section.getBoundingClientRect().top < window.innerHeight) compare(section, list);
   });
   document.querySelectorAll('.periods a').forEach((a, i) => {
-    a.textContent = ['Today','Week','Month','Index'][i];
+    a.textContent = ['Today','Week','Month','Meme Index'][i];
     if (['daily','weekly','monthly'][i] === sections[0].id) a.setAttribute('aria-current','page');
   });
   document.body.classList.add('charts');
