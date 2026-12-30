@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:21:33-08:00",
+  "updated": "2026-12-30T14:18:50-08:00",
   "profiles": {
     "x": "https://x.com/MemeStandHQ",
     "tiktok": "https://www.tiktok.com/@memestandhq"
@@ -435,6 +435,18 @@
         "url": "https://www.tiktok.com/@memestandhq/video/7713373419705879821",
         "buffer_post_id": "6b0b684e6deb644351ebc3ed",
         "sent_at": "2026-11-28T15:49:11-08:00"
+      }
+    },
+    "chicken-wing-animation-meme": {
+      "x": {
+        "url": "https://x.com/MemeStandHQ/status/2138390043152585063",
+        "buffer_post_id": "6b357a871ce30ac4b721ae2b",
+        "sent_at": "2026-12-30T13:41:30-08:00"
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@memestandhq/video/7725215487021370638",
+        "buffer_post_id": "6b357a9abb0f54f22d86a1b7",
+        "sent_at": "2026-12-30T13:41:46-08:00"
       }
     },
     "chiikawa-dogoo-camera-beam": {
