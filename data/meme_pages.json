@@ -320,8 +320,8 @@
         "2027-months-leaked"
       ],
       "status": "short",
-      "explainer": "A text copypasta in which people dramatically announce the “leaked” months of 2027, such as “2027 months (LEAKED) 🚨📷”, and then simply list January through December. The joke is the contrast between the urgent announcement and the completely ordinary list.",
-      "origin": "Posted by @Skys_Studio_rbx on X on December 27, 2026, at 2:35 PM PT. Other people posted their own copies on X and Bluesky, and X News covered the trend on December 29, 2026. The original inventor is unconfirmed. The image is a rendered attributed post card, not a screenshot of X.",
+      "explainer": "\"2027 months (LEAKED)\" is a fake scoop. The post opens like breaking news, often with siren emojis, and promises an early look at the months of 2027. Then it simply lists January through December. The punchline is that nothing was leaked at all: the \"secret\" is the same calendar everyone already knows.\n\nHow people use it: the format took off in the last week of 2026 as a year-end joke. Most copies keep the headline and the plain list. Some add a small twist, such as leaving a month out or ending with a dry \"You're welcome.\" Because it is plain text, anyone can post their own copy without an image.\n\nExamples:\n\n- @moesxn on X (December 25, 2026): the headline with two siren emojis and the full January-to-December list. It is the biggest copy MemeStand found, with about 2.7 million views when checked on December 31.\n\n- @Skys_Studio_rbx on X (December 27, 2026): the same headline with a siren and a camera emoji, followed by the twelve months.\n\n- @octanebillions on X (December 30, 2026): \"2027 Months (LEAKED)\" with three sirens and the plain list.\n\n- @realninawysocka on X (December 30, 2026): a \"2027 months LEAKED\" version whose list skips October.",
+      "origin": "The earliest copy MemeStand found is a post by @GhalibanTaha on X on the evening of December 24, 2026 (Pacific time). More copies followed on December 25, including @B_Wisdom01 and @moesxn, whose post became the most viewed. Who wrote the first version has not been confirmed, so the origin is unconfirmed.\n\nThe joke kept spreading on X between Christmas and New Year's Eve. X News covered it on December 29, 2026, and an X search on the morning of December 31 still found new copies from 25 different accounts in the previous 36 hours. The page image is a rendered post card of the @Skys_Studio_rbx post, not a screenshot of X.",
       "origin_confirmed": false,
       "how_to_use": [
         "2027 months (LEAKED) 🚨📷"
@@ -357,11 +357,32 @@
         {
           "name": "moboolyedits.bsky.social on Bluesky",
           "url": "https://bsky.app/profile/moboolyedits.bsky.social/post/3n5szda4ojs2x"
+        },
+        {
+          "name": "@moesxn on X (biggest copy found)",
+          "url": "https://x.com/moesxn/status/2136549879543628096"
+        },
+        {
+          "name": "@GhalibanTaha on X (earliest copy found, Dec 24)",
+          "url": "https://x.com/GhalibanTaha/status/2136329043951894726"
+        },
+        {
+          "name": "@octanebillions on X",
+          "url": "https://x.com/octanebillions/status/2138254009815175541"
+        },
+        {
+          "name": "@realninawysocka on X (skips October)",
+          "url": "https://x.com/realninawysocka/status/2138319711980994567"
         }
       ],
-      "related": [],
+      "related": [
+        "between-christmas-and-new-years",
+        "cant-flirt-but-i-can-teach"
+      ],
       "written": "2026-12-29",
-      "checked": "2026-12-29T11:21:29-08:00"
+      "checked": "2026-12-31T06:28:32-08:00",
+      "seo_title": "What Does \"2027 Months (LEAKED)\" Mean? Meaning and Origin | MemeStand",
+      "meta_description": "What does \"2027 months (LEAKED)\" mean? The fake breaking-news New Year joke that just lists January to December: where it started and credited examples."
     },
     "2027-new-years-resolutions": {
       "name": "2027 New Year's Resolutions",
@@ -2783,8 +2804,8 @@
         "cant-flirt-but-i-can-teach"
       ],
       "status": "short",
-      "explainer": "A fill-in-the-blank text joke. The poster admits they can't flirt, then offers to teach someone a subject or share a skill instead. People replace math with medicine, coding, law and other subjects, or propose an activity such as watching a movie.",
-      "origin": "Posted by @l1iimuh on X on December 26, 2026, at 11:02 AM PT. Other X users wrote their own variations, many of them quoting that post, and continued doing so on December 29, 2026, when X News covered the trend. The image is a rendered attributed post card, not a screenshot of X.",
+      "explainer": "\"Can't flirt, but I can teach you ___\" is a fill-in-the-blank line about being bad at romance and good at something oddly specific. The speaker admits they have no smooth lines, then offers the one thing they can do: a lesson. The humor is in swapping charm for tutoring, as if explaining a school subject were a reasonable way to win someone over.\n\nHow people use it: keep the first half and change the subject at the end. The best-known version says math; copies offer taxation, tort law, a card game and plenty of other subjects. It is often posted as a quote of the best-known post or as a standalone line, and it lands best when the subject is very niche or very unromantic.\n\nExamples:\n\n- @l1iimuh on X (December 26, 2026): \"Can't flirt , but i can teach u math\", the post most copies point back to, with over 2 million views when checked on December 31.\n\n- @yomiyor_ on X (December 27, 2026): offers to teach taxation.\n\n- @furrerene on X (December 27, 2026): offers to teach the card game Balatro.\n\n- @zeriahassie on X (December 29, 2026): offers to teach the law of torts.",
+      "origin": "The line spread from a post by @l1iimuh on X on December 26, 2026, at 11:02 AM PT. Within a day other accounts were quoting it with their own subjects, and new versions kept appearing through December 29, when X News covered the trend. MemeStand has not confirmed whether anyone used the exact line earlier, so the origin is marked unconfirmed. The page image is a rendered post card of the @l1iimuh post, not a screenshot of X.",
       "origin_confirmed": false,
       "how_to_use": [
         "Can’t flirt , but i can teach u math"
@@ -2810,17 +2831,18 @@
           "url": "https://x.com/zeriahassie/status/2137930720211575200"
         },
         {
-          "name": "X @sculptedchaoss",
-          "url": "https://x.com/sculptedchaoss/status/2137181104734179838"
-        },
-        {
           "name": "X News: Can't Flirt, But I Can Teach You Math Trend Takes Off",
           "url": "https://x.com/i/trending/2137208811664396591"
         }
       ],
-      "related": [],
+      "related": [
+        "girl-math",
+        "all-my-homies-hate"
+      ],
       "written": "2026-12-29",
-      "checked": "2026-12-29T07:23:29-08:00"
+      "checked": "2026-12-31T06:28:32-08:00",
+      "seo_title": "What Does \"Can't Flirt, But I Can Teach You\" Mean? Meaning and Origin | MemeStand",
+      "meta_description": "What does \"can't flirt, but I can teach you math\" mean? The fill-in-the-blank X joke explained: where it started, how people use it and credited examples."
     },
     "cant-go-the-rest-of-my-life-asking-if-its-ai-or-not-cow": {
       "name": "I Can't Go the Rest of My Life Asking If It's AI or Not: The Cow on the Beach",
@@ -5816,8 +5838,8 @@
       ],
       "status": "short",
       "image": "images/girl-math.jpg",
-      "explainer": "A tongue-in-cheek meme format ('girl math') poking fun at creative budgeting, shopping justifications, or improvised back-of-the-envelope calculations.",
-      "origin": "Popularized across radio clips, TikTok, and X as a lighthearted joke about playful mental accounting; the exact first online coiner is unconfirmed. It saw a fresh late-December 2026 bump on X. Featured here is @Chartreuse_cos's original December 20, 2026 photo of handwritten cosplay prop math ('cir:52, radius:8, diam:16, 52/4=13').",
+      "explainer": "\"Girl math\" is a joking label for logic that makes spending feel free or fully justified. Typical lines: something paid in cash \"doesn't count,\" a refund is basically income, and a pricey item turns cheap once you divide it by how many times you will use it. The joke is self-aware: people know the math does not hold up, and that is the point.\n\nHow people use it: write out the reasoning, caption it \"girl math,\" and let the logic speak for itself. It also gets attached to real handwritten calculations, like a crafter working out measurements on scrap paper, and to replies defending someone's questionable budget. In late December 2026 it picked up again on X around holiday shopping and price comparisons.\n\nExamples:\n\n- @Chartreuse_cos on X (December 20, 2026): a photo of handwritten cosplay prop measurements captioned \"girl math\".\n\n- @Revojoker777 on X (December 20, 2026): a video post whose caption compares one item for R80 with two for R300, followed by \"Girl math\"; it had over 1 million views when checked on December 31.\n\n- @SteveHemstreet on X (December 20, 2026): a reply saying someone \"just don't understand girl math.\"",
+      "origin": "The phrase circulated online well before this wave, and the first person to use it online has not been confirmed, so the origin is unconfirmed. MemeStand tracked a fresh bump on X in late December 2026. The featured image is @Chartreuse_cos's December 20, 2026 photo of handwritten cosplay prop math.",
       "origin_confirmed": false,
       "how_to_use": [
         "Caption a delightfully improvised calculation, shopping justification, or craft-table equation with 'girl math'."
@@ -5831,21 +5853,22 @@
           "url": "https://x.com/Chartreuse_cos/status/2134707918045945980"
         },
         {
-          "name": "@RevoGangSta777 on X",
-          "url": "https://x.com/RevoGangSta777/status/2134608055048286312"
+          "name": "@Revojoker777 on X (formerly @RevoGangSta777)",
+          "url": "https://x.com/Revojoker777/status/2134608055048286312"
         },
         {
           "name": "@SteveHemstreet on X",
           "url": "https://x.com/SteveHemstreet/status/2134741825172763047"
-        },
-        {
-          "name": "@mdrizzy22 on X",
-          "url": "https://x.com/mdrizzy22/status/2134321097709629742"
         }
       ],
-      "related": [],
+      "related": [
+        "cant-flirt-but-i-can-teach",
+        "we-have-it-at-home"
+      ],
       "written": "2026-12-21",
-      "checked": "2026-12-21T05:29:00-08:00"
+      "checked": "2026-12-31T06:28:32-08:00",
+      "seo_title": "What Does \"Girl Math\" Mean? Meaning and Origin | MemeStand",
+      "meta_description": "What does \"girl math\" mean? The joke about creative money logic and improvised calculations explained, with how people use it and credited examples."
     },
     "girlfriend-tells-you-about-her-first-kill": {
       "name": "When Your Girlfriend Tells You About Her First Kill",

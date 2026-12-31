@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:15-08:00",
+  "updated": "2026-12-31T06:28-08:00",
   "daily": [
     {
       "rank": 1,
@@ -35,7 +35,7 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 67.6,
+      "score": 68.1,
       "sources": [
         "X"
       ],
@@ -81,6 +81,35 @@
     },
     {
       "rank": 3,
+      "id": "2027-months-leaked",
+      "title": "'2027 MONTHS (LEAKED)': A FAKE BREAKING-NEWS COPYPASTA THAT JUST LISTS JANUARY TO DECEMBER SPREADS ON X BEFORE NEW YEAR",
+      "image": "images/post-cards/2027-months-leaked.jpg",
+      "image_url": null,
+      "image_kind": "post_card",
+      "card_text": "2027 months (LEAKED) 🚨📷 January February March April May June July August September October November December",
+      "source_url": "https://x.com/Skys_Studio_rbx/status/2137316368089600380",
+      "source_name": "X @Skys_Studio_rbx",
+      "credit": "posted by @Skys_Studio_rbx on X",
+      "also": [
+        {
+          "name": "X / @moesxn (2.69M views)",
+          "url": "https://x.com/moesxn/status/2136549879543628096"
+        },
+        {
+          "name": "X / @RespectfulMemes (85K views)",
+          "url": "https://x.com/RespectfulMemes/status/2137156554696913096"
+        }
+      ],
+      "first_seen": "2026-12-24",
+      "score": 64.3,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 31 6 AM PT main refresh: text copypasta with independent copying; X search of the last 36h returned 25 posts from 25 distinct authors (e.g. @realninawysocka, @tuckertwoballs, @octanebillions, @JatinTweets_); X counts ('\"2027 months\" leaked' -is:retweet -is:quote) 46 in last 24h vs 38 previous 24h. Biggest verified post @moesxn Dec 25 (2,687,641 views, 149,451 likes). Credit stays posted-by @Skys_Studio_rbx, matching the existing attributed post card and meme page (inventor unconfirmed). Never on an earlier daily list; not on the Dec 30 archive daily. exclude.py check exit 0; hardno_check pass. Posted by MemeStand on X Dec 29 as a pool single (website ranking is separate).",
+      "name": "2027 months (LEAKED)"
+    },
+    {
+      "rank": 4,
       "id": "girl-math",
       "title": "'GIRL MATH': PLAYFUL MENTAL ACCOUNTING JOKES GET A LATE-DECEMBER BUMP",
       "image": "images/girl-math.jpg",
@@ -112,7 +141,7 @@
       "name": "Girl Math"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "id": "how-it-started-how-its-going",
       "title": "'HOW IT STARTED VS. HOW IT'S GOING': BEFORE-AND-AFTER TWO-PHOTO MEME, FROM CRAFT KITS TO GLOW-UPS",
       "image": "images/how-it-started-how-its-going.jpg",
@@ -142,38 +171,6 @@
       ],
       "notes": "Dec 22 12 AM PT day rollover (new to the site lists; Dec 21 vetted daily-pool item, not on the Dec 21 daily list): before-and-after two-photo format with independent copies on X from @MartaCherryPies, @RoyallyBelle_, @wumimiti and @Qmejs (Dec 21 pool check: 53 X image posts in 24h vs 45 prev 24h; 25 distinct authors in 48h). Best verified copy @RoyallyBelle_ (Dec 20). @RoyallyBelle_ re-read via X API ~12:20 AM PT Dec 22: 129,155 views, 5,701 likes, 329 reposts. Image viewed: clean, no broadcast footage or safety issues. Dec 23 12 AM PT day rollover: off daily (was on the Dec 22 archive daily list; weekly/monthly kept). Dec 29 12 AM PT midnight rollover: back on daily (not on the Dec 28 archive daily list; 0 overlap with Dec 28 archive). Live X metrics for @RoyallyBelle_ re-read 12:16 AM PT Dec 29: 140,722 views, 6,169 likes. Site image viewed and clean. Dec 30 12 AM PT midnight rollover: off daily (on Dec 29 archive daily list; weekly/monthly kept). Dec 31 12 AM PT midnight rollover: back on daily (not on the Dec 30 archive daily list; 0 overlap with Dec 30 archive). Widened past-few-days fill after light sweep found 0 new format candidates; previously vetted Dec 29 daily meme, returning after a day off. Site image viewed and clean; exclude.py check passed. Overnight light run, metrics not re-read.",
       "name": "How It Started vs. How It's Going"
-    },
-    {
-      "rank": 5,
-      "id": "who-is-this-diva",
-      "title": "'WHO IS THIS DIVA?': MOCK-AWED REACTION CAPTION FOR FABULOUS, DRAMATIC CHARACTERS, PETS AND GAME NPCS",
-      "image": "images/who-is-this-diva.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/Szfynksa/status/2134293994062381468",
-      "source_name": "X @Szfynksa",
-      "credit": "posted by @Szfynksa on X",
-      "also": [
-        {
-          "label": "X @AdesolaBlessinB",
-          "url": "https://x.com/AdesolaBlessinB/status/2134383291394650120"
-        },
-        {
-          "label": "X @can5iktas",
-          "url": "https://x.com/can5iktas/status/2134040063596224774"
-        },
-        {
-          "label": "X @NewJeansF1",
-          "url": "https://x.com/NewJeansF1/status/2134351496347361638"
-        }
-      ],
-      "first_seen": "2026-12-19",
-      "score": 51.2,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 22 12 AM PT day rollover (new to the site lists; Dec 21 vetted daily-pool item, not on the Dec 21 daily list): reaction caption format with independent copies on X from @Szfynksa, @AdesolaBlessinB, @can5iktas and @NewJeansF1 (Dec 21 pool check carried from Dec 20: 19 X media posts in 24h vs 14 prev 24h; 25+ distinct authors in 48h). Best verified copy @AdesolaBlessinB (Dec 19). @AdesolaBlessinB re-read via X API ~12:20 AM PT Dec 22: 121,333 views, 2,742 likes, 253 reposts. Image viewed: clean, no broadcast footage or safety issues. Dec 23 12 AM PT day rollover: off daily (was on the Dec 22 archive daily list; weekly/monthly kept). Dec 29 12 AM PT midnight rollover: back on daily (not on the Dec 28 archive daily list; 0 overlap with Dec 28 archive). Live X metrics for @AdesolaBlessinB re-read 12:16 AM PT Dec 29: 132,962 views, 3,204 likes. X search sample of the last 36h included multiple distinct authors posting with the caption on Dec 27-28 PT. Site image viewed and clean. Dec 30 12 AM PT midnight rollover: off daily (on Dec 29 archive daily list; weekly/monthly kept). Dec 31 12 AM PT midnight rollover: back on daily (not on the Dec 30 archive daily list; 0 overlap with Dec 30 archive). Widened past-few-days fill after light sweep found 0 new format candidates; previously vetted Dec 29 daily meme, returning after a day off. Site image viewed and clean; exclude.py check passed. Overnight light run, metrics not re-read.",
-      "name": "Who Is This Diva?"
     },
     {
       "rank": 6,
@@ -319,7 +316,7 @@
         }
       ],
       "first_seen": "2026-12-20",
-      "score": 42.5,
+      "score": 42.6,
       "sources": [
         "X"
       ],
@@ -514,38 +511,6 @@
     },
     {
       "rank": 6,
-      "id": "24-25-26-christmas-eve",
-      "title": "'FOR THE FIRST TIME IN HISTORY, CHRISTMAS EVE WILL BE 24/25/26. WE WILL NEVER SEE THIS AGAIN!'",
-      "image": "images/24-25-26-christmas-eve.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/marvo_sneh_/status/2132438172051136985",
-      "source_name": "X @marvo_sneh_",
-      "credit": "posted by @marvo_sneh_ on X",
-      "also": [
-        {
-          "label": "X @Lakpakpaa",
-          "url": "https://x.com/Lakpakpaa/status/2132404612577562988"
-        },
-        {
-          "label": "X @BrawnWorld",
-          "url": "https://x.com/BrawnWorld/status/2133607325738889329"
-        },
-        {
-          "label": "X @VibeArena_X",
-          "url": "https://x.com/VibeArena_X/status/2133548065361379354"
-        }
-      ],
-      "first_seen": "2026-12-14",
-      "score": 67.8,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 20 12 AM PT day rollover (new to the site lists; Dec 19 vetted daily-pool item, not on the Dec 19 daily list): holiday fake-date text copypasta with independent copies on X from @marvo_sneh_, @Lakpakpaa, @BrawnWorld, @VibeArena_X and others (429 X posts in the 7 days to Dec 19; 30 last 24h vs 32 prev 24h per the Dec 19 pool check). @marvo_sneh_ re-read via X API ~12:14 AM PT Dec 20: 6,028,915 views, 61,425 likes, 6,802 reposts. Originator unconfirmed, so credited posted_by the biggest verified poster. Attributed post card image viewed: clean text card; no photo. Dec 21 12 AM PT day rollover: off daily (was on the Dec 20 archive daily list; weekly/monthly kept).",
-      "name": "'Christmas Eve Will Be 24/25/26'"
-    },
-    {
-      "rank": 7,
       "id": "cant-flirt-but-i-can-teach",
       "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
       "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
@@ -578,12 +543,44 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 67.6,
+      "score": 68.1,
       "sources": [
         "X"
       ],
       "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean. Dec 30 12 AM PT midnight rollover: off daily (on Dec 29 archive daily list; weekly/monthly kept). Dec 31 12 AM PT midnight rollover: back on daily (not on the Dec 30 archive daily list; 0 overlap with Dec 30 archive). Widened past-few-days fill after light sweep found 0 new format candidates; previously vetted Dec 29 daily meme, returning after a day off. Site image viewed and clean; exclude.py check passed. Overnight light run, metrics not re-read.",
       "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 7,
+      "id": "24-25-26-christmas-eve",
+      "title": "'FOR THE FIRST TIME IN HISTORY, CHRISTMAS EVE WILL BE 24/25/26. WE WILL NEVER SEE THIS AGAIN!'",
+      "image": "images/24-25-26-christmas-eve.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/marvo_sneh_/status/2132438172051136985",
+      "source_name": "X @marvo_sneh_",
+      "credit": "posted by @marvo_sneh_ on X",
+      "also": [
+        {
+          "label": "X @Lakpakpaa",
+          "url": "https://x.com/Lakpakpaa/status/2132404612577562988"
+        },
+        {
+          "label": "X @BrawnWorld",
+          "url": "https://x.com/BrawnWorld/status/2133607325738889329"
+        },
+        {
+          "label": "X @VibeArena_X",
+          "url": "https://x.com/VibeArena_X/status/2133548065361379354"
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "score": 67.8,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 20 12 AM PT day rollover (new to the site lists; Dec 19 vetted daily-pool item, not on the Dec 19 daily list): holiday fake-date text copypasta with independent copies on X from @marvo_sneh_, @Lakpakpaa, @BrawnWorld, @VibeArena_X and others (429 X posts in the 7 days to Dec 19; 30 last 24h vs 32 prev 24h per the Dec 19 pool check). @marvo_sneh_ re-read via X API ~12:14 AM PT Dec 20: 6,028,915 views, 61,425 likes, 6,802 reposts. Originator unconfirmed, so credited posted_by the biggest verified poster. Attributed post card image viewed: clean text card; no photo. Dec 21 12 AM PT day rollover: off daily (was on the Dec 20 archive daily list; weekly/monthly kept).",
+      "name": "'Christmas Eve Will Be 24/25/26'"
     },
     {
       "rank": 8,
@@ -814,38 +811,6 @@
     },
     {
       "rank": 5,
-      "id": "24-25-26-christmas-eve",
-      "title": "'FOR THE FIRST TIME IN HISTORY, CHRISTMAS EVE WILL BE 24/25/26. WE WILL NEVER SEE THIS AGAIN!'",
-      "image": "images/24-25-26-christmas-eve.jpg",
-      "image_url": null,
-      "card_text": null,
-      "source_url": "https://x.com/marvo_sneh_/status/2132438172051136985",
-      "source_name": "X @marvo_sneh_",
-      "credit": "posted by @marvo_sneh_ on X",
-      "also": [
-        {
-          "label": "X @Lakpakpaa",
-          "url": "https://x.com/Lakpakpaa/status/2132404612577562988"
-        },
-        {
-          "label": "X @BrawnWorld",
-          "url": "https://x.com/BrawnWorld/status/2133607325738889329"
-        },
-        {
-          "label": "X @VibeArena_X",
-          "url": "https://x.com/VibeArena_X/status/2133548065361379354"
-        }
-      ],
-      "first_seen": "2026-12-14",
-      "score": 67.8,
-      "sources": [
-        "X"
-      ],
-      "notes": "Dec 20 12 AM PT day rollover (new to the site lists; Dec 19 vetted daily-pool item, not on the Dec 19 daily list): holiday fake-date text copypasta with independent copies on X from @marvo_sneh_, @Lakpakpaa, @BrawnWorld, @VibeArena_X and others (429 X posts in the 7 days to Dec 19; 30 last 24h vs 32 prev 24h per the Dec 19 pool check). @marvo_sneh_ re-read via X API ~12:14 AM PT Dec 20: 6,028,915 views, 61,425 likes, 6,802 reposts. Originator unconfirmed, so credited posted_by the biggest verified poster. Attributed post card image viewed: clean text card; no photo. Dec 21 12 AM PT day rollover: off daily (was on the Dec 20 archive daily list; weekly/monthly kept).",
-      "name": "'Christmas Eve Will Be 24/25/26'"
-    },
-    {
-      "rank": 6,
       "id": "cant-flirt-but-i-can-teach",
       "title": "'CAN'T FLIRT, BUT I CAN TEACH YOU ___': X USERS TURN A MATH JOKE INTO A FILL-IN MEME ABOUT THEIR OWN SKILLS",
       "image": "images/post-cards/cant-flirt-but-i-can-teach.jpg",
@@ -878,12 +843,44 @@
         }
       ],
       "first_seen": "2026-12-29",
-      "score": 67.6,
+      "score": 68.1,
       "sources": [
         "X"
       ],
       "notes": "Dec 29 7 AM PT: new verified text snowclone. @l1iimuh on X, Dec 26 11:02 AM PT: \"Can’t flirt , but i can teach u math\". Independent variations continued on the morning of Dec 29, e.g. @Aavyukt_, @zeriahassie, @bhoomi404. Text-only; shown as a self-rendered attributed post card, not a screenshot. Card viewed and clean.",
       "name": "Can't Flirt, But I Can Teach You"
+    },
+    {
+      "rank": 6,
+      "id": "24-25-26-christmas-eve",
+      "title": "'FOR THE FIRST TIME IN HISTORY, CHRISTMAS EVE WILL BE 24/25/26. WE WILL NEVER SEE THIS AGAIN!'",
+      "image": "images/24-25-26-christmas-eve.jpg",
+      "image_url": null,
+      "card_text": null,
+      "source_url": "https://x.com/marvo_sneh_/status/2132438172051136985",
+      "source_name": "X @marvo_sneh_",
+      "credit": "posted by @marvo_sneh_ on X",
+      "also": [
+        {
+          "label": "X @Lakpakpaa",
+          "url": "https://x.com/Lakpakpaa/status/2132404612577562988"
+        },
+        {
+          "label": "X @BrawnWorld",
+          "url": "https://x.com/BrawnWorld/status/2133607325738889329"
+        },
+        {
+          "label": "X @VibeArena_X",
+          "url": "https://x.com/VibeArena_X/status/2133548065361379354"
+        }
+      ],
+      "first_seen": "2026-12-14",
+      "score": 67.8,
+      "sources": [
+        "X"
+      ],
+      "notes": "Dec 20 12 AM PT day rollover (new to the site lists; Dec 19 vetted daily-pool item, not on the Dec 19 daily list): holiday fake-date text copypasta with independent copies on X from @marvo_sneh_, @Lakpakpaa, @BrawnWorld, @VibeArena_X and others (429 X posts in the 7 days to Dec 19; 30 last 24h vs 32 prev 24h per the Dec 19 pool check). @marvo_sneh_ re-read via X API ~12:14 AM PT Dec 20: 6,028,915 views, 61,425 likes, 6,802 reposts. Originator unconfirmed, so credited posted_by the biggest verified poster. Attributed post card image viewed: clean text card; no photo. Dec 21 12 AM PT day rollover: off daily (was on the Dec 20 archive daily list; weekly/monthly kept).",
+      "name": "'Christmas Eve Will Be 24/25/26'"
     },
     {
       "rank": 7,
