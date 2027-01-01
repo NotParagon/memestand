@@ -17298,20 +17298,36 @@
       "ids": [
         "we-regret-to-inform-you-bobcat"
       ],
-      "status": "short",
+      "status": "full",
       "how_to_use": [],
       "kym_url": null,
       "related": [],
       "written": "2026-11-23",
-      "checked": "2026-12-28T08:15:00-08:00",
+      "checked": "2027-01-01T14:36:57-08:00",
       "name": "We Regret to Inform You (Bob-Haircut Cat)",
       "explainer": "A short clip of a grinning cartoon cat with a bob haircut firing a cartoon gun at nothing in particular, captioned \"'We regret to inform you' / You'll regret you informed me.\" It is a mock-defiant comeback to rejection emails and bad news. People keep the clip and swap in their own 'sorry' lines, from job rejections to lost game matches.",
-      "origin": "X user @levyngrey posted the clip with that caption on November 22, 2026; it had about 3 million views and 162,000 likes per X's public counts on the morning of November 23. Within a day other X users reposted the clip with their own rejection and apology lines, and X News covered the trend. Who made the cat animation is not documented (the clip circulated on X from November 20), so MemeStand credits the caption post that started the copies.",
-      "origin_confirmed": false,
-      "source_url": "https://x.com/levyngrey/status/2124563930156818845",
+      "origin": "X user @numanuk created the cat video and posted it as 'lil uzi cat' on October 9, 2026; on November 25, @numanuk replied to a post sharing the full video, saying \"lol i made this\". A zoomed-in version of the same video spread on X, including posts by @galagirlx on November 5, 2026 and @cutebutpsychoi on November 20, 2026; @cutebutpsychoi's post had about 33.3 million views per X's public counts on January 1, 2027. Later, X user @levyngrey reused @cutebutpsychoi's clip and posted it with that caption on November 22, 2026; it had about 3 million views and 162,000 likes per X's public counts on the morning of November 23. Within a day other X users reposted the clip with their own rejection and apology lines, and X News covered the trend.",
+      "origin_confirmed": true,
+      "source_url": "https://x.com/numanuk/status/2108487663154303304",
       "sources": [
         {
-          "name": "@levyngrey on X",
+          "name": "@numanuk on X (original 'lil uzi cat' video, Oct 9, 2026)",
+          "url": "https://x.com/numanuk/status/2108487663154303304"
+        },
+        {
+          "name": "@numanuk on X (Nov 25, 2026 reply)",
+          "url": "https://x.com/numanuk/status/2125573748216811747"
+        },
+        {
+          "name": "@galagirlx on X (zoomed-in version, Nov 5, 2026)",
+          "url": "https://x.com/galagirlx/status/2118353139896140131"
+        },
+        {
+          "name": "@cutebutpsychoi on X (zoomed-in version, Nov 20, 2026)",
+          "url": "https://x.com/cutebutpsychoi/status/2123873384736104957"
+        },
+        {
+          "name": "@levyngrey on X (later caption post, Nov 22, 2026)",
           "url": "https://x.com/levyngrey/status/2124563930156818845"
         },
         {
@@ -17324,7 +17340,9 @@
         }
       ],
       "seo_title": "'We Regret to Inform You' Meme: The Bob-Haircut Cat Comeback | MemeStand",
-      "meta_description": "The 'We regret to inform you' meme: a grinning bob-haircut cartoon cat firing a cartoon gun, a mock-defiant comeback to rejections. Caption post by @levyngrey, Nov 22, 2026."
+      "meta_description": "The 'We regret to inform you' meme: a grinning bob-haircut cartoon cat firing a cartoon gun, a mock-defiant comeback to rejections. Video by @numanuk; caption post by @levyngrey, Nov 22, 2026.",
+      "original_url": "https://x.com/numanuk/status/2108487663154303304",
+      "credit_override": "Video by @numanuk on X"
     },
     "we-still-talk-about-you-vine": {
       "name": "\"We Still Talk About You\" (Vine)",

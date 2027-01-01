@@ -1665,6 +1665,7 @@ def meme_registry(snaps):
                      "sources": ent.get("sources", []), "related": ent.get("related", []),
                      "original_url": ent.get("original_url"), "written": ent.get("written"),
                      "seo_title": ent.get("seo_title") or "", "meta_description": ent.get("meta_description") or "",
+                     "credit_override": ent.get("credit_override"),
                      "days": days, "best": best, "latest": latest, "rows": rows,
                      "published": published.isoformat(timespec="seconds"),
                      "modified": modified.isoformat(timespec="seconds"),
@@ -1853,6 +1854,13 @@ def build_meme_page(sl):
     if live and live.get("title"):
         m = dict(m)
         m["title"] = live["title"]
+    corrected = info.get("credit_override")
+    if corrected:
+        # Correct this explainer's credit without rewriting locked archive snapshots.
+        m = dict(m)
+        m["credit"] = corrected
+        if info.get("original_url"):
+            m["source_url"] = info["original_url"]
     phrase = meme_phrase(name)
     h1 = f"{phrase}: meaning and origin"
     title = public_title(info)
