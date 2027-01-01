@@ -61,7 +61,7 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 
 # ---------------------------------------------------------------- legal settings (Roger: fill these in)
 LEGAL = {
-    "effective": "November 1, 2026",
+    "effective": "January 1, 2027",
     "contact_email": "hello@memestand.com",   # site contact email everywhere (footer, about, privacy, terms, DMCA); None -> GitHub issues
     "dmca_email": "hello@memestand.com",      # DMCA/takedown contact; must match the Copyright Office registration
     "dmca_agent_registered": False, # True once the designated agent is registered at dmca.copyright.gov
@@ -76,7 +76,7 @@ X_PROFILE = "https://x.com/MemeStandHQ"
 TIKTOK_PROFILE = "https://www.tiktok.com/@memestandhq"
 # Cloudflare Web Analytics beacon (cookieless; public site token). Goes just before </body> on EVERY page via footer(). Keep it.
 CF_ANALYTICS = '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7fe3f90e5dc444b9a67ecfce9aed6c1e"}'></script><!-- End Cloudflare Web Analytics -->'''
-PRIVACY_UPDATED = "December 12, 2026"   # bump when the privacy policy text changes
+PRIVACY_UPDATED = "January 1, 2027"   # bump when the privacy policy text changes
 
 BLOCKS = load_blocklist()
 REMOVED = "[REMOVED IN RESPONSE TO A TAKEDOWN REQUEST]"
@@ -2469,7 +2469,7 @@ def build_dmca():
     agent = (f"<p>Our designated agent is registered with the U.S. Copyright Office and is listed in its "
              f"<a href=\"https://dmca.copyright.gov/osp/\" rel=\"noopener\">DMCA Designated Agent Directory</a>.</p>"
              if LEGAL["dmca_agent_registered"] else "")
-    body = f"""<p><i>Effective {LEGAL["effective"]}.</i></p>
+    body = f"""<p><i>Effective {LEGAL["effective"]}. Last updated January 1, 2027.</i></p>
 <p>MemeStand respects the rights of creators. The memes and images on this site belong to their owners. We show small, credited
 thumbnails for ranking and commentary, and the credit links to the original post. Each meme's explainer page lists the sources. If you own something on
 MemeStand and want it removed, tell us and we will take it down. You don't need a formal notice for that; a simple request is
@@ -2478,6 +2478,9 @@ enough. For a formal notice under the Digital Millennium Copyright Act (DMCA), f
 <h2>Where to send a notice</h2>
 <p>{e(LEGAL["dmca_agent_name"])}: {contact_html("dmca")}.</p>
 {agent}
+
+<h2>Who may send a formal notice</h2>
+<p>A formal DMCA notice may be sent by the copyright owner or by a person authorized to act for the copyright owner. There is still no need for a formal notice to make a simple removal request, as explained above.</p>
 
 <h2>What a DMCA notice must include</h2>
 <p>Under 17 U.S.C. &sect;&nbsp;512(c)(3), a notice must be in writing and include:</p>
@@ -2491,6 +2494,7 @@ enough. For a formal notice under the Digital Millennium Copyright Act (DMCA), f
 </ol>
 <p>Please consider whether the use may be a fair use (for example, a small thumbnail used for ranking and commentary) before sending a notice.
 Under 17 U.S.C. &sect;&nbsp;512(f), anyone who knowingly makes a material misrepresentation in a notice or counter-notice may be liable for damages.</p>
+<p>Our <a href="privacy.html">privacy policy</a> explains how we keep and use the information in notices. Formal notices ask for personal details, so send them by email to <a href="mailto:{e(LEGAL["dmca_email"])}">{e(LEGAL["dmca_email"])}</a> rather than posting them in a public GitHub issue.</p>
 
 <h2>What we do</h2>
 <p>When we receive a valid notice (or a reasonable removal request from a creator), we remove or disable access to the item promptly, usually
@@ -2521,7 +2525,7 @@ notices, we stop featuring its content. We will also end access for anyone who r
 def build_terms():
     title = "Terms of Use | MemeStand"
     desc = "MemeStand's terms of use: what the site is, who owns the memes, disclaimers and limits of liability."
-    body = f"""<p><i>Effective {LEGAL["effective"]}.</i></p>
+    body = f"""<p><i>Effective {LEGAL["effective"]}. Last updated January 1, 2027.</i></p>
 <p>These terms apply to your use of memestand.com (&ldquo;MemeStand&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;). By using the site you agree to them.
 If you don't agree, please don't use the site.</p>
 
@@ -2576,9 +2580,7 @@ def build_privacy():
     title = "Privacy Policy | MemeStand"
     desc = "MemeStand's privacy policy: no cookies, no accounts, cookieless Cloudflare Web Analytics only. What our host GitHub Pages logs, and third-party links."
     body = f"""<p><i>Effective {LEGAL["effective"]}. Last updated {PRIVACY_UPDATED}.</i></p>
-<p>Short version: MemeStand has no accounts, no sign-up forms, no comments, no ads and no cookies. We use Cloudflare Web Analytics, a
-privacy-focused, cookieless analytics service, to count page views in aggregate. We don't track individual visitors, and we don't
-collect, sell or share personal information.</p>
+<p>Short version: MemeStand has no accounts, no sign-up forms, no comments, no ads and no cookies. We use Cloudflare Web Analytics, a privacy-focused, cookieless analytics service, to count page views in aggregate. We don't track individual visitors or collect personal information from ordinary browsing. If you choose to contact us, including to send a takedown request, we keep the information you send as described under "Contacting us." We don't sell personal information.</p>
 
 <h2>What our host collects</h2>
 <p>MemeStand is a static site hosted on <a href="https://pages.github.com/" rel="noopener">GitHub Pages</a>. Like any web server, GitHub may log technical
@@ -2612,15 +2614,21 @@ Know Your Meme, TikTok, Instagram or YouTube), your browser fetches it from that
 not to send the page address with those requests. When you click a link to another site, that site's own privacy policy applies.</p>
 
 <h2>Contacting us</h2>
-<p>If you contact us, for example through GitHub Issues or by email, we use what you send only to answer and act on your request (for
-example, a takedown). GitHub Issues are public and covered by GitHub's privacy statement, so don't put private information in an issue.</p>
+<p>If you contact us, for example through GitHub Issues or by email, we keep your message and the information in it, such as your email address or GitHub username and anything else you choose to include. We use this information to answer and act on your request. We keep contact messages for 12 months.</p>
+<p>Takedown requests, DMCA notices and counter-notices may also include your name, mailing address, telephone number, signature, and details of the work and the material concerned. We keep these messages to review and handle the request, carry out removals or restorations, and keep a record of copyright claims. We also keep a private log of notices that records the date, the sender, the item and the action taken. This log helps us keep track of removals and identify repeated valid notices about the same source. We keep takedown messages, notices, counter-notices and the private notice log for 3 years.</p>
+<p>These messages and records are for internal handling, with these exceptions:</p>
+<ul>
+<li>GitHub Issues are public and covered by GitHub's privacy statement, so don't put private information in an issue.</li>
+<li>As our DMCA and takedown policy explains, we forward a valid counter-notice, which includes the sender's contact details, to the original complainant.</li>
+<li>When we remove an item, we add an entry to a blocklist in our public site repository to prevent the item from appearing again. The entry identifies the removed item and records the reason and date. It stays in place unless a valid counter-notice leads us to restore the item.</li>
+</ul>
+<p>We do not sell the information you send us.</p>
 
 <h2>Children</h2>
-<p>MemeStand is a general-audience site and is not directed to children under 13. We don't knowingly collect information from anyone.</p>
+<p>MemeStand is a general-audience site and is not directed to children under 13. We don't knowingly collect personal information from children under 13.</p>
 
 <h2>Your rights</h2>
-<p>Because we don't collect or keep personal information about visitors, there is normally nothing for us to access, correct or delete.
-California and other residents can still contact us with privacy questions, and we will respond. We do not sell or share personal information.</p>
+<p>We don't collect personal information from ordinary browsing. If you have contacted us, we may have the message you sent and any related takedown record. California and other residents can contact us with privacy questions or to ask us to access, correct or delete information they sent, and we will respond. We do not sell personal information, and we share what you send only as described under "Contacting us."</p>
 
 <h2>Changes and contact</h2>
 <p>If our practices change (for example, if we add another analytics or third-party service), we will update this page and its effective date first. Questions: {contact_html()}.</p>"""
