@@ -2393,7 +2393,36 @@ def build_archive_day(day, d, prev, nxt):
 </main>
 <p class="pager">{" ".join(pager)}</p>
 ''' + footer(base)
-    write(f"archive/{day}.html", page)
+    rel = f"archive/{day}.html"
+    dest = ROOT / rel
+    # Locked archive pages (any Pacific day before today) keep their committed HTML.
+    # Regenerating them rewrote historical bobcat links after a later credit correction.
+    # Pager links may still change when the next day is added. A takedown removal may replace the page.
+    if day < TODAY and dest.exists():
+        old = dest.read_text()
+        if REMOVED in page and REMOVED not in old:
+            write(rel, page)
+            return
+        kept = _replace_pagers(old, page)
+        write(rel, kept)
+        return
+    write(rel, page)
+
+def _replace_pagers(old, new):
+    """Copy pager blocks from newly generated archive HTML into the frozen page."""
+    import re
+    new_pagers = re.findall(r'<p class="pager">.*?</p>', new, flags=re.S)
+    if not new_pagers:
+        return old
+    idx = 0
+    def repl(m):
+        nonlocal idx
+        if idx < len(new_pagers):
+            out = new_pagers[idx]
+            idx += 1
+            return out
+        return m.group(0)
+    return re.sub(r'<p class="pager">.*?</p>', repl, old, flags=re.S)
 
 def build_archive_index(snaps):
     base, url = "../", f"{SITE}/archive/"
